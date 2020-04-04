@@ -30,7 +30,8 @@ echo NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 ```
 
 ## account_validate
-validate nano account<br/>
+validate nano account
+
 Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
 
 ```php
