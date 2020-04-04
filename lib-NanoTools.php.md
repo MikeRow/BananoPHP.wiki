@@ -22,6 +22,7 @@ NanoTools::den2raw( 5, 'NANO' ); // Returns '5000000000000000000000000000000'
 
 ## raw2den
 convert raw amount to denomination amount
+<pre>
 Arguments:
 amount,
 denomination
@@ -33,6 +34,7 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns 5
 
 ## den2den
 convert amount from a denomination to another
+<pre>
 Arguments:
 amount,
 denomination_from,
@@ -45,6 +47,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 
 ## account_validate
 validate nano account
+<pre>
 Arguments:
 amount
 </pre>
