@@ -1,4 +1,3 @@
-```
 # Configuration
 
 Include NanoTools.php
