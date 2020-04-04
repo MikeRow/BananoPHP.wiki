@@ -23,7 +23,7 @@ echo NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns
 ```
 
 ## den2den
-convert amount from a denomination to other
+convert amount from a denomination to another
 
 ```php
 echo NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
