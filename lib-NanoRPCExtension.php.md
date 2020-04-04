@@ -46,3 +46,17 @@ sort=asc/desc (default list)
 ```php
 $nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']); // Returns an array
 ```
+
+## wallet_weight
+<pre>return raw weight of wallet and of every its account
+
+Array:
+wallet=id
+sort=asc/desc (default list)
+</pre>
+
+```php
+$nanorpc->wallet_weight(['wallet'=>'wallet_id','sort'=>'desc']); // Returns an array
+```
+
+This is an extension class, native RPC are still available
