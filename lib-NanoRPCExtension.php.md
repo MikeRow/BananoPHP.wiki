@@ -25,10 +25,12 @@ This is an extension class, native RPC are still available
 ## wallet_wipe
 send all funds from wallet to destination account
 <pre>
-Array:
-wallet=wallet_id
-destination=account_id
+Arguments:
+[
+wallet=wallet_id,
+destination=account_id,
 sort=asc/desc (default list)
+]
 </pre>
 
 ```php
@@ -38,11 +40,13 @@ $nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=
 ## wallet_send
 send raw amount from wallet to destination account
 <pre>
-Array:
-wallet=wallet_id
-destination=account_id
-amount=amount
+Arguments:
+[
+wallet=wallet_id,
+destination=account_id,
+amount=amount,
 sort=asc/desc (default list)
+]
 </pre>
 
 ```php
@@ -52,9 +56,11 @@ $nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount
 ## wallet_weight
 return raw weight of wallet and of every its account
 <pre>
-Array:
-wallet=wallet_id
+Arguments:
+[
+wallet=wallet_id,
 sort=asc/desc (default list)
+]
 </pre>
 
 ```php
