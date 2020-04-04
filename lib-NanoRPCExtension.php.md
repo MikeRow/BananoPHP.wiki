@@ -23,8 +23,8 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 This is an extension class, native RPC are still available
 
 ## wallet_wipe
-<pre>send all funds from wallet to destination account
-
+send all funds from wallet to destination account
+<pre>
 Array:
 wallet=id
 destination=id
@@ -36,8 +36,8 @@ $nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=
 ```
 
 ## wallet_send
-<pre>send raw amount from wallet to destination account
-
+send raw amount from wallet to destination account
+<pre>
 Array:
 wallet=id
 destination=id
@@ -50,8 +50,8 @@ $nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount
 ```
 
 ## wallet_weight
-<pre>return raw weight of wallet and of every its account
-
+return raw weight of wallet and of every its account
+<pre>
 Array:
 wallet=id
 sort=asc/desc (default list)
