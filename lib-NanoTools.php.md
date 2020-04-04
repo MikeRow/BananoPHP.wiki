@@ -10,6 +10,11 @@ require_once 'PATH/php4nano/lib/NanoTools.php';
 
 ## den2raw
 convert denomination amount to raw amount
+<pre>
+Arguments:
+amount,
+denomination
+</pre>
 
 ```php
 NanoTools::den2raw( 5, 'NANO' ); // Returns '5000000000000000000000000000000'
@@ -17,6 +22,10 @@ NanoTools::den2raw( 5, 'NANO' ); // Returns '5000000000000000000000000000000'
 
 ## raw2den
 convert raw amount to denomination amount
+Arguments:
+amount,
+denomination
+</pre>
 
 ```php
 NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns 5
@@ -24,6 +33,11 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns 5
 
 ## den2den
 convert amount from a denomination to another
+Arguments:
+amount,
+denomination_from,
+denomination_to
+</pre>
 
 ```php
 NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
@@ -31,6 +45,9 @@ NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 
 ## account_validate
 validate nano account
+Arguments:
+amount
+</pre>
 
 Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
 
