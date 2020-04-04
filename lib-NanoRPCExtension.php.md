@@ -20,8 +20,9 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 
 # Usage
 
-- wallet_wipe
+## wallet_wipe
 <pre>send all funds from wallet to destination account
+
 Array:
 wallet=id
 destination=id
@@ -30,4 +31,18 @@ sort=asc/desc (default list)
 
 ```php
 $nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc']); // Returns an array
+```
+
+## wallet_send
+<pre>send raw amount from wallet to destination account
+
+Array:
+wallet=id
+destination=id
+amount=amount
+sort=asc/desc (default list)
+</pre>
+
+```php
+$nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']); // Returns an array
 ```
