@@ -49,7 +49,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 validate nano account
 <pre>
 Arguments:
-amount
+account
 </pre>
 
 Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
