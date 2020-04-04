@@ -20,6 +20,8 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 
 # Usage
 
+This is an extension class, native RPC are still available
+
 ## wallet_wipe
 <pre>send all funds from wallet to destination account
 
@@ -58,5 +60,3 @@ sort=asc/desc (default list)
 ```php
 $nanorpc->wallet_weight(['wallet'=>'wallet_id','sort'=>'desc']); // Returns an array
 ```
-
-This is an extension class, native RPC are still available
