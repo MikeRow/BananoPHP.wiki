@@ -1,4 +1,4 @@
-ncm needs PHP 7 or greater, php-curl and php-gmp
+Use PHP 7 or greater, php-curl and php-gmp
 
 Initialize ncm
 
