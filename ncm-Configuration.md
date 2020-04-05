@@ -14,7 +14,7 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ## Details for config.json
 
-### nano
+## nano
 
 ##### denomination
 
@@ -36,7 +36,7 @@ type of connection used to call nano_node
 
 parameters used for HTTP/RPC connection
 
-### log
+## log
 
 ##### save
 
@@ -50,11 +50,11 @@ enable/disable logging for sensitive information
 
 days for which a daily log is kept (0 for no limit)
 
-### timezone
+## timezone
 
 timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
 
-### format
+## format
 
 ##### timestamp
 
@@ -68,7 +68,7 @@ character used to divide the decimal part of a number
 
 character used to divide every thousand part of a number
 
-### ticker
+## ticker
 
 Tickers and prices are taken from coingecko.com
 
@@ -84,7 +84,7 @@ enable/disable ticker option
 
 favourite versus currencies
 
-### tags
+## tags
 
 Tags set by you will always take precedence over those of third-party
 
@@ -96,7 +96,7 @@ enable/disable displaying tags
 
 character/s used for displaying a tag and its value
 
-### 3tags
+## 3tags
 
 Third-party tags are taken from mynano.ninja
 
