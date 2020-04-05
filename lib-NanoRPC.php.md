@@ -35,20 +35,29 @@ The return response is an array and stored in
 ```php
 $this->response
 ```
+
+<br/>
+
 The raw response JSON is stored in
 ```php
 $this->response_raw
 ```
+
+<br/>
 
 When node fails for any reason, it will return FALSE and put the error message in 
 ```php
 $this->node_error
 ```
 
+<br/>
+
 When a cURL call fails for any reason, it will return FALSE and put the error message in 
 ```php
 $this->error
 ```
+
+<br/>
 
 The HTTP status code can be found in
 ```php
