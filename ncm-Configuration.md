@@ -1,3 +1,5 @@
+# Fist steps
+
 Initialize ncm
 
 ```
@@ -70,7 +72,7 @@ character used to divide every thousand part of a number
 
 ## ticker
 
-Tickers and prices are taken from coingecko.com
+_Tickers and prices are taken from coingecko.com_
 
 Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker_update' (I suggest execution every 20 minutes)
 
@@ -86,7 +88,7 @@ favourite versus currencies
 
 ## tags
 
-Tags set by you will always take precedence over those of third-party
+**Tags set by you will always take precedence over those of third-party**
 
 ##### enable
 
@@ -98,7 +100,7 @@ character/s used for displaying a tag and its value
 
 ## 3tags
 
-Third-party tags are taken from mynano.ninja
+_Third-party tags are taken from mynano.ninja_
 
 ##### enable
 
