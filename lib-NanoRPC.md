@@ -1,16 +1,24 @@
 ## Configuration
 
+Use PHP 7 or greater and php-curl
+
+<br/>
+
 Include NanoRPC.php
 
 ```php
 require_once 'PATH/php4nano/lib/NanoRPC.php';
 ```
 
+<br/>
+
 Initialize NanoRPC object
 
 ```php
 $nanorpc = new NanoRPC( 'localhost', '7076' );
 ```
+
+<br/>
 
 If you wish to setup a SSL connection you can set an optional CA certificate or leave blank<br/>
 This will set the protocol to HTTPS and some CURL flags
