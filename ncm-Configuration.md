@@ -1,4 +1,4 @@
-# Fist steps
+# First steps
 
 Initialize ncm
 
@@ -20,55 +20,55 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ##### denomination
 
-_default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano_
+default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ##### node_file
 
-_absolute path to nano_node_
+absolute path to nano_node
 
 ##### data_dir
 
-_absolute path to Nano folder_
+absolute path to Nano folder
 
 ##### connection
 
-_type of connection used to call nano_node_
+type of connection used to call nano_node
 
 ##### rpc
 
-_parameters used for HTTP/RPC connection_
+parameters used for HTTP/RPC connection
 
 ## log
 
 ##### save
 
-_enable/disable log saving_
+enable/disable log saving
 
 ##### privacy
 
-_enable/disable logging for sensitive information_
+enable/disable logging for sensitive information
 
 ##### expiration
 
-_days for which a daily log is kept (0 for no limit)_
+days for which a daily log is kept (0 for no limit)
 
 ## timezone
 
-_timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php_
+timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
 
 ## format
 
 ##### timestamp
 
-_timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php_
+timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
 
 ##### decimal
 
-_character used to divide the decimal part of a number_
+character used to divide the decimal part of a number
 
 ##### thousand
 
-_character used to divide every thousand part of a number_
+character used to divide every thousand part of a number
 
 ## ticker
 
@@ -80,11 +80,11 @@ Also, initialize it by executing it manually the first time
 
 ##### enable
 
-_enable/disable ticker option_
+enable/disable ticker option
 
 ##### fav_vs_currencies
 
-_favourite versus currencies_
+favourite versus currencies
 
 ## tags
 
@@ -92,11 +92,11 @@ Tags set by you will always take precedence over those of third-party
 
 ##### enable
 
-_enable/disable displaying tags_
+enable/disable displaying tags
 
 ##### separator
 
-_character/s used for displaying a tag and its value_
+character/s used for displaying a tag and its value
 
 ## 3tags
 
@@ -104,4 +104,4 @@ Third-party tags are taken from mynano.ninja
 
 ##### enable
 
-_enable/disable third-party tags_
+enable/disable third-party tags
