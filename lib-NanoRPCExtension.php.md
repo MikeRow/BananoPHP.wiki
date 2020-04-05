@@ -18,6 +18,8 @@ Initialize NanoRPCExtension object
 $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 ```
 
+<br/>
+
 # Usage
 
 This is an extension class, native RPC are still available
