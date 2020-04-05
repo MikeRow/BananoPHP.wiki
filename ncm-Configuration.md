@@ -1,16 +1,22 @@
 Use PHP 7 or greater, php-curl and php-gmp
 
+<br/>
+
 Initialize ncm
 
 ```
 php PATH/php4nano/ncm/ncm.php init
 ```
 
+<br/>
+
 Create a shortcut for ncm.php in .bashrc:
 
 ```
 alias ncm='php PATH/php4nano/ncm/ncm.php'
 ```
+
+<br/>
 
 Edit php4nano/ncm/data/config.json with you own parameters
 
