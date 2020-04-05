@@ -140,3 +140,81 @@ ncm ticker amount=5 (no ticker specification means in set Nano denomination)
 ```
 ncm ticker amount=5.5-USD
 ```
+
+<br/>
+
+## ticker_update
+> update ticker.json
+
+<br/>
+
+## 3tags_update
+> update 3tags.json
+
+<br/>
+
+## config
+> print config.json
+
+<br/>
+
+## tags
+> print tags.json
+
+<br/>
+
+## 3tags
+> print 3tags.json (if 3tags enabled)
+
+<br/>
+
+## tag_add
+> add tag
+<pre>
+Arguments:
+cat = wallet/account/block
+tag = tag
+value = wallet_id/account_id/block_id
+</pre>
+
+```
+ncm tag_add cat=account tag=test value=account_id
+```
+
+<br/>
+
+## tag_edit
+> edit tag
+<pre>
+Arguments:
+cat = wallet/account/block
+tag = tag
+value = wallet_id/account_id/block_id
+</pre>
+
+```
+ncm tag_edit cat=account tag=test value=account_id
+```
+
+<br/>
+
+## tag_remove
+> remove tag
+<pre>
+Arguments:
+cat = wallet/account/block
+tag = tag
+</pre>
+
+```
+ncm tag_remove cat=account tag=test
+```
+
+<br/>
+
+## updates
+> check for ncm and nano_node updates
+
+<br/>
+
+# Node call
