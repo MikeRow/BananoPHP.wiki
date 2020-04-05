@@ -91,6 +91,8 @@ Crontab (once every 20 minutes) and run:
 php PATH/php4nano/ncm/ncm.php ticker_update
 ```
 
+<br/>
+
 ##### enable
 
 > enable/disable ticker option
@@ -125,6 +127,8 @@ Crontab (once every 6 hours) and run:
 ```
 php PATH/php4nano/ncm/ncm.php 3tags_update
 ```
+
+<br/>
 
 ##### enable
 
