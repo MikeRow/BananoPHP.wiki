@@ -17,9 +17,13 @@ Arguments:
 amount,
 denomination
 </pre>
+<pre>
+Return:
+raw amount
+</pre>
 
 ```php
-NanoTools::den2raw( 5, 'NANO' ); // Returns '5000000000000000000000000000000'
+NanoTools::den2raw( 5, 'NANO' );
 ```
 
 <br/>
@@ -31,9 +35,13 @@ Arguments:
 amount,
 denomination
 </pre>
+<pre>
+Return:
+denomination amount
+</pre>
 
 ```php
-NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns 5
+NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
 ```
 
 <br/>
@@ -46,9 +54,13 @@ amount,
 denomination_from,
 denomination_to
 </pre>
+<pre>
+Return:
+denomination amount
+</pre>
 
 ```php
-NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
+NanoTools::den2den( '5', 'NANO', 'knano' );
 ```
 
 <br/>
@@ -59,9 +71,13 @@ NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 Arguments:
 account_id
 </pre>
+<pre>
+Return:
+true if valid account
+</pre>
 
 Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
 
 ```php
-NanoTools::account_validate( 'account_id' ); // Returns true if valid
+NanoTools::account_validate( 'account_id' );
 ```
