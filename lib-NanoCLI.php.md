@@ -15,9 +15,32 @@ $nanocli = new NanoCLI('PATH_TO_NANO_NODE');
 <br/>
 
 # Usage
+
+## action method
+> Read full CLI documentation at https://docs.nano.org/commands/command-line-interface/
+<pre>
+Arguments:
+array
+</pre>
+<pre>
+Return:
+array
+</pre>
 	
 ```php
 $nanocli->account_key(['account'=>'account_id']);
 ```
 
-Read full CLI documentation at https://docs.nano.org/commands/command-line-interface/
+<br/>
+
+The return response is an array, in which each element represents a row of the output, and stored in 
+```php
+$this->response
+```
+
+<br/>
+
+The raw text response is stored in
+```php
+$this->response_raw
+```
