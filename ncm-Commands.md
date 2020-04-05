@@ -32,3 +32,111 @@ ncm status sync=true
 
 <br/>
 
+## account_info
+> print account info (override regular call)
+<pre>
+Arguments:
+account = account_id/tag
+</pre>
+
+```
+ncm account_info account=account_id/tag
+```
+
+<br/>
+
+## wallet_list
+> print all wallets summary
+
+<br/>
+
+## wallet_info
+> print wallet summary (override regular call)
+<pre>
+Arguments:
+wallet = wallet_id/tag
+</pre>
+
+```
+ncm wallet_info wallet=wallet_id/tag
+```
+
+<br/>
+
+## wallet_weight
+> print wallet weight (override regular extension call)
+<pre>
+Arguments:
+wallet = wallet_id/tag
+</pre>
+
+```
+ncm wallet_weight wallet=wallet_id/tag
+```
+
+<br/>
+
+## delegators
+> print account's delegators summary (override regular call)
+<pre>
+Arguments:
+account = account_id/tag
+limit = int (default 0, off)
+percent_limit = float (default 100, off)
+balance_min = float (default 0)
+balance_max = float (default available supply)
+sort = asc/desc (default desc)
+</pre>
+
+```
+ncm delegators account=account_id/tag limit=100 balance_min=10000 balance_max=200000
+```
+
+<br/>
+
+## representatives
+> print representatives and their weight (override regular call)
+<pre>
+Arguments:
+limit = int (default 0, off)
+percent_limit = float (default 100, off)
+weight_min = float (default 0)
+weight_max = float (default available supply)
+</pre>
+
+```
+ncm representatives limit=100 weight_min=10000 weight_max=200000
+```
+
+<br/>
+
+## representatives_online
+> print online representatives (override regular call)
+<pre>
+Arguments:
+limit = int (default 0, off)
+percent_limit = float (default 100, off)
+weight_min = float (default 0)
+weight_max = float (default available supply)
+sort = asc/desc (default desc)
+</pre>
+
+```
+ncm representatives_online limit=100 weight_min=10000 weight_max=200000
+```
+
+<br/>
+
+## ticker
+> print latest NANO price compared to favourite vs currencies (if ticker enabled)
+<pre>
+Arguments:
+amount=float (default 1)
+</pre>
+
+```
+ncm ticker amount=5 (no ticker specification means in set Nano denomination)
+```
+```
+ncm ticker amount=5.5-USD
+```
