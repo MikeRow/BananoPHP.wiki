@@ -1,5 +1,4 @@
-For some debug reasons you may track the executioner by specifying a custom caller identification, actually it appears only in logs
-
+You may track the executioner by specifying a custom caller identification, actually it appears only in logs<br/>
 If not specified, it's set to 'default' value
 
 I recommend using only lowercase alphanumeric characters and dashes(-)
