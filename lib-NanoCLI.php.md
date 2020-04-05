@@ -12,6 +12,8 @@ Initialize NanoCLI object
 $nanocli = new NanoCLI('PATH_TO_NANO_NODE');
 ```
 
+<br/>
+
 # Usage
 	
 ```php
