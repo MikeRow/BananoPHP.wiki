@@ -6,6 +6,8 @@ Include NanoCLI.php
 require_once 'PATH/php4nano/lib/NanoCLI.php';
 ```
 
+<br/>
+
 Initialize NanoCLI object
 
 ```php
