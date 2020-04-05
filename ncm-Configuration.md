@@ -20,85 +20,89 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ##### denomination
 
-default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
+> default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ##### node_file
 
-absolute path to nano_node
+> absolute path to nano_node
 
 ##### data_dir
 
-absolute path to Nano folder
+> absolute path to Nano folder
 
 ##### connection
 
-type of connection used to call nano_node
+> type of connection used to call nano_node
 
 ##### rpc
 
-parameters used for HTTP/RPC connection
+> parameters used for HTTP/RPC connection
 
 ## log
 
 ##### save
 
-enable/disable log saving
+> enable/disable log saving
 
 ##### privacy
 
-enable/disable logging for sensitive information
+> enable/disable logging for sensitive information
 
 ##### expiration
 
-days for which a daily log is kept (0 for no limit)
+> days for which a daily log is kept (0 for no limit)
 
 ## timezone
 
-timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+> timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
 
 ## format
 
 ##### timestamp
 
-timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
+> timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
 
 ##### decimal
 
-character used to divide the decimal part of a number
+> character used to divide the decimal part of a number
 
 ##### thousand
 
-character used to divide every thousand part of a number
+> character used to divide every thousand part of a number
 
 ## ticker
 
-> Tickers and prices are taken from coingecko.com
+Tickers and prices are taken from coingecko.com
 
-Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker_update' (I suggest execution every 20 minutes). Also, initialize it by executing it manually the first time
+Before enabling the ticker option, crontab 
+```
+php PATH/php4nano/ncm/ncm.php ticker_update
+```
+Also, initialize it by executing it manually the first time
 
 ##### enable
 
-enable/disable ticker option
+> enable/disable ticker option
 
 ##### fav_vs_currencies
 
-favourite versus currencies
+> favourite versus currencies
 
 ## tags
 
-> Tags set by you will always take precedence over those of third-party
+Tags set by you will always take precedence over those of third-party
 
 ##### enable
 
-enable/disable displaying tags
+> enable/disable displaying tags
 
 ##### separator
 
-character/s used for displaying a tag and its value
+> character/s used for displaying a tag and its value
 
 ## 3tags
 
-> Third-party tags are taken from mynano.ninja
+Third-party tags are taken from mynano.ninja
 
 Enable 3tags option and populate third-party tags by running:
 ```
@@ -108,4 +112,4 @@ You may crontab it to keep it updated
 
 ##### enable
 
-enable/disable third-party tags
+> enable/disable third-party tags
