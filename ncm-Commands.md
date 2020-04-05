@@ -1,5 +1,3 @@
-### Input methods
-
 Array input is given by comma separating its elements
 
 ```
@@ -237,7 +235,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 
 # Node extension call
 
-Read full RPC documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
+Read full extension call documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
 
 <br/>
 
