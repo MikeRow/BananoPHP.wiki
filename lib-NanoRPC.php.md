@@ -24,14 +24,14 @@ $nanorpc->setSSL('/full/path/to/mycertificate.cert');
 # Usage
 
 ```php
-$nanorpc->account_balance(['account'=>'account_id']); // Returns an array
+$nanorpc->account_balance(['account'=>'account_id']);
 ```
 
 Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 <br/>
 
-The return response is stored in 
+The return response is an array and stored in 
 ```php
 $this->response
 ```
@@ -49,8 +49,9 @@ When a cURL call fails for any reason, it will return FALSE and put the error me
 ```php
 $this->error
 ```
+
 The HTTP status code can be found in
 ```php
 $this->status
 ```
-and will either be a valid HTTP status code or will be 0 if cURL was unable to connect
+It will either be a valid HTTP status code or will be 0 if cURL was unable to connect
