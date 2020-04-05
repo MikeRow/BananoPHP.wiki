@@ -92,7 +92,7 @@ If an error occurs, an 'error' field is added
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']); // Returns an array
+$nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']);
 ```
 
 <br/>
@@ -121,5 +121,5 @@ If an error occurs, an 'error' field is added
 </pre>
 
 ```php
-$nanorpc->wallet_weight(['wallet'=>'wallet_id','sort'=>'desc']); // Returns an array
+$nanorpc->wallet_weight(['wallet'=>'wallet_id','sort'=>'desc']);
 ```
