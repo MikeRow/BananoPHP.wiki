@@ -35,14 +35,27 @@ $nanorpc->account_balance(['account'=>'account_id']); // Returns an array
 <pre>
 Arguments:
 [
-wallet=wallet_id,
-destination=account_id,
-sort=asc/desc (default list)
+    wallet=wallet_id,
+    destination=account_id,
+    sort=asc/desc (default list)
+]
+</pre>
+<pre>
+Return:
+[
+    balances=
+    [
+         account =
+         [
+             block = block_id
+             amount = amount sent
+         ]
+    ]
 ]
 </pre>
 
 ```php
-$nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc']); // Returns an array
+$nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc']);
 ```
 
 <br/>
