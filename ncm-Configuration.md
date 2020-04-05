@@ -1,7 +1,3 @@
-Use PHP 7 or greater, php-curl and php-gmp
-
-<br/>
-
 Initialize ncm
 
 ```
@@ -23,6 +19,8 @@ Edit php4nano/ncm/data/config.json with you own parameters
 <br/>
 
 ## Details for config.json
+
+<br/>
 
 ### nano
 
