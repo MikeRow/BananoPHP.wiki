@@ -78,6 +78,8 @@ Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker
 
 Also, initialize it by executing it manually the first time
 
+***
+
 ##### enable
 
 enable/disable ticker option
@@ -89,6 +91,8 @@ favourite versus currencies
 ## tags
 
 Tags set by you will always take precedence over those of third-party
+
+***
 
 ##### enable
 
@@ -105,6 +109,8 @@ Third-party tags are taken from mynano.ninja
 Enable 3tags option and run 'php PATH/php4nano/ncm/ncm.php 3tags_update' to populate third-party tags
 
 You may crontab it to keep it updated
+
+***
 
 ##### enable
 
