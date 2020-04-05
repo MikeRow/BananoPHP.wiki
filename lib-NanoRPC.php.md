@@ -56,7 +56,7 @@ $this->response_raw
 
 <br/>
 
-When node fails for any reason, it will return FALSE and put the error message in 
+When node call fails for any reason, it will put the error message in 
 ```php
 $this->node_error
 ```
