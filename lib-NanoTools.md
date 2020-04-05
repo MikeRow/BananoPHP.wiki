@@ -80,6 +80,9 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 
 ### account_validate
 > validate nano account
+
+Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
+
 <pre>
 Arguments:
 account_id
@@ -92,5 +95,3 @@ true if valid account
 ```php
 NanoTools::account_validate( 'account_id' );
 ```
-
-Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
