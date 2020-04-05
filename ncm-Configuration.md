@@ -80,6 +80,26 @@ Also, initialize it by executing it manually the first time
 
 enable/disable ticker option
 
-#### fav_vs_currencies
+##### fav_vs_currencies
 
 favourite versus currencies
+
+### tags
+
+Tags set by you will always take precedence over those of third-party
+
+##### enable
+
+enable/disable displaying tags
+
+##### separator
+
+character/s used for displaying a tag and its value
+
+### 3tags
+
+Third-party tags are taken from mynano.ninja
+
+##### enable
+
+enable/disable third-party tags
