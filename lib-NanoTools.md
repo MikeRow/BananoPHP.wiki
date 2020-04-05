@@ -89,8 +89,8 @@ Return:
 true if valid account
 </pre>
 
-Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
-
 ```php
 NanoTools::account_validate( 'account_id' );
 ```
+
+Requires php-blake2 extension (https://github.com/strawbrary/php-blake2) installed and enabled
