@@ -1,7 +1,6 @@
-You may track the executioner by specifying a caller identification, actually it appears only in logs<br/>
-If not specified, it's set to 'default' value
+You may track the executioner by specifying a caller identification, actually it appears only in logs
 
-I recommend using only lowercase alphanumeric characters and dashes(-)
+If not specified, it's set to 'default' value
 
 ```
 ncm wallet_info wallet=wallet_id/tag callerID=remote1
