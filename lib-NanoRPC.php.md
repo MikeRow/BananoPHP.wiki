@@ -45,7 +45,7 @@ When node fails for any reason, it will return FALSE and put the error message i
 $this->node_error
 ```
 
-When a call fails for any reason, it will return FALSE and put the error message in 
+When a cURL call fails for any reason, it will return FALSE and put the error message in 
 ```php
 $this->error
 ```
