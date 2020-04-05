@@ -23,11 +23,26 @@ $nanorpc->setSSL('/full/path/to/mycertificate.cert');
 	
 # Usage
 
+## method
+> Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+<pre>
+Arguments:
+[
+    ...
+]
+</pre>
+<pre>
+Return:
+[
+    ...
+]
+</pre>
+
 ```php
 $nanorpc->account_balance(['account'=>'account_id']);
 ```
 
-Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
 
 <br/>
 
