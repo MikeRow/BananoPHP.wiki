@@ -11,5 +11,3 @@
 [Commands](ncm-Commands)<br/>
 [Flags](ncm-Flags)<br/>
 [Other](ncm-Other)<br/>
-
-<sup>[Use cases](ncm-Use-cases)</sup>
