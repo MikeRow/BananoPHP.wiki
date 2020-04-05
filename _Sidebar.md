@@ -1,7 +1,5 @@
 ## Index
 
-[Managing raws](Managing-raws)
-
 #### lib
 
 [NanoCLI](lib-NanoCLI)<br/>
