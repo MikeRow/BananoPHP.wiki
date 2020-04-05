@@ -53,3 +53,33 @@ days for which a daily log is kept (0 for no limit)
 ### timezone
 
 timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+
+### format
+
+##### timestamp
+
+timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
+
+##### decimal
+
+character used to divide the decimal part of a number
+
+##### thousand
+
+character used to divide every thousand part of a number
+
+### ticker
+
+Tickers and prices are taken from coingecko.com
+
+Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker_update' (I suggest execution every 20 minutes)
+
+Also, initialize it by executing it manually the first time
+
+##### enable
+
+enable/disable ticker option
+
+#### fav_vs_currencies
+
+favourite versus currencies
