@@ -9,7 +9,7 @@ require_once 'PATH/php4nano/lib/NanoTools.php';
 # Usage
 
 ## den2raw
-convert denomination amount to raw amount
+> convert denomination amount to raw amount
 <pre>
 Arguments:
 amount,
@@ -20,8 +20,10 @@ denomination
 NanoTools::den2raw( 5, 'NANO' ); // Returns '5000000000000000000000000000000'
 ```
 
+<br/>
+
 ## raw2den
-convert raw amount to denomination amount
+> convert raw amount to denomination amount
 <pre>
 Arguments:
 amount,
@@ -32,8 +34,10 @@ denomination
 NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' ); // Returns 5
 ```
 
+<br/>
+
 ## den2den
-convert amount from a denomination to another
+> convert amount from a denomination to another
 <pre>
 Arguments:
 amount,
@@ -45,8 +49,10 @@ denomination_to
 NanoTools::den2den( '5', 'NANO', 'knano' ); // Returns 5000
 ```
 
+<br/>
+
 ## account_validate
-validate nano account
+> validate nano account
 <pre>
 Arguments:
 account_id
