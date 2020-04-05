@@ -110,7 +110,7 @@ Enable 3tags option and run 'php PATH/php4nano/ncm/ncm.php 3tags_update' to popu
 
 You may crontab it to keep it updated
 
-***
+**
 
 ##### enable
 
