@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 
 Include NanoCLI.php
 	
@@ -14,9 +14,9 @@ $nanocli = new NanoCLI('PATH_TO_NANO_NODE');
 
 <br/>
 
-# Usage
+## Usage
 
-## method as command
+### method as command
 > Read full CLI documentation at https://docs.nano.org/commands/command-line-interface/
 <pre>
 Arguments:
