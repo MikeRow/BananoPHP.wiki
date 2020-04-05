@@ -74,7 +74,9 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 Tickers and prices are taken from coingecko.com
 
-Before enabling the ticker option, crontab 
+#### Operations prior to enabling
+
+Crontab: (I suggest execution every 20 minutes)
 ```
 php PATH/php4nano/ncm/ncm.php ticker_update
 ```
@@ -104,11 +106,13 @@ Tags set by you will always take precedence over those of third-party
 
 Third-party tags are taken from mynano.ninja
 
-Enable 3tags option and populate third-party tags by running:
+#### Operations prior to enabling
+
+Populate third-party tags by running:
 ```
 php PATH/php4nano/ncm/ncm.php 3tags_update
 ```
-You may crontab it to keep it updated
+You may crontab it to keep them updated
 
 ##### enable
 
