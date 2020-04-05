@@ -49,7 +49,7 @@ $this->response
 
 <br/>
 
-The raw response JSON is stored in
+The raw JSON response is stored in
 ```php
 $this->response_raw
 ```
