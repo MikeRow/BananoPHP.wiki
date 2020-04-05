@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 
 Include NanoTools.php
 
@@ -8,7 +8,7 @@ require_once 'PATH/php4nano/lib/NanoTools.php';
 
 <br/>
 
-# Usage
+## Usage
 
 #### Accepted denominations:
 <pre>
@@ -23,7 +23,7 @@ Gnano
 
 <br/>
 
-## den2raw
+### den2raw
 > convert denomination amount to raw amount
 <pre>
 Arguments:
@@ -41,7 +41,7 @@ NanoTools::den2raw( 5, 'NANO' );
 
 <br/>
 
-## raw2den
+### raw2den
 > convert raw amount to denomination amount
 <pre>
 Arguments:
@@ -59,7 +59,7 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
 
 <br/>
 
-## den2den
+### den2den
 > convert amount from a denomination to another
 <pre>
 Arguments:
@@ -78,7 +78,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 
 <br/>
 
-## account_validate
+### account_validate
 > validate nano account
 <pre>
 Arguments:
