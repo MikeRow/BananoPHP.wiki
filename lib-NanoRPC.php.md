@@ -18,7 +18,9 @@ This will set the protocol to HTTPS and some CURL flags
 ```php
 $nanorpc->setSSL('/full/path/to/mycertificate.cert');
 ```
-			
+		
+<br/>
+	
 # Usage
 
 ```php
