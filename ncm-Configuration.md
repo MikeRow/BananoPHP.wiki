@@ -22,8 +22,6 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 > default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
-<br/>
-
 ##### node_file
 
 > absolute path to nano_node
@@ -40,6 +38,8 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 > parameters used for HTTP/RPC connection
 
+<br/>
+
 ## log
 
 ##### save
@@ -54,9 +54,13 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 > days for which a daily log is kept (0 for no limit)
 
+<br/>
+
 ## timezone
 
 > timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+
+<br/>
 
 ## format
 
@@ -71,6 +75,8 @@ Edit php4nano/ncm/data/config.json with you own parameters
 ##### thousand
 
 > character used to divide every thousand part of a number
+
+<br/>
 
 ## ticker
 
@@ -91,6 +97,8 @@ php PATH/php4nano/ncm/ncm.php ticker_update
 
 > favourite versus currencies
 
+<br/>
+
 ## tags
 
 Tags set by you will always take precedence over those of third-party
@@ -102,6 +110,8 @@ Tags set by you will always take precedence over those of third-party
 ##### separator
 
 > character/s used for displaying a tag and its value
+
+<br/>
 
 ## 3tags
 
