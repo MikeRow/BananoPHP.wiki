@@ -20,59 +20,59 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ##### denomination
 
-default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
+_default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano_
 
 ##### node_file
 
-absolute path to nano_node
+_absolute path to nano_node_
 
 ##### data_dir
 
-absolute path to Nano folder
+_absolute path to Nano folder_
 
 ##### connection
 
-type of connection used to call nano_node
+_type of connection used to call nano_node_
 
 ##### rpc
 
-parameters used for HTTP/RPC connection
+_parameters used for HTTP/RPC connection_
 
 ## log
 
 ##### save
 
-enable/disable log saving
+_enable/disable log saving_
 
 ##### privacy
 
-enable/disable logging for sensitive information
+_enable/disable logging for sensitive information_
 
 ##### expiration
 
-days for which a daily log is kept (0 for no limit)
+_days for which a daily log is kept (0 for no limit)_
 
 ## timezone
 
-timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+_timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php_
 
 ## format
 
 ##### timestamp
 
-timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
+_timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php_
 
 ##### decimal
 
-character used to divide the decimal part of a number
+_character used to divide the decimal part of a number_
 
 ##### thousand
 
-character used to divide every thousand part of a number
+_character used to divide every thousand part of a number_
 
 ## ticker
 
-_Tickers and prices are taken from coingecko.com_
+Tickers and prices are taken from coingecko.com
 
 Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker_update' (I suggest execution every 20 minutes)
 
@@ -80,28 +80,28 @@ Also, initialize it by executing it manually the first time
 
 ##### enable
 
-enable/disable ticker option
+_enable/disable ticker option_
 
 ##### fav_vs_currencies
 
-favourite versus currencies
+_favourite versus currencies_
 
 ## tags
 
-**Tags set by you will always take precedence over those of third-party**
+Tags set by you will always take precedence over those of third-party
 
 ##### enable
 
-enable/disable displaying tags
+_enable/disable displaying tags_
 
 ##### separator
 
-character/s used for displaying a tag and its value
+_character/s used for displaying a tag and its value_
 
 ## 3tags
 
-_Third-party tags are taken from mynano.ninja_
+Third-party tags are taken from mynano.ninja
 
 ##### enable
 
-enable/disable third-party tags
+_enable/disable third-party tags_
