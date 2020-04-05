@@ -238,7 +238,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 <br/>
 
 Read full extension call documentation at<br/>
-https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
+https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension
 
 <br/>
 
