@@ -1,5 +1,7 @@
 ## Configuration
 
+<br/>
+
 Include NanoTools.php
 
 ```php
@@ -9,6 +11,8 @@ require_once 'PATH/php4nano/lib/NanoTools.php';
 <br/>
 
 ## Usage
+
+<br/>
 
 #### Accepted denominations:
 <pre>
