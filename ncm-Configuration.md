@@ -72,7 +72,7 @@ character used to divide every thousand part of a number
 
 ## ticker
 
-Tickers and prices are taken from coingecko.com
+<span style="text-decoration:underline">Tickers and prices are taken from coingecko.com</span>
 
 Before enabling the ticker option, crontab 'php PATH/php4nano/ncm/ncm.php ticker_update' (I suggest execution every 20 minutes)
 
@@ -104,13 +104,11 @@ character/s used for displaying a tag and its value
 
 ## 3tags
 
-Third-party tags are taken from mynano.ninja
+<span style="text-decoration:underline">Third-party tags are taken from mynano.ninja</span>
 
 Enable 3tags option and run 'php PATH/php4nano/ncm/ncm.php 3tags_update' to populate third-party tags
 
 You may crontab it to keep it updated
-
----
 
 ##### enable
 
