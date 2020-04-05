@@ -6,7 +6,7 @@ ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=raw_in,raw_out,json_in,json_o
 
 <br/>
 
-## raw_in
+### raw_in
 > skip any input elaboration: tags, non-nano-raw amounts
 
 ```
@@ -15,7 +15,7 @@ ncm wallet_info wallet=wallet_id flags=raw_in
 
 <br/>
 
-## raw_out
+### raw_out
 > skip any output elaboration: tags, non-nano-raw amounts, reading improvements
 
 ```
@@ -24,7 +24,7 @@ ncm wallet_info wallet=wallet_id/tag flags=raw_out
 
 <br/>
 
-## json_in
+### json_in
 > input arguments are taken as json
 
 ```
@@ -33,7 +33,7 @@ ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=json_in
 
 <br/>
 
-## json_out
+### json_out
 > output is provided as json
 
 ```
@@ -42,7 +42,7 @@ ncm wallet_info wallet=wallet_id/tag flags=json_out
 
 <br/>
 
-## call
+### call
 > direct call to defined node connection (bypasses any ncm call override)
 
 ```
@@ -51,7 +51,7 @@ ncm account_key account=account_id/tag flags=call
 
 <br/>
 
-## cli
+### cli
 > direct call to CLI interface (bypasses any ncm call override)
 
 ```
@@ -60,7 +60,7 @@ ncm account_key account=account_id/tag flags=cli
 
 <br/>
 
-## no_confirm
+### no_confirm
 > doesn't ask for confirmations: sending amounts, etc.
 
 ```
@@ -69,7 +69,7 @@ ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag a
 
 <br/>
 
-## no_log
+### no_log
 > doesn't save log regardless of what you set up in config.json
 
 ```
