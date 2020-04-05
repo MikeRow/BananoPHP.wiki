@@ -16,7 +16,7 @@ $nanocli = new NanoCLI('PATH_TO_NANO_NODE');
 
 # Usage
 
-## method as action
+## method as command
 > Read full CLI documentation at https://docs.nano.org/commands/command-line-interface/
 <pre>
 Arguments:
