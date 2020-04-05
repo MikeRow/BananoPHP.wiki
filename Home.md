@@ -3,10 +3,10 @@ Welcome to the php4nano wiki!
 # Index
 
 ### lib
-[NanoCLI.php](lib-NanoCLI.php)<br/>
-[NanoRPC.php](lib-NanoRPC.php)<br/>
-[NanoRPCExtension.php](lib-NanoRPCExtension.php)<br/>
-[NanoTools.php](lib-NanoTools.php)<br/>
+[NanoCLI](lib-NanoCLI)<br/>
+[NanoRPC](lib-NanoRPC)<br/>
+[NanoRPCExtension](lib-NanoRPCExtension)<br/>
+[NanoTools](lib-NanoTools)<br/>
 ### ncm
 [Configuration](ncm-Configuration)<br/>
 [Commands](ncm-Commands)<br/>
