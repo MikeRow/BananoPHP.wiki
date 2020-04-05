@@ -1,5 +1,3 @@
-#### Tips
-
 [Managing raws](Managing-raws)
 
 #### lib
