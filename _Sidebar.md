@@ -11,5 +11,4 @@
 
 [Configuration](ncm-Configuration)<br/>
 [Commands](ncm-Commands)<br/>
-[Flags](ncm-Flags)<br/>
-[Other](ncm-Other)<br/>
+[Options](ncm-Options)<br/>
