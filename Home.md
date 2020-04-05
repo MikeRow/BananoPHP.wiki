@@ -3,3 +3,5 @@
 </p>
 
 # Welcome to php4nano Wiki!
+
+Use PHP 7 or greater, php-curl and php-gmp
