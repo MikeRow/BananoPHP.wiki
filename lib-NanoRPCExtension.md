@@ -1,16 +1,22 @@
 ## Configuration
 
+Use PHP 7 or greater, php-curl and php-gmp
+
 Include NanoRPC.php
 
 ```php
 require_once 'PATH/php4nano/lib/NanoRPC.php';
 ```
 
+<br/>
+
 Include NanoRPCExtension.php
 
 ```php
 require_once 'PATH/php4nano/lib/NanoRPCExtension.php';
 ```
+
+<br/>
 
 Initialize NanoRPCExtension object
 
