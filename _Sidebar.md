@@ -11,3 +11,5 @@
 [Commands](ncm-Commands)<br/>
 [Flags](ncm-Flags)<br/>
 [Other](ncm-Other)<br/>
+<br/>
+[Examples](ncm-Examples)
