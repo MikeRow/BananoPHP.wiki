@@ -217,7 +217,8 @@ ncm tag_remove cat=account tag=test
 
 # Node call
 
-Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+Read full RPC documentation at<br/>
+https://docs.nano.org/commands/rpc-protocol/
 
 <br/>
 
@@ -235,7 +236,8 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 
 # Node extension call
 
-Read full extension call documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
+Read full extension call documentation at<br/>
+https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
 
 <br/>
 
