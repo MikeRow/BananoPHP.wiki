@@ -43,7 +43,7 @@ Arguments:
 <pre>
 Return:
 [
-    balances=
+    balances =
     [
          account_id = (source account)
          [
@@ -53,6 +53,7 @@ Return:
          ...
     ]
 ]
+
 If an error occurs an 'error' field is added
 </pre>
 
@@ -73,6 +74,22 @@ amount=amount,
 sort=asc/desc (default list)
 ]
 </pre>
+<pre>
+Return:
+[
+    balances =
+    [
+         account_id = (source account)
+         [
+             block = block_id (source block)
+             amount = amount (sent amount)
+         ],
+         ...
+    ]
+]
+
+If an error occurs an 'error' field is added
+</pre>
 
 ```php
 $nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']); // Returns an array
@@ -88,6 +105,19 @@ Arguments:
 wallet=wallet_id,
 sort=asc/desc (default list)
 ]
+</pre>
+<pre>
+Return:
+[
+    weight = weight (overall wallet weight)
+    weights =
+    [
+         account_id (in-wallet account) = weight (in-wallet account weight),
+         ...
+    ]
+]
+
+If an error occurs an 'error' field is added
 </pre>
 
 ```php
