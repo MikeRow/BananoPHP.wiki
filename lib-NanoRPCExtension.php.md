@@ -25,7 +25,7 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 This is an extension class, native RPC are still available
 
 ```php
-$nanorpc->account_balance(['account'=>'account_id']); // Returns an array
+$nanorpc->account_balance(['account'=>'account_id']);
 ```
 
 <br/>
@@ -54,7 +54,7 @@ Return:
     ]
 ]
 
-If an error occurs an 'error' field is added
+If an error occurs, an 'error' field is added
 </pre>
 
 ```php
@@ -88,7 +88,7 @@ Return:
     ]
 ]
 
-If an error occurs an 'error' field is added
+If an error occurs, an 'error' field is added
 </pre>
 
 ```php
@@ -117,7 +117,7 @@ Return:
     ]
 ]
 
-If an error occurs an 'error' field is added
+If an error occurs, an 'error' field is added
 </pre>
 
 ```php
