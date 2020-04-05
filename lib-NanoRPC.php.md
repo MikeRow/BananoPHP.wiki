@@ -23,19 +23,15 @@ $nanorpc->setSSL('/full/path/to/mycertificate.cert');
 	
 # Usage
 
-## method
+## action method
 > Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 <pre>
 Arguments:
-[
-    ...
-]
+array
 </pre>
 <pre>
 Return:
-[
-    ...
-]
+array
 </pre>
 
 ```php
