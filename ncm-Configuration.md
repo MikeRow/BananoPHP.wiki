@@ -100,7 +100,7 @@ character/s used for displaying a tag and its value
 
 ## 3tags
 
-Third-party tags are taken from mynano.ninja
+<sup><sub>Third-party tags are taken from mynano.ninja</sub></sup>
 
 ##### enable
 
