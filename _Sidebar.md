@@ -4,4 +4,4 @@
 [NanoRPCExtension.php](lib-NanoRPCExtension.php)
 [NanoTools.php](lib-NanoTools.php)
 ### ncm
-[Configuration](ncm-Configuration.php)
+[Configuration](ncm-Configuration)
