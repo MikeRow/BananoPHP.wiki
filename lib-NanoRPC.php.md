@@ -33,7 +33,7 @@ The return response is stored in
 ```php
 $this->response
 ```
-while the raw JSON is stored in
+The raw response JSON is stored in
 ```php
 $this->response_raw
 ```
