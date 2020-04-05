@@ -1,5 +1,7 @@
 ## Configuration
 
+<br/>
+
 Include NanoCLI.php
 	
 ```php
@@ -17,6 +19,8 @@ $nanocli = new NanoCLI('PATH_TO_NANO_NODE');
 <br/>
 
 ## Usage
+
+<br/>
 
 ### method as command
 > Read full CLI documentation at https://docs.nano.org/commands/command-line-interface/
