@@ -5,3 +5,4 @@
 [NanoTools.php](lib-NanoTools.php)
 ### ncm
 [Configuration](ncm-Configuration)
+[Commands](ncm-Commands)
