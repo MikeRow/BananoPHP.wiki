@@ -10,6 +10,17 @@ require_once 'PATH/php4nano/lib/NanoTools.php';
 
 # Usage
 
+<pre>
+Accepted denominations:
+unano
+mnano
+nano
+knano
+Mnano
+NANO
+Gnano
+</pre>
+
 ## den2raw
 > convert denomination amount to raw amount
 <pre>
