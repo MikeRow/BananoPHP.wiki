@@ -1,6 +1,6 @@
 Welcome to the php4nano wiki!
 
-# Index
+## Index
 
 ### lib
 ***
