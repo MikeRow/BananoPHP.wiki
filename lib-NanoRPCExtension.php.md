@@ -45,13 +45,15 @@ Return:
 [
     balances=
     [
-         account =
+         account_id = (source account)
          [
-             block = block_id
-             amount = amount sent
-         ]
+             block = block_id (source block)
+             amount = amount (sent amount)
+         ],
+         ...
     ]
 ]
+If an error occurs an 'error' field is added
 </pre>
 
 ```php
