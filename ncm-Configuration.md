@@ -21,7 +21,9 @@ Edit php4nano/ncm/data/config.json with you own parameters
 ##### denomination
 
 > default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
-<br/><br/><br/>
+
+<br/>
+
 ##### node_file
 
 > absolute path to nano_node
