@@ -1,7 +1,5 @@
 ## Configuration
 
-Use PHP 7 or greater, php-curl and php-gmp
-
 <br/>
 
 Include NanoRPC.php
@@ -29,6 +27,8 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 <br/>
 
 ## Usage
+
+<br/>
 
 This is an extension class, native RPC are still available
 
