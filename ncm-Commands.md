@@ -6,14 +6,14 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 
 <br/>
 
-# ncm dedicated
+## ncm dedicated
 
-## init
+### init
 > initialization
 
 <br/>
 
-## status
+### status
 > print node summary
 
 <pre>
@@ -30,7 +30,7 @@ ncm status sync=true
 
 <br/>
 
-## account_info
+### account_info
 > print account info (override regular call)
 <pre>
 Arguments:
@@ -43,12 +43,12 @@ ncm account_info account=account_id/tag
 
 <br/>
 
-## wallet_list
+### wallet_list
 > print all wallets summary
 
 <br/>
 
-## wallet_info
+### wallet_info
 > print wallet summary (override regular call)
 <pre>
 Arguments:
@@ -61,7 +61,7 @@ ncm wallet_info wallet=wallet_id/tag
 
 <br/>
 
-## wallet_weight
+### wallet_weight
 > print wallet weight (override regular extension call)
 <pre>
 Arguments:
@@ -74,7 +74,7 @@ ncm wallet_weight wallet=wallet_id/tag
 
 <br/>
 
-## delegators
+### delegators
 > print account's delegators summary (override regular call)
 <pre>
 Arguments:
@@ -92,7 +92,7 @@ ncm delegators account=account_id/tag limit=100 balance_min=10000 balance_max=20
 
 <br/>
 
-## representatives
+### representatives
 > print representatives and their weight (override regular call)
 <pre>
 Arguments:
@@ -108,7 +108,7 @@ ncm representatives limit=100 weight_min=10000 weight_max=200000
 
 <br/>
 
-## representatives_online
+### representatives_online
 > print online representatives (override regular call)
 <pre>
 Arguments:
@@ -125,7 +125,7 @@ ncm representatives_online limit=100 weight_min=10000 weight_max=200000
 
 <br/>
 
-## ticker
+### ticker
 > print latest NANO price compared to favourite vs currencies (if ticker enabled)
 <pre>
 Arguments:
@@ -141,32 +141,32 @@ ncm ticker amount=5.5-USD
 
 <br/>
 
-## ticker_update
+### ticker_update
 > update ticker.json
 
 <br/>
 
-## 3tags_update
+### 3tags_update
 > update 3tags.json
 
 <br/>
 
-## config
+### config
 > print config.json
 
 <br/>
 
-## tags
+### tags
 > print tags.json
 
 <br/>
 
-## 3tags
+### 3tags
 > print 3tags.json (if 3tags enabled)
 
 <br/>
 
-## tag_add
+### tag_add
 > add tag
 <pre>
 Arguments:
@@ -181,7 +181,7 @@ ncm tag_add cat=account tag=test value=account_id
 
 <br/>
 
-## tag_edit
+### tag_edit
 > edit tag
 <pre>
 Arguments:
@@ -196,7 +196,7 @@ ncm tag_edit cat=account tag=test value=account_id
 
 <br/>
 
-## tag_remove
+### tag_remove
 > remove tag
 <pre>
 Arguments:
@@ -210,12 +210,12 @@ ncm tag_remove cat=account tag=test
 
 <br/>
 
-## updates
+### updates
 > check for ncm and nano_node updates
 
 <br/>
 
-# Node call
+## Node call
 
 Read full RPC documentation at<br/>
 https://docs.nano.org/commands/rpc-protocol/
@@ -234,7 +234,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 
 <br/>
 
-# Node extension call
+## Node extension call
 
 Read full extension call documentation at<br/>
 https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
