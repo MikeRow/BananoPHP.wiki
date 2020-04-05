@@ -1,3 +1,7 @@
+## Flags
+
+<br/>
+
 Multiple flags must be combined in the same argument
 			
 ```
@@ -74,4 +78,21 @@ ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag a
 
 ```
 ncm wallet_info wallet=wallet_id/tag flags=no_log
+```
+
+<br/>
+
+## Caller Identification
+
+<br/>
+
+### callerID
+
+> track the executioner, actually it appears only in logs
+
+```
+ncm wallet_info wallet=wallet_id/tag (if not specified, it's set to 'default' value)
+```
+```
+ncm wallet_info wallet=wallet_id/tag callerID=linux-server
 ```
