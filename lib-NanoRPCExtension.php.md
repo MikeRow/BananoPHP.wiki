@@ -22,6 +22,10 @@ $nanorpc = new NanoRPCExtension( 'localhost', '7076' );
 
 This is an extension class, native RPC are still available
 
+```php
+$nanorpc->account_balance(['account'=>'account_id']); // Returns an array
+```
+
 ## wallet_wipe
 send all funds from wallet to destination account
 <pre>
