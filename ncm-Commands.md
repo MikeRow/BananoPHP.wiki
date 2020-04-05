@@ -8,6 +8,8 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 
 ## ncm dedicated
 
+<br/>
+
 ### status
 > print node summary
 
@@ -212,6 +214,8 @@ ncm tag_remove cat=account tag=test
 
 ## Node call
 
+<br/>
+
 Read full RPC documentation at<br/>
 https://docs.nano.org/commands/rpc-protocol/
 
@@ -230,6 +234,8 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 <br/>
 
 ## Node extension call
+
+<br/>
 
 Read full extension call documentation at<br/>
 https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension.php
