@@ -29,6 +29,8 @@ $nanorpc->account_balance(['account'=>'account_id']); // Returns an array
 
 Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
+<br/>
+
 The return response is stored in 
 ```php
 $this->response
