@@ -12,4 +12,4 @@
 [Flags](ncm-Flags)<br/>
 [Other](ncm-Other)<br/>
 
-<sub>[Examples](ncm-Examples)</sub>
+<sup>[Examples](ncm-Examples)</sup>
