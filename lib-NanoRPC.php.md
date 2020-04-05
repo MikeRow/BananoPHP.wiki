@@ -63,7 +63,7 @@ $this->node_error
 
 <br/>
 
-When a cURL call fails for any reason, it will return FALSE and put the error message in 
+When cURL call fails for any reason, it will return FALSE and put the error message in 
 ```php
 $this->error
 ```
