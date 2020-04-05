@@ -1,4 +1,4 @@
-# Input methods
+### Input methods
 
 Array input is given by comma separating its elements
 
