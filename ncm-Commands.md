@@ -120,6 +120,11 @@ ncm representatives_online limit=100 weight_min=10000 weight_max=200000
 
 <br/>
 
+### config
+> print config.json
+
+<br/>
+
 ### ticker
 > print latest NANO price compared to favourite vs currencies (if ticker enabled)
 <pre>
@@ -141,23 +146,18 @@ ncm ticker amount=5.5-USD
 
 <br/>
 
+### 3tags
+> print 3tags.json (if 3tags enabled)
+
+<br/>
+
 ### 3tags_update
 > update 3tags.json
 
 <br/>
 
-### config
-> print config.json
-
-<br/>
-
 ### tags
 > print tags.json
-
-<br/>
-
-### 3tags
-> print 3tags.json (if 3tags enabled)
 
 <br/>
 
