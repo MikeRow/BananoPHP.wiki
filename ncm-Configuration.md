@@ -16,37 +16,37 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ### nano
 
-#### denomination
+##### denomination
 
 default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
-#### node_file
+##### node_file
 
 absolute path to nano_node
 
-#### data_dir
+##### data_dir
 
 absolute path to Nano folder
 
-#### connection
+##### connection
 
 type of connection used to call nano_node
 
-#### rpc
+##### rpc
 
 parameters used for HTTP/RPC connection
 
 ### log
 
-#### save
+##### save
 
 enable/disable log saving
 
-#### privacy
+##### privacy
 
 enable/disable logging for sensitive information
 
-#### expiration
+##### expiration
 
 days for which a daily log is kept (0 for no limit)
 
