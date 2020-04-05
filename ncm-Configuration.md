@@ -14,9 +14,9 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 <br/>
 
-# Details for config.json
+## Details for config.json
 
-## nano
+### nano
 
 ##### denomination
 
@@ -40,7 +40,7 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 <br/>
 
-## log
+### log
 
 ##### save
 
@@ -56,13 +56,13 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 <br/>
 
-## timezone
+### timezone
 
 > timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
 
 <br/>
 
-## format
+### format
 
 ##### timestamp
 
@@ -78,7 +78,7 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 <br/>
 
-## ticker
+### ticker
 
 Tickers and prices are taken from coingecko.com
 
@@ -101,7 +101,7 @@ php PATH/php4nano/ncm/ncm.php ticker_update
 
 <br/>
 
-## tags
+### tags
 
 Tags set by you will always take precedence over those of third-party
 
@@ -115,7 +115,7 @@ Tags set by you will always take precedence over those of third-party
 
 <br/>
 
-## 3tags
+### 3tags
 
 Third-party tags are taken from mynano.ninja
 
