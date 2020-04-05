@@ -100,7 +100,11 @@ character/s used for displaying a tag and its value
 
 > Third-party tags are taken from mynano.ninja
 
-Enable 3tags option and run 'php PATH/php4nano/ncm/ncm.php 3tags_update' to populate third-party tags. You may crontab it to keep it updated
+Enable 3tags option and run
+```
+php PATH/php4nano/ncm/ncm.php 3tags_update
+```
+to populate third-party tags. You may crontab it to keep it updated
 
 ##### enable
 
