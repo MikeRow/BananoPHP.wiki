@@ -5,7 +5,7 @@
 Include NanoTools.php
 
 ```php
-require_once 'PATH/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoTools.php';
 ```
 
 <br/>
