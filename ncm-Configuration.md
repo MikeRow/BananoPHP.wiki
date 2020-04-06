@@ -6,7 +6,7 @@ php path/to/php4nano/ncm/ncm.php init
 
 <br/>
 
-Create a shortcut for ncm.php in .bashrc:
+Create a shortcut for ncm.php in .bashrc
 
 ```
 alias ncm='php path/to/php4nano/ncm/ncm.php'
