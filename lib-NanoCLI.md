@@ -34,7 +34,7 @@ array
 </pre>
 	
 ```php
-$nanocli->account_key(['account'=>'account_id']);
+$nanocli->account_key( ['account'=>'account_id'] );
 ```
 
 <br/>
