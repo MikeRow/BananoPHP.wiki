@@ -42,7 +42,7 @@ $nanorpc->setSSL( 'path/to/mycertificate.cert' );
 This is an extension class, native RPC are still available
 
 ```php
-$nanorpc->account_balance(['account'=>'account_id']);
+$nanorpc->account_balance( ['account'=>'account_id'] );
 ```
 
 <br/>
@@ -75,7 +75,7 @@ If an error occurs, an 'error' field is added
 </pre>
 
 ```php
-$nanorpc->wallet_wipe(['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc']);
+$nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc'] );
 ```
 
 <br/>
@@ -109,7 +109,7 @@ If an error occurs, an 'error' field is added
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc']);
+$nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc'] );
 ```
 
 <br/>
@@ -138,5 +138,5 @@ If an error occurs, an 'error' field is added
 </pre>
 
 ```php
-$nanorpc->wallet_weight(['wallet'=>'wallet_id','sort'=>'desc']);
+$nanorpc->wallet_weight( ['wallet'=>'wallet_id','sort'=>'desc'] );
 ```
