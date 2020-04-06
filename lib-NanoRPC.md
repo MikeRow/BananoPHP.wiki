@@ -13,7 +13,7 @@ require_once 'PATH/php4nano/lib/NanoRPC.php';
 Initialize NanoRPC object
 
 ```php
-$nanorpc = new NanoRPC( 'localhost', '7076' );
+$nanorpc = new NanoRPC( 'host', 'port' );
 ```
 
 <br/>
