@@ -13,7 +13,7 @@ require_once 'PATH/php4nano/lib/NanoCLI.php';
 Initialize NanoCLI object
 
 ```php
-$nanocli = new NanoCLI('PATH_TO_NANO_NODE');
+$nanocli = new NanoCLI('/full/path/to/nano_node');
 ```
 
 <br/>
