@@ -1,7 +1,7 @@
 Initialize ncm
 
 ```
-php PATH/php4nano/ncm/ncm.php init
+php path/to/php4nano/ncm/ncm.php init
 ```
 
 <br/>
@@ -9,7 +9,7 @@ php PATH/php4nano/ncm/ncm.php init
 Create a shortcut for ncm.php in .bashrc:
 
 ```
-alias ncm='php PATH/php4nano/ncm/ncm.php'
+alias ncm='php path/to/php4nano/ncm/ncm.php'
 ```
 
 <br/>
@@ -38,7 +38,7 @@ Edit php4nano/ncm/data/config.json with you own parameters
 
 ##### connection
 
-> type of connection used to call nano_node
+> type of connection used to call nano_node, available: rpc
 
 ##### rpc
 
