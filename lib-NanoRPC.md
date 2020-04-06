@@ -5,7 +5,7 @@
 Include NanoRPC.php
 
 ```php
-require_once 'PATH/php4nano/lib/NanoRPC.php';
+require_once 'path/to/php4nano/lib/NanoRPC.php';
 ```
 
 <br/>
@@ -22,7 +22,7 @@ If you wish to setup a SSL connection you can set an optional CA certificate or 
 This will set the protocol to HTTPS and some CURL flags
 	
 ```php
-$nanorpc->setSSL('/full/path/to/mycertificate.cert');
+$nanorpc->setSSL( 'path/to/mycertificate.cert' );
 ```
 		
 <br/>
