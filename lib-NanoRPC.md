@@ -43,7 +43,7 @@ array
 </pre>
 
 ```php
-$nanorpc->account_balance(['account'=>'account_id']);
+$nanorpc->account_balance( ['account'=>'account_id'] );
 ```
 
 
