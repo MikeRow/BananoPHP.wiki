@@ -21,7 +21,16 @@ require_once 'PATH/php4nano/lib/NanoRPCExtension.php';
 Initialize NanoRPCExtension object
 
 ```php
-$nanorpc = new NanoRPCExtension( 'localhost', '7076' );
+$nanorpc = new NanoRPCExtension( 'target', 'port' );
+```
+
+<br/>
+
+If you wish to setup a SSL connection you can set an optional CA certificate or leave blank<br/>
+This will set the protocol to HTTPS and some CURL flags
+	
+```php
+$nanorpc->setSSL('/full/path/to/mycertificate.cert');
 ```
 
 <br/>
