@@ -5,7 +5,7 @@
 Include NanoCLI.php
 	
 ```php
-require_once 'PATH/php4nano/lib/NanoCLI.php';
+require_once '/full/path/to/php4nano/lib/NanoCLI.php';
 ```
 
 <br/>
