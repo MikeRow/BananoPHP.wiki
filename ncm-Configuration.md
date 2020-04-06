@@ -33,19 +33,19 @@ php4nano/ncm/data/config.json
 
 ##### node_file
 
-> absolute path to nano_node
+> (string) absolute path to nano_node
 
 ##### data_dir
 
-> absolute path to Nano folder
+> (string) absolute path to Nano folder
 
 ##### connection
 
-> type of connection used to call nano_node, available: rpc
+> (string) type of connection used to call nano_node, accepted: rpc
 
 ##### rpc
 
-> parameters used for HTTP/RPC connection
+> parameters used for RPC connection
 
 <br/>
 
@@ -53,21 +53,21 @@ php4nano/ncm/data/config.json
 
 ##### save
 
-> enable/disable log saving
+> (bool) enable/disable log saving
 
 ##### privacy
 
-> enable/disable logging for sensitive information
+> (bool) enable/disable logging for sensitive information
 
 ##### expiration
 
-> days for which a daily log is kept (0 for no limit)
+> (int) days for which a daily log is kept (0 for no limit)
 
 <br/>
 
 ### timezone
 
-> timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+> (string) timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
 
 <br/>
 
@@ -75,15 +75,15 @@ php4nano/ncm/data/config.json
 
 ##### timestamp
 
-> timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
+> (string) timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
 
 ##### decimal
 
-> character used to divide the decimal part of a number
+> (string) character used to divide the decimal part of a number
 
 ##### thousand
 
-> character used to divide every thousand part of a number
+> (string) character used to divide every thousand part of a number
 
 <br/>
 
@@ -100,11 +100,11 @@ php PATH/php4nano/ncm/ncm.php ticker_update
 
 ##### enable
 
-> enable/disable ticker option
+> (bool) enable/disable ticker option
 
 ##### fav_vs_currencies
 
-> favourite versus currencies
+> (string) favourite versus currencies ticker comma separated
 
 <br/>
 
@@ -114,11 +114,11 @@ Tags set by you will always take precedence over those of third-party
 
 ##### enable
 
-> enable/disable displaying tags
+> (bool) enable/disable displaying tags
 
 ##### separator
 
-> character/s used for displaying a tag and its value
+> (string) character/s used for displaying a tag and its value
 
 <br/>
 
@@ -135,4 +135,4 @@ php PATH/php4nano/ncm/ncm.php 3tags_update
 
 ##### enable
 
-> enable/disable third-party tags
+> (bool) enable/disable third-party tags
