@@ -6,4 +6,8 @@
 
 <br/>
 
-Use PHP 7 or greater, php-curl and php-gmp
+## Requirments
+
+- PHP 7 or greater (64bit)
+- php-curl
+- php-gmp
