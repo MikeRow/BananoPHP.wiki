@@ -6,7 +6,7 @@
 
 <br/>
 
-## Requirments
+## Requirements
 
 - PHP 7 or greater (64bit)
 - php-curl
