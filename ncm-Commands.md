@@ -211,8 +211,13 @@ ncm tag_remove cat=account tag=test
 > check for ncm and nano_node updates
 <pre>
 Arguments:
-node = bool (default false)
+node = bool (default false, off) (search for nano_node updates)
 </pre>
+
+```
+ncm updates
+ncm updates node=true
+```
 
 <br/>
 
