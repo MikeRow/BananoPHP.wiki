@@ -11,11 +11,11 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 <br/>
 
 ### status
-> print node summary
+> print node summary and optionally check for node synchronization info (blocks, version)
 
 <pre>
 Arguments:
-sync = bool (default false, off) (third-party sync info are taken from mynano.ninja)
+sync = bool (default false, off) (third-party sync info are taken from mynano.ninja and github)
 </pre>
 
 ```
