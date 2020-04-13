@@ -29,7 +29,8 @@ php4nano/ncm/data/config.json
 
 ##### denomination
 
-> (string) default Nano input/output denomination, accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
+> (string) default Nano input/output denomination
+> accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ##### node_file
 
