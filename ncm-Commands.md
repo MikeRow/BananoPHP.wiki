@@ -15,7 +15,7 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 
 <pre>
 Arguments:
-sync = bool (default false, off) (third-party sync info are taken from mynano.ninja and github)
+sync = bool (default false, off) (third-party sync info are taken from mynano.ninja and github.com)
 </pre>
 
 ```
