@@ -42,7 +42,8 @@ php4nano/ncm/data/config.json
 
 ##### connection
 
-> (string) type of connection used to call nano_node, accepted: rpc
+> (string) type of connection used to call nano_node <br/>
+> accepted: rpc
 
 ##### rpc
 
