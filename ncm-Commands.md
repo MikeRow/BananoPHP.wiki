@@ -11,7 +11,7 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 <br/>
 
 ### status
-> print node summary and optionally check for blocks and version synchronization
+> print node summary informations
 
 ```
 ncm status
