@@ -32,6 +32,22 @@ ncm account_info account=account_id/tag
 
 <br/>
 
+### block_count
+> print block count
+<pre>
+Arguments:
+sync = bool (default false, off) (third-party sync info are taken from mynano.ninja)
+</pre>
+
+```
+ncm block_count
+```
+```
+ncm block_count sync=true
+```
+
+<br/>
+
 ### delegators
 > print account's delegators summary (override regular call)
 <pre>
