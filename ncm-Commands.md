@@ -35,6 +35,10 @@ ncm account_info account=account_id/tag
 ### wallet_list
 > print all wallets summary
 
+```
+ncm wallet_list
+```
+
 <br/>
 
 ### wallet_info
@@ -117,6 +121,10 @@ ncm representatives_online limit=100 weight_min=10000 weight_max=200000
 ### config
 > print config.json
 
+```
+ncm config
+```
+
 <br/>
 
 ### ticker
@@ -138,20 +146,33 @@ ncm ticker amount=5.5-USD
 ### ticker_update
 > update ticker.json
 
+```
+ncm ticker_update
+```
+
 <br/>
 
 ### 3tags
 > print 3tags.json (if 3tags enabled)
+
+```
+ncm 3tags
+```
 
 <br/>
 
 ### 3tags_update
 > update 3tags.json
 
+```
+ncm 3tags_update
+```
+
 <br/>
 
 ### tags
 > print tags.json
+
 
 <br/>
 
