@@ -32,41 +32,6 @@ ncm account_info account=account_id/tag
 
 <br/>
 
-### wallet_list
-> print all wallets summary
-
-```
-ncm wallet_list
-```
-
-<br/>
-
-### wallet_info
-> print wallet summary (override regular call)
-<pre>
-Arguments:
-wallet = wallet_id/tag
-</pre>
-
-```
-ncm wallet_info wallet=wallet_id/tag
-```
-
-<br/>
-
-### wallet_weight
-> print wallet weight (override regular extension call)
-<pre>
-Arguments:
-wallet = wallet_id/tag
-</pre>
-
-```
-ncm wallet_weight wallet=wallet_id/tag
-```
-
-<br/>
-
 ### delegators
 > print account's delegators summary (override regular call)
 <pre>
@@ -219,6 +184,41 @@ ncm 3tags
 
 ```
 ncm 3tags_update
+```
+
+<br/>
+
+### wallet_info
+> print wallet summary (override regular call)
+<pre>
+Arguments:
+wallet = wallet_id/tag
+</pre>
+
+```
+ncm wallet_info wallet=wallet_id/tag
+```
+
+<br/>
+
+### wallet_list
+> print all wallets summary
+
+```
+ncm wallet_list
+```
+
+<br/>
+
+### wallet_weight
+> print wallet weight (override regular extension call)
+<pre>
+Arguments:
+wallet = wallet_id/tag
+</pre>
+
+```
+ncm wallet_weight wallet=wallet_id/tag
 ```
 
 <br/>
