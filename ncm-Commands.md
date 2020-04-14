@@ -1,7 +1,24 @@
-Array input is given by comma separating its elements
+Array input is given by separating its elements with comma
 
 ```
 ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
+```
+
+<br/>
+
+Amount, balance, weight, etc. input is given in 4 different ways
+
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5 (default Nano denomination in config.json)
+```
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-knano (in-line Nano denomination)
+```
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD (in ticker value, if ticker is enabled in config.json)
+```
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-raw (raw Nano amount)
 ```
 
 <br/>
