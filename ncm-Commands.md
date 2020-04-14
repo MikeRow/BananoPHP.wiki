@@ -83,15 +83,6 @@ ncm representatives_online limit=100 weight_min=10000 weight_max=200000
 
 <br/>
 
-### config
-> print config.json
-
-```
-ncm config
-```
-
-<br/>
-
 ### ticker
 > print latest NANO price compared to favourite vs currencies (if ticker enabled)
 <pre>
