@@ -12,8 +12,6 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 
 Amount, balance, weight, etc. input is given in 4 different ways
 
-<br/>
-
 - default Nano denomination in config.json
 
 ```
