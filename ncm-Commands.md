@@ -152,24 +152,6 @@ ncm ticker_update
 
 <br/>
 
-### 3tags
-> print 3tags.json (if 3tags enabled)
-
-```
-ncm 3tags
-```
-
-<br/>
-
-### 3tags_update
-> update 3tags.json
-
-```
-ncm 3tags_update
-```
-
-<br/>
-
 ### tags
 > print tags.json
 
@@ -220,6 +202,24 @@ tag = tag
 ```
 ncm tag_remove cat=account tag=test
 ```
+
+### 3tags
+> print 3tags.json (if 3tags enabled)
+
+```
+ncm 3tags
+```
+
+<br/>
+
+### 3tags_update
+> update 3tags.json
+
+```
+ncm 3tags_update
+```
+
+<br/>
 
 <br/>
 
