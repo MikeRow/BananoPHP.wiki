@@ -33,7 +33,7 @@ ncm account_info account=account_id/tag
 <br/>
 
 ### block_count
-> print block count
+> print block count (override regular call)
 <pre>
 Arguments:
 sync = bool (default false, off) (third-party sync info are taken from mynano.ninja)
@@ -191,6 +191,22 @@ ncm 3tags
 
 ```
 ncm 3tags_update
+```
+
+<br/>
+
+### version
+> print node version (override regular call)
+<pre>
+Arguments:
+updates = bool (default false, off) (updates info are taken from github.com)
+</pre>
+
+```
+ncm version
+```
+```
+ncm version updates=true
 ```
 
 <br/>
