@@ -173,6 +173,9 @@ ncm 3tags_update
 ### tags
 > print tags.json
 
+```
+ncm tags
+```
 
 <br/>
 
