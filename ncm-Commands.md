@@ -107,7 +107,7 @@ amount=float (default 1)
 </pre>
 
 ```
-ncm ticker amount=5 (no ticker specification means in default Nano denomination)
+ncm ticker amount=5
 ```
 ```
 ncm ticker amount=5.5-USD
