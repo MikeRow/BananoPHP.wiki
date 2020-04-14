@@ -1,3 +1,7 @@
+## Introduction
+
+<br/>
+
 Array input is given by separating its elements with comma
 
 ```
