@@ -203,6 +203,8 @@ tag = tag
 ncm tag_remove cat=account tag=test
 ```
 
+<br/>
+
 ### 3tags
 > print 3tags.json (if 3tags enabled)
 
@@ -218,8 +220,6 @@ ncm 3tags
 ```
 ncm 3tags_update
 ```
-
-<br/>
 
 <br/>
 
