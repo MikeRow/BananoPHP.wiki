@@ -69,7 +69,8 @@ php4nano/ncm/data/config.json
 
 ### timezone
 
-> (string) timezone for displaying dates, supported: https://www.php.net/manual/en/timezones.php
+> (string) timezone for displaying dates <br/>
+> accepted: https://www.php.net/manual/en/timezones.php
 
 <br/>
 
@@ -77,7 +78,8 @@ php4nano/ncm/data/config.json
 
 ##### timestamp
 
-> (string) timestamp format for displaying dates, supported: https://www.php.net/manual/en/function.date.php
+> (string) timestamp format for displaying dates <br/>
+> accepted: https://www.php.net/manual/en/function.date.php
 
 ##### decimal
 
@@ -97,7 +99,7 @@ Tickers and prices are taken from coingecko.com
 
 Crontab (once every 20 minutes) and run:
 ```
-php PATH/php4nano/ncm/ncm.php ticker_update
+php path/to/php4nano/ncm/ncm.php ticker_update
 ```
 
 ##### enable
@@ -132,7 +134,7 @@ Third-party tags are taken from mynano.ninja
 
 Crontab (once every 6 hours) and run:
 ```
-php PATH/php4nano/ncm/ncm.php 3tags_update
+php path/to/php4nano/ncm/ncm.php 3tags_update
 ```
 
 ##### enable
