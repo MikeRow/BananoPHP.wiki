@@ -97,9 +97,9 @@ Tickers and prices are taken from coingecko.com
 
 #### Operations prior to enabling:
 
-Crontab (once every 20 minutes) and run:
+Crontab (*/20 * * * *) and run:
 ```
-php path/to/php4nano/ncm/ncm.php ticker_update
+php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 ```
 
 ##### enable
@@ -132,9 +132,9 @@ Third-party tags are taken from mynano.ninja
 
 #### Operations prior to enabling:
 
-Crontab (once every 6 hours) and run:
+Crontab (5 */6 * * *) and run:
 ```
-php path/to/php4nano/ncm/ncm.php 3tags_update
+php path/to/php4nano/ncm/ncm.php 3tags_update callerID=crontab
 ```
 
 ##### enable
