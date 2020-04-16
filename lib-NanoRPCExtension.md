@@ -21,7 +21,7 @@ require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 Initialize NanoRPCExtension object
 
 ```php
-$nanorpc = new NanoRPCExtension( 'target', 'port' );
+$nanorpc = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'target', 'port' );
 ```
 
 <br/>
