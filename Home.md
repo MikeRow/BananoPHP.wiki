@@ -12,3 +12,4 @@
 - php-curl
 - php-gmp
 - php-mbstring
+- php-openssl
