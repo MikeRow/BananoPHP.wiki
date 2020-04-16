@@ -209,20 +209,20 @@ ncm tag_remove cat=account tag=test
 
 <br/>
 
-### 3tags
-> print 3tags.json (if 3tags enabled)
+### tags3
+> print tags3.json (if tags3 enabled)
 
 ```
-ncm 3tags
+ncm tags3
 ```
 
 <br/>
 
-### 3tags_update
-> update 3tags.json
+### tags3_update
+> update tags3.json
 
 ```
-ncm 3tags_update
+ncm tags3_update
 ```
 
 <br/>
