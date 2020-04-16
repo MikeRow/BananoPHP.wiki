@@ -134,7 +134,7 @@ Third-party tags are taken from mynano.ninja
 
 Crontab (5 */6 * * *) and run:
 ```
-php path/to/php4nano/ncm/ncm.php 3tags_update callerID=crontab
+php path/to/php4nano/ncm/ncm.php tags3_update callerID=crontab
 ```
 
 ##### enable
