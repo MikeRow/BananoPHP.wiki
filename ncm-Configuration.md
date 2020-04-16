@@ -126,7 +126,7 @@ Tags set by you will always take precedence over those of third-party
 
 <br/>
 
-### 3tags
+### tags3
 
 Third-party tags are taken from mynano.ninja
 
