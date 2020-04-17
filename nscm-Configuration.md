@@ -1,4 +1,5 @@
-**Setup ncm in every node you wish to monitor: [https://github.com/mikerow/php4nano/wiki/ncm-Configuration](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)**
+**Setup ncm in every node you wish to monitor <br/>
+[https://github.com/mikerow/php4nano/wiki/ncm-Configuration](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)**
 
 <br/>
 
