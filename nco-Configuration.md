@@ -2,36 +2,36 @@
 
 <br/>
 
-Before using nscm you need to configure ncm on each node you want to monitor
+Before using nco you need to configure ncm on each node you want to monitor
 
 <br/>
 
 Initialize nscm
 
 ```
-php path/to/php4nano/nscm/nscm.php init
+php path/to/php4nano/nco/nco.php init
 ```
 
 <br/>
 
-Create a shortcut for nscm.php in .bashrc
+Create a shortcut for nco.php in .bashrc
 
 ```
-alias nscm='php path/to/php4nano/nscm/nscm.php'
-```
-
-<br/>
-
-Edit with you own parameters
-```
-php4nano/nscm/data/config.json
+alias nco='php path/to/php4nano/nco/nco.php'
 ```
 
 <br/>
 
 Edit with you own parameters
 ```
-php4nano/nscm/data/nodes.json
+php4nano/nco/data/config.json
+```
+
+<br/>
+
+Edit with you own parameters
+```
+php4nano/nco/data/nodes.json
 ```
 
 <br/>
