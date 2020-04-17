@@ -2,7 +2,7 @@
 > print nodes general informations (version, uptime, blockchain size)
 
 ```
-nscm general
+nco general
 ```
 
 <br/>
@@ -11,7 +11,7 @@ nscm general
 > print nodes synchronization informations (block, peers, online representatives, online weight)
 
 ```
-nscm sync
+nco sync
 ```
 
 <br/>
@@ -20,7 +20,5 @@ nscm sync
 > print nodes wallets informations (balances, pendings, weights, count, accounts)
 
 ```
-nscm wallets
+nco wallets
 ```
-
-<br/>
