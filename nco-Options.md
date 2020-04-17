@@ -5,7 +5,7 @@
 Multiple flags must be combined in the same argument
 			
 ```
-nscm sync flags=json_out,no_refresh
+nco sync flags=json_out,no_refresh
 ```
 
 <br/>
@@ -14,7 +14,7 @@ nscm sync flags=json_out,no_refresh
 > output is provided as json
 
 ```
-nscm sync flags=json_out
+nco sync flags=json_out
 ```
 
 <br/>
@@ -23,5 +23,5 @@ nscm sync flags=json_out
 > nodes informations aren't automatically updated
 
 ```
-nscm sync flags=no_refresh
+nco sync flags=no_refresh
 ```
