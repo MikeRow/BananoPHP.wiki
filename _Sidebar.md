@@ -13,4 +13,10 @@
 [Commands](ncm-Commands)<br/>
 [Options](ncm-Options)<br/>
 
+#### nscm
+
+[Configuration](nscm-Configuration)<br/>
+[Commands](nscm-Commands)<br/>
+[Options](nscm-Options)<br/>
+
 <br/>
