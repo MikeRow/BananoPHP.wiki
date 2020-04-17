@@ -1,5 +1,5 @@
 Before using nscm you need to configure ncm on each node you want to monitor <br/>
-[https://github.com/mikerow/php4nano/wiki/ncm-Configuration](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)**
+[https://github.com/mikerow/php4nano/wiki/ncm-Configuration](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)
 
 <br/>
 
