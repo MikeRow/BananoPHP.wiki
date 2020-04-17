@@ -53,7 +53,7 @@ php4nano/nscm/data/nodes.json
 ### delay
 
 > (int) data updating time in seconds <br/>
-> note: due to nano_node --wallet_list CLI command slowness, you may experience an higher delay
+> note: due to nano_node --wallet_list slowness, you may experience an higher delay
 
 <br/>
 
@@ -85,3 +85,26 @@ php4nano/nscm/data/nodes.json
 
 <br/>
 
+Edit the first (default) entry with your node parameters and add other nodes, example:
+
+```json
+{
+    "node1-tag": {
+        "hostname": "192.168.1.45",
+        "username": "nano",
+        "password": "",
+        "key_path": "/home/nano/SSH/node1",
+        "auth_type": "key",
+        "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
+    },
+    "node2-tag": {
+        "hostname": "192.168.1.95",
+        "username": "nano",
+        "password": "DoOneThingAndDoitWell",
+        "key_path": "",
+        "auth_type": "pass",
+        "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
+    }
+}
+```
+</pre>
