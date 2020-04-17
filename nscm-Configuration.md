@@ -1,5 +1,4 @@
-Setup ncm in every node you wish to monitor <br/>
-[Wiki](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)
+**Setup ncm in every node you wish to monitor: [https://github.com/mikerow/php4nano/wiki/ncm-Configuration](https://github.com/mikerow/php4nano/wiki/ncm-Configuration)**
 
 <br/>
 
@@ -14,7 +13,7 @@ php path/to/php4nano/nscm/nscm.php init
 Create a shortcut for nscm.php in .bashrc
 
 ```
-alias nscm='php path/to/php4nano/ncm/nscm.php'
+alias nscm='php path/to/php4nano/nscm/nscm.php'
 ```
 
 <br/>
