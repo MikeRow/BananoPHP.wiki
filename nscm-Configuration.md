@@ -47,8 +47,8 @@ php4nano/nscm/data/nodes.json
 
 ### delay
 
-> (int) waiting time between calls <br/>
-> note: due to delay in connecting to the node and calling it, you may experience an higher delay
+> (int) data updating time in seconds <br/>
+> note: due to nano_node --wallet_list CLI command slowness, you may experience an higher delay
 
 <br/>
 
@@ -73,3 +73,10 @@ php4nano/nscm/data/nodes.json
 ##### thousand
 
 > (string) character used to divide every thousand part of a number
+
+<br/>
+
+## Details for nodes.json
+
+<br/>
+
