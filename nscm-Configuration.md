@@ -1,3 +1,5 @@
+<br/>
+
 Before using nscm you need to configure ncm on each node you want to monitor
 
 <br/>
