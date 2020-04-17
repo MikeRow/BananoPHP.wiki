@@ -45,9 +45,10 @@ php4nano/nscm/data/nodes.json
 
 <br/>
 
-### refresh
+### delay
 
-> (int) waiting time between calls
+> (int) waiting time between calls <br/>
+> note: due to delay in connecting to the node and calling it, you may experience an higher delay
 
 <br/>
 
