@@ -85,7 +85,7 @@ php4nano/nscm/data/nodes.json
 
 <br/>
 
-Edit the first (default) entry with your node parameters and eventually add other nodes, example:
+Edit the default configuration to that of your nodes, example:
 
 ```json
 {
