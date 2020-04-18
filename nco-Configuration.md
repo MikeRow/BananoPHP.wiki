@@ -86,25 +86,27 @@ php4nano/nco/data/nodes.json
 
 ## Details for nodes.json
 
+Authentication to the nodes occurs through the common SSH
+
 <br/>
 
 #### hostname
-> node address
+> target address
 
 #### username
-> node SSH username
+> login username
 
 #### password
-> node SSH password
+> login password
 
 #### key_path
 > path to local private key file
 
 #### auth_type
-> accepted: password,key,protected-key
+> accepted: password, key, protected-key
 
 #### ncm_path
-> path to node ncm.php script
+> path to remote ncm.php script
 
 <br/>
 
