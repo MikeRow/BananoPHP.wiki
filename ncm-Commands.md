@@ -64,6 +64,16 @@ ncm account_info account=account_id/tag
 
 <br/>
 
+### blockchain
+> print blockchain informations
+<pre>
+
+```
+ncm blockchain
+```
+
+<br/>
+
 ### block_count
 > print block count (override regular call)
 <pre>
