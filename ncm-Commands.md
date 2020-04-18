@@ -66,7 +66,6 @@ ncm account_info account=account_id/tag
 
 ### blockchain
 > print blockchain informations
-<pre>
 
 ```
 ncm blockchain
