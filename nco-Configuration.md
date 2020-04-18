@@ -107,6 +107,14 @@ Edit the default configuration to that of your nodes, example:
         "key_path": "",
         "auth_type": "pass",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
+    },
+    "node3-tag": {
+        "hostname": "192.168.1.242",
+        "username": "nano",
+        "password": "DoOneThingAndDoitWell",
+        "key_path": "/home/nano/SSH/node3",
+        "auth_type": "protected-key",
+        "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
     }
 }
 ```
