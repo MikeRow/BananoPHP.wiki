@@ -105,7 +105,7 @@ Edit the default configuration to that of your nodes, example:
         "username": "nano",
         "password": "DoOneThingAndDoitWell",
         "key_path": "",
-        "auth_type": "pass",
+        "auth_type": "password",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
     },
     "node3-tag": {
