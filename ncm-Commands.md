@@ -84,7 +84,7 @@ block3 = bool (default false, off) (third-party block count is taken from mynano
 ncm block_count
 ```
 ```
-ncm block_count sync=true
+ncm block_count block3=true
 ```
 
 <br/>
