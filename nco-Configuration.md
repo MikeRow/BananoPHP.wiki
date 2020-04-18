@@ -22,14 +22,14 @@ alias nco='php path/to/php4nano/nco/nco.php'
 
 <br/>
 
-Edit with you own parameters
+Edit config.json with you own parameters
 ```
 php4nano/nco/data/config.json
 ```
 
 <br/>
 
-Edit with you own parameters
+Edit nodes.json with you own parameters
 ```
 php4nano/nco/data/nodes.json
 ```
