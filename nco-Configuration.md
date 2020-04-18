@@ -6,7 +6,7 @@ Before using nco you need to configure ncm on each node you want to monitor
 
 <br/>
 
-Initialize nscm
+Initialize nco
 
 ```
 php path/to/php4nano/nco/nco.php init
