@@ -1,5 +1,5 @@
-### general
-> print nodes general informations (version, uptime, blockchain size)
+### node
+> print nodes summary (version, uptime, blockchain size)
 
 ```
 nco general
@@ -8,7 +8,7 @@ nco general
 <br/>
 
 ### sync 
-> print nodes synchronization informations (block, peers, online representatives, online weight)
+> print nodes synchronization summary (block, peers, online representatives, online weight)
 
 ```
 nco sync
@@ -17,7 +17,7 @@ nco sync
 <br/>
 
 ### wallets
-> print nodes wallets informations (balances, pendings, weights, count, accounts)
+> print nodes wallets summary (balances, pendings, weights, count, accounts)
 
 ```
 nco wallets
