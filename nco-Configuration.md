@@ -56,7 +56,7 @@ php4nano/nco/data/nodes.json
 ### delay
 
 > (int) data updating time in seconds <br/>
-> note: due to nano_node --wallet_list slowness, you may experience an higher delay
+> note: due to --wallet_list slowness, you may experience an higher delay
 
 <br/>
 
