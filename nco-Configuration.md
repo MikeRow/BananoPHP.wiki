@@ -118,7 +118,7 @@ Multiple nodes configuration example:
         "hostname": "192.168.1.45",
         "username": "nano",
         "password": "",
-        "key_path": "/home/nano/SSH/node1",
+        "key_path": "C:/Users/mikerow/ssh/node1",
         "auth_type": "key",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
     },
@@ -134,7 +134,7 @@ Multiple nodes configuration example:
         "hostname": "192.168.1.242",
         "username": "nano",
         "password": "DoOneThingAndDoitWell",
-        "key_path": "/home/nano/SSH/node3",
+        "key_path": "C:/Users/mikerow/ssh/node3-protected",
         "auth_type": "protected-key",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
     }
