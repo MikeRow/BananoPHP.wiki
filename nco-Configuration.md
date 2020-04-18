@@ -110,7 +110,7 @@ Authentication to the nodes occurs through the common SSH
 
 <br/>
 
-Multiple nodes confituration example:
+Multiple nodes configuration example:
 
 ```json
 {
