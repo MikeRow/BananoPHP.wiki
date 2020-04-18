@@ -2,7 +2,7 @@
 > print nodes summary (version, uptime, blockchain size)
 
 ```
-nco general
+nco node
 ```
 
 <br/>
