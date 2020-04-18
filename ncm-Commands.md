@@ -77,7 +77,7 @@ ncm blockchain
 > print block count (override regular call)
 <pre>
 Arguments:
-sync = bool (default false, off) (third-party sync info are taken from mynano.ninja)
+block3 = bool (default false, off) (third-party block count are taken from mynano.ninja)
 </pre>
 
 ```
