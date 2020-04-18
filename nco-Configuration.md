@@ -55,8 +55,8 @@ php4nano/nco/data/nodes.json
 
 ### delay
 
-> (int) delay between each data refresh <br/>
-> note: due to --wallet_list slowness, you may experience an higher delay
+> (int) delay between each data refresh in milliseconds <br/>
+> note: due to network or hardware slowness, you may experience an higher delay
 
 <br/>
 
