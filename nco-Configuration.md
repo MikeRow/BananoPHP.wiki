@@ -88,7 +88,19 @@ php4nano/nco/data/nodes.json
 
 <br/>
 
-Edit the default configuration to that of your nodes, example:
+### hostname
+> node address
+
+### username
+> SSH node username
+
+### password
+> SSH node password
+
+### key
+> SSH node private key file
+
+Multiple nodes confituration example:
 
 ```json
 {
