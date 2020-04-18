@@ -88,17 +88,25 @@ php4nano/nco/data/nodes.json
 
 <br/>
 
-### hostname
+#### hostname
 > node address
 
-### username
-> SSH node username
+#### username
+> node SSH username
 
-### password
-> SSH node password
+#### password
+> node SSH password
 
-### key
-> SSH node private key file
+#### key_path
+> path to local private key file
+
+#### auth_type
+> accepted: password,key,protected-key
+
+#### ncm_path
+> path to node ncm.php script
+
+<br/>
 
 Multiple nodes confituration example:
 
