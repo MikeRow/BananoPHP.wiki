@@ -70,8 +70,6 @@ Return:
          ...
     ]
 ]
-
-If an error occurs, an 'error' field is added
 </pre>
 
 ```php
@@ -104,8 +102,6 @@ Return:
          ...
     ]
 ]
-
-If an error occurs, an 'error' field is added
 </pre>
 
 ```php
@@ -133,8 +129,6 @@ Return:
          ...
     ]
 ]
-
-If an error occurs, an 'error' field is added
 </pre>
 
 ```php
