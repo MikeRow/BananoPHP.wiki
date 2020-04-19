@@ -125,7 +125,7 @@ Multiple nodes configuration example:
     "node2-tag": {
         "hostname": "192.168.1.95",
         "username": "nano",
-        "password": "DoOneThingAndDoitWell",
+        "password": "DoOneThingAndDoItWell",
         "key_path": "",
         "auth_type": "password",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
@@ -133,7 +133,7 @@ Multiple nodes configuration example:
     "node3-tag": {
         "hostname": "192.168.1.242",
         "username": "nano",
-        "password": "DoOneThingAndDoitWell",
+        "password": "DoOneThingAndDoItWell",
         "key_path": "C:/Users/mikerow/ssh/node3-protected",
         "auth_type": "protected-key",
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
