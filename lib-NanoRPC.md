@@ -64,14 +64,7 @@ $this->response_raw
 
 <br/>
 
-When node call fails for any reason, it will put the error message in 
-```php
-$this->node_error
-```
-
-<br/>
-
-When cURL call fails for any reason, it will return FALSE and put the error message in 
+When cURL or node call fails for any reason, it will return FALSE and put the error message in 
 ```php
 $this->error
 ```
