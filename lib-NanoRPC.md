@@ -1,5 +1,7 @@
 ## Configuration
 
+<br/>
+
 Include NanoRPC.php
 
 ```php
@@ -26,6 +28,8 @@ $nanorpc->setSSL( 'path/to/mycertificate.cert' );
 <br/>
 	
 ## Usage
+
+<br/>
 
 ### method as action
 > Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
