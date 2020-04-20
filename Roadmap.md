@@ -6,6 +6,8 @@ v1.4
 
 - IPC support (lib,ncm)
 
+<br/>
+
 ## Discarded features
 
 - HTTP Callback
