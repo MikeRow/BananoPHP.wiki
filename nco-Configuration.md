@@ -3,7 +3,6 @@
 <br/>
 
 > :warning: **Before** using nco you need to **configure ncm on each node** you want to monitor <br/>
-
 > nco doesn't have to be installed on the same machine that hosts a node
 
 <br/>
