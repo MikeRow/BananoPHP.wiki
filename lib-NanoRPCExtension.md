@@ -39,7 +39,7 @@ $nanorpc->setSSL( 'path/to/mycertificate.cert' );
 
 <br/>
 
-This is an extension class, native RPC are still available
+This is an extension class, native RPC calls are still available
 
 ```php
 $nanorpc->account_balance( ['account'=>'account_id'] );
