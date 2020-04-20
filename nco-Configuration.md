@@ -2,7 +2,7 @@
 
 <br/>
 
-Before using nco you need to configure ncm on each node you want to monitor
+Before using nco you need to **configure ncm on each node** you want to monitor
 
 <br/>
 
