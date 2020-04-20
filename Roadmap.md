@@ -1,3 +1,7 @@
+## Planned features
+
+<br/>
+
 v1.3
 
 - RPC 2.0 support (lib,ncm)
