@@ -10,6 +10,8 @@ v1.4
 
 ## Discarded features
 
+<br/>
+
 - HTTP Callback
 
 WebSocket is a better solution
