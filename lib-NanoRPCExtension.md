@@ -1,5 +1,7 @@
 ## Configuration
 
+<br/>
+
 Include NanoRPC.php
 
 ```php
@@ -34,6 +36,8 @@ $nanorpc->setSSL( 'path/to/mycertificate.cert' );
 <br/>
 
 ## Usage
+
+<br/>
 
 This is an extension class, native RPC are still available
 
