@@ -1,4 +1,4 @@
-### PHP version
+## PHP version
 
 <br/>
 
@@ -6,7 +6,7 @@ Preferably PHP 7 or greater (64bit)
 
 <br/>
 
-### PHP extensions
+## PHP extensions
 
 <br/>
 
