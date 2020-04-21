@@ -6,8 +6,6 @@
 
 <br/>
 
-## Repository contents
-
 <pre>
 <br/>
 [lib]...............................library for Nano
