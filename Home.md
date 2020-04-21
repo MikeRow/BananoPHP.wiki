@@ -6,18 +6,41 @@
 
 <br/>
 
-### What is lib?
+<pre>
+[lib]..........................library for Nano
 
-It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
+    NanoCli.php................interface for nano_node CLI
+    NanoRPC.php................interface for nano_node RPC
+    NanoRPCExtension.php.......extension commands for nano_node RPC
+    NanoTools.php..............usefull node-independent tools
+	
+[lib3].........................third-party libraries
 
-<br/>
+    [clitable-1.2].............CLI Table Output for PHP
+    [phpseclib-2.0.27].........PHP Secure Communications Library
+    clitable_loader.php........clitable loader
+    phpseclib_loader.php.......phpseclib loader
+	
+[media]........................media folder
 
-### What is ncm?
+    logo.png...................png repository logo format
+    logo.svg...................svg repository logo format
 
-node CLI manager, a tool developed to fully manage a node via CLI, it simplifies node maintenance and management operations with a specially designed interface
+[ncm]..........................node CLI manager
 
-<br/>
+    ncm.php....................ncm script
 
-### What is nco?
+[nco]..........................nodes CLI observer
 
-nodes CLI observer, a tool developed to monitor multiple nodes via CLI, it simplifies maintenance and management of multiple nodes by providing real-time information from all nodes
+    nco.php....................nco script
+	
+[scripts]......................useful scripts
+
+    nano-raws.php..............operations with raw amounts
+    ncm-remote.php.............managing a node via SSH and ncm
+
+LICENSE.md.....................repository license
+README.md......................(this file)
+VERSION.txt....................current repository version
+updates.php....................check for repository updates
+</pre>
