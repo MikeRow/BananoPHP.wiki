@@ -6,6 +6,8 @@ Array input is given by separating its elements with comma
 ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 ```
 
+<br/>
+
 Amount, balance, weight, etc. input is given in 4 different ways
 
 default Nano denomination in config.json
