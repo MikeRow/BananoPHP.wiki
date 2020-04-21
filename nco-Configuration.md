@@ -8,7 +8,7 @@
 | :warning: Before using nco you need to configure ncm on each node you want to monitor |
 |---------------------------------------------------------------------------------------|
 
-| :information_source: nco doesn't have to be installed on the same machine that hosts a node |
+| :information_source: nco doesn't have to be installed on a machine runs a node |
 |---------------------------------------------------------------------------------------------|
 
 <br/>
