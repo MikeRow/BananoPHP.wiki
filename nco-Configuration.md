@@ -133,4 +133,3 @@ Multiple nodes configuration example:
     }
 }
 ```
-</pre>
