@@ -10,10 +10,10 @@ Preferably PHP 7 or greater (64bit)
 - php-gmp
 - php-mbstring
 
-### nco
-
-- php-openssl
-
 ### NanoTools
 
 - php-blake2 (https://github.com/strawbrary/php-blake2)
+
+### nco
+
+- php-openssl
