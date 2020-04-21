@@ -70,7 +70,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 ### account_validate
 > validate nano account
 
-Requires php-blake2 extension
+⚠️ Requires php-blake2 extension
 
 <pre>
 Arguments:
