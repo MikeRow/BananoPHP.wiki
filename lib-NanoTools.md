@@ -33,7 +33,7 @@ denomination
 </pre>
 <pre>
 Return:
-raw amount
+(string) raw amount
 </pre>
 
 ```php
@@ -49,7 +49,7 @@ denomination
 </pre>
 <pre>
 Return:
-denomination amount
+(string) denomination amount
 </pre>
 
 ```php
@@ -66,7 +66,7 @@ denomination_to
 </pre>
 <pre>
 Return:
-denomination amount
+(string) denomination amount
 </pre>
 
 ```php
@@ -84,7 +84,7 @@ account_id
 </pre>
 <pre>
 Return:
-true if valid account
+(bool) true if valid account, false if not
 </pre>
 
 ```php
