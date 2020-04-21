@@ -12,12 +12,6 @@ It's a library that contains useful classes for interfacing with the Nano node o
 
 <br/>
 
-### What is lib3?
-
-It's a collection of third-party libraries which are used for the proper functioning of the repository and its tools
-
-<br/>
-
 ### What is ncm?
 
 node CLI manager, a tool developed to fully manage a node via CLI, it simplifies node maintenance and management operations with a specially designed interface
