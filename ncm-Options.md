@@ -1,14 +1,10 @@
 ## Flags
 
-<br/>
-
 Multiple flags must be combined in the same argument
 			
 ```
 ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=raw_in,raw_out,json_in,json_out,call,no_confirm,no_log
 ```
-
-<br/>
 
 ### raw_in
 > skip any input elaboration: tags, non-nano-raw amounts
@@ -17,16 +13,12 @@ ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=raw_in,raw_out,json_in,json_o
 ncm wallet_info wallet=wallet_id flags=raw_in
 ```
 
-<br/>
-
 ### raw_out
 > skip any output elaboration: tags, non-nano-raw amounts, reading improvements
 
 ```
 ncm wallet_info wallet=wallet_id/tag flags=raw_out
 ```
-
-<br/>
 
 ### json_in
 > input arguments are taken as json
@@ -35,16 +27,12 @@ ncm wallet_info wallet=wallet_id/tag flags=raw_out
 ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=json_in
 ```
 
-<br/>
-
 ### json_out
 > output is provided as json
 
 ```
 ncm wallet_info wallet=wallet_id/tag flags=json_out
 ```
-
-<br/>
 
 ### call
 > direct call to defined node connection (bypasses any ncm call override)
@@ -53,8 +41,6 @@ ncm wallet_info wallet=wallet_id/tag flags=json_out
 ncm account_key account=account_id/tag flags=call
 ```
 
-<br/>
-
 ### cli
 > direct call to CLI interface (bypasses any ncm call override)
 
@@ -62,16 +48,12 @@ ncm account_key account=account_id/tag flags=call
 ncm account_key account=account_id/tag flags=cli
 ```
 
-<br/>
-
 ### no_confirm
 > doesn't ask for confirmations: sending amounts, etc.
 
 ```
 ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag amount=5 id=uniqid flags=no_confirm
 ```
-
-<br/>
 
 ### no_log
 > doesn't save log regardless of what you set up in config.json
@@ -83,8 +65,6 @@ ncm wallet_info wallet=wallet_id/tag flags=no_log
 <br/>
 
 ## Caller Identification
-
-<br/>
 
 ### callerID
 
