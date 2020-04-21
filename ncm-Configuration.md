@@ -2,6 +2,10 @@
 
 <br/>
 
+:warning:   ncm have to be installed on the same machine that hosts a node
+
+<br/>
+
 Initialize ncm
 
 ```
