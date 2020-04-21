@@ -1,4 +1,4 @@
-## Index
+# Index
 
 [Home](home)<br/>
 [Requirements](requirements)<br/>
@@ -22,5 +22,3 @@
 [Configuration](nco-Configuration)<br/>
 [Commands](nco-Commands)<br/>
 [Options](nco-Options)<br/>
-
-<br/>
