@@ -1,7 +1,6 @@
 ## Index
 
 [Home](home)<br/>
-[FAQ](faq)<br/>
 [Requirements](requirements)<br/>
 [Roadmap](roadmap)<br/>
 
