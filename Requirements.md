@@ -4,13 +4,16 @@ Preferably PHP 7 or greater (64bit)
 
 ## PHP extensions
 
-### Indispensable
+### Mainly used
 
 - php-curl
 - php-gmp
 - php-mbstring
 
-### Situational
+### nco
 
 - php-openssl
+
+### NanoTools
+
 - php-blake2 (https://github.com/strawbrary/php-blake2)
