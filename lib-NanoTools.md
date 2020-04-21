@@ -15,13 +15,7 @@ use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
 <pre>
 Accepted denominations:
-unano
-mnano
-nano
-knano
-Mnano
-NANO
-Gnano
+unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
 ### den2raw
