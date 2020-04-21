@@ -16,15 +16,11 @@ Initialize ncm
 php path/to/php4nano/ncm/ncm.php init
 ```
 
-<br/>
-
 Create a shortcut for ncm.php in .bashrc
 
 ```
 alias ncm='php path/to/php4nano/ncm/ncm.php'
 ```
-
-<br/>
 
 Edit config.json with you own parameters
 ```
@@ -34,8 +30,6 @@ php4nano/ncm/data/config.json
 <br/>
 
 ## Details for config.json
-
-<br/>
 
 ### nano
 
@@ -61,8 +55,6 @@ php4nano/ncm/data/config.json
 
 > parameters used for RPC connection
 
-<br/>
-
 ### log
 
 ##### save
@@ -77,14 +69,10 @@ php4nano/ncm/data/config.json
 
 > (int) days for which a daily log is kept (0 for no limit)
 
-<br/>
-
 ### timezone
 
 > (string) timezone for displaying dates <br/>
 > accepted: https://www.php.net/manual/en/timezones.php
-
-<br/>
 
 ### format
 
@@ -100,8 +88,6 @@ php4nano/ncm/data/config.json
 ##### thousand
 
 > (string) character used to divide every thousand part of a number
-
-<br/>
 
 ### ticker
 
@@ -122,8 +108,6 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 
 > (string) favourite versus currencies ticker comma separated
 
-<br/>
-
 ### tags
 
 Tags set by you will always take precedence over those of third-party
@@ -135,8 +119,6 @@ Tags set by you will always take precedence over those of third-party
 ##### separator
 
 > (string) character/s used for displaying a tag and its value
-
-<br/>
 
 ### tags3
 
