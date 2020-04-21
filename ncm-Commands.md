@@ -1,32 +1,32 @@
 ## Input modes
 
-- Array input is given by separating its elements with comma
+Array input is given by separating its elements with comma
 
 ```
 ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 ```
 
-- Amount, balance, weight, etc. input is given in 4 different ways
+Amount, balance, weight, etc. input is given in 4 different ways
 
-- default Nano denomination in config.json
+default Nano denomination in config.json
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5
 ```
 
-- in-line Nano denomination
+in-line Nano denomination
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-knano
 ```
 
-- in ticker value, if ticker is enabled in config.json
+in ticker value, if ticker is enabled in config.json
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 ```
 
-- raw Nano amount
+raw Nano amount
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-raw
