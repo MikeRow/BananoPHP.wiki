@@ -1,7 +1,3 @@
-## First steps
-
-<br/>
-
 | :warning: Don't move nco folder outside php4nano one, it requires lib and lib3 in order to work |
 |--------------------------------------------------------------------------|
 
@@ -10,6 +6,8 @@
 
 | :information_source: nco doesn't have to be installed on a machine that runs a node |
 |---------------------------------------------------------------------------------------------|
+
+## First steps
 
 <br/>
 
