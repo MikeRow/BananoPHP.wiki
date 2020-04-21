@@ -22,16 +22,16 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-knano
 ```
 
-- in ticker value, if ticker is enabled in config.json
-
-```
-ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
-```
-
 - raw Nano amount
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-raw
+```
+
+- in ticker value, if ticker is enabled in config.json
+
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 ```
 
 <br/>
