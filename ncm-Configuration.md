@@ -2,7 +2,7 @@
 
 <br/>
 
-| :warning: don't move ncm folder outside php4nano, it requires lib and lib3 in order to work |
+| :warning: Don't move ncm folder outside php4nano one, it requires lib and lib3 in order to work |
 |--------------------------------------------------------------------------|
 
 | :warning: ncm have to be installed on the same machine that hosts a node |
