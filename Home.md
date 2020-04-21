@@ -4,7 +4,7 @@
 
 ## Welcome to php4nano Wiki!
 
-<pre>
+<br/>
 
 <pre>
 <br/>
