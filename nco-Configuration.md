@@ -19,22 +19,16 @@ Initialize nco
 php path/to/php4nano/nco/nco.php init
 ```
 
-<br/>
-
 Create a shortcut for nco.php in .bashrc
 
 ```
 alias nco='php path/to/php4nano/nco/nco.php'
 ```
 
-<br/>
-
 Edit config.json with you own parameters
 ```
 php4nano/nco/data/config.json
 ```
-
-<br/>
 
 Edit nodes.json with you own parameters
 ```
@@ -44,8 +38,6 @@ php4nano/nco/data/nodes.json
 <br/>
 
 ## Details for config.json
-
-<br/>
 
 ### nano
 
@@ -58,21 +50,15 @@ php4nano/nco/data/nodes.json
 
 > (int) decimals to display for each Nano amount
 
-<br/>
-
 ### delay
 
 > (int) delay between each data refresh in milliseconds <br/>
 > note: due to network or hardware slowness, you may experience an higher delay
 
-<br/>
-
 ### timezone
 
 > (string) timezone for displaying dates <br/>
 > accepted: https://www.php.net/manual/en/timezones.php
-
-<br/>
 
 ### format
 
