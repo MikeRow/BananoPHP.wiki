@@ -77,8 +77,6 @@ php4nano/nco/data/nodes.json
 
 ## Details for nodes.json
 
-<br/>
-
 Authentication to the nodes occurs through the common SSH
 
 #### hostname
