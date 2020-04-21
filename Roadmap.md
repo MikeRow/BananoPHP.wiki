@@ -1,4 +1,4 @@
-## Planned features
+# Planned features
 
 v1.3
 
@@ -8,7 +8,7 @@ v1.4
 
 - IPC support (lib,ncm)
 
-## Discarded features
+# Discarded features
 
 - HTTP Callback
 
