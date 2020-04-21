@@ -1,7 +1,5 @@
 ## Flags
 
-<br/>
-
 Multiple flags must be combined in the same argument
 			
 ```
@@ -16,8 +14,6 @@ nco sync flags=json_out,no_refresh
 ```
 nco sync flags=json_out
 ```
-
-<br/>
 
 ### no_refresh
 > nodes informations aren't automatically updated
