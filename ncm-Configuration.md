@@ -89,7 +89,8 @@ php4nano/ncm/data/config.json
 
 ### ticker
 
-Tickers and prices are taken from coingecko.com
+|  ℹ️   Tickers and prices are taken from coingecko.com |
+|---------------------------------------------------|
 
 #### Operations prior to enabling:
 
@@ -108,7 +109,8 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 
 ### tags
 
-Tags set by you will always take precedence over those of third-party
+|  ℹ️   Tags set by you will always take precedence over those of third-party |
+|---------------------------------------------------|
 
 ##### enable
 
@@ -120,7 +122,8 @@ Tags set by you will always take precedence over those of third-party
 
 ### tags3
 
-Third-party tags are taken from mynano.ninja
+|  ℹ️   Third-party tags are taken from mynano.ninja |
+|---------------------------------------------------|
 
 #### Operations prior to enabling:
 
