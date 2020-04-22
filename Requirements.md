@@ -9,11 +9,6 @@ Preferably PHP 7 or greater (64bit)
 - php-curl
 - php-gmp
 - php-mbstring
-
-### NanoTools
-
+- php-openssl
 - php-blake2 (https://github.com/strawbrary/php-blake2)
 
-### nco
-
-- php-openssl
