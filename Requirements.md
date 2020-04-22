@@ -4,8 +4,6 @@ Preferably PHP 7 or greater (64bit)
 
 ## PHP extensions
 
-### Mainly used
-
 - php-curl
 - php-gmp
 - php-mbstring
