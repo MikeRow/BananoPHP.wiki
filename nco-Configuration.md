@@ -4,7 +4,7 @@
 | ⚠️  Before using nco you need to configure ncm on each node you want to monitor |
 |---------------------------------------------------------------------------------------|
 
-|  ℹ️   nco doesn't have to be installed on a machine that runs a node |
+|  ℹ️   nco doesn't need to be installed on a machine that runs a node |
 |---------------------------------------------------------------------------------------------|
 
 ## First steps
