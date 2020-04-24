@@ -1,6 +1,3 @@
-| ⚠️  Don't move nco folder outside php4nano one, it requires lib and lib3 in order to work |
-|--------------------------------------------------------------------------|
-
 | ⚠️  Before using nco you need to configure ncm on each node you want to monitor |
 |---------------------------------------------------------------------------------------|
 
