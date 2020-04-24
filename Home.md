@@ -6,6 +6,9 @@
 
 <br/>
 
+| ⚠️  Do not move the files or folders from the php4nano folder because they are linked together |
+|---|
+
 ### What is lib?
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
