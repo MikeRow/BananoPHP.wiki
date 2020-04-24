@@ -106,8 +106,8 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 
 ### tags
 
-|  ℹ️   Tags set by you will always take precedence over those of third-party |
-|---------------------------------------------------|
+| ℹ️ Tags set by you will always take precedence over those of third-party |
+|---|
 
 ##### enable
 
@@ -119,8 +119,8 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 
 ### tags3
 
-|  ℹ️   Third-party tags are taken from mynano.ninja |
-|---------------------------------------------------|
+| ℹ️ Third-party tags are taken from mynano.ninja |
+|---|
 
 #### Operations prior to enabling:
 
