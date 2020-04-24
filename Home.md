@@ -6,7 +6,7 @@
 
 <br/>
 
-| ⚠️  Do not move contents outside php4nano folder because they are linked together |
+| ⚠️ Do not move contents outside php4nano folder because they are linked together |
 |---|
 
 ### What is lib?
