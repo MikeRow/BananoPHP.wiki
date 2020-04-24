@@ -74,8 +74,8 @@ php4nano/nco/data/nodes.json
 
 ## Details for nodes.json
 
-|  ℹ️   Authentication to the nodes occurs through SSH |
-|--------------------------------------------------------------------------------|
+| ℹ️ Authentication to the nodes occurs through SSH |
+|---|
 
 #### hostname
 > target address
