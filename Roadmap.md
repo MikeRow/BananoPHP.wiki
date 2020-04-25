@@ -1,11 +1,8 @@
 ## Planned features
 
-v1.3
-
+- Light wallet (lib)
+- Light wallet CLI manager
 - RPC 2.0 support (lib,ncm)
-
-v1.4
-
 - IPC support (lib,ncm)
 
 ## Discarded features
