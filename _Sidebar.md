@@ -2,6 +2,7 @@
 
 [Home](home)<br/>
 [Requirements](requirements)<br/>
+[Install & Update](Install-&-Update)<br/>
 [Roadmap](roadmap)<br/>
 
 ## lib
