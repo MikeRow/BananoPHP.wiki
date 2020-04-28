@@ -4,6 +4,7 @@
 - More NanoTools functions
   - validate an account
   - get public key from an account
+  - get account from a pubblic key
   - sign a block
   - generate a seed
   - generate a key pair
