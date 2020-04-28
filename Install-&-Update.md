@@ -11,5 +11,5 @@ git clone  https://github.com/mikerow/php4nano.git --branch <version>
 Inside php4nano folder, run
 
 ```
-git pull
+git checkout <version>
 ```
