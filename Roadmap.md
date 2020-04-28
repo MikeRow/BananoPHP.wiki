@@ -5,6 +5,7 @@
   - validate an account
   - get public key from an account
   - get account from a pubblic key
+  - get public key from private key
   - sign a block
   - generate a seed
   - generate a key pair
