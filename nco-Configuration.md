@@ -118,7 +118,7 @@ Multiple nodes configuration example:
         "ncm_path": "/home/nano/php4nano/ncm/ncm.php"
     },
     "node3-tag": {
-        "hostname": "192.168.1.242",
+        "hostname": "mybelovednanonode.com",
         "username": "nano",
         "password": "DoOneThingAndDoItWell",
         "key_path": "C:/Users/mikerow/ssh/node3-protected",
