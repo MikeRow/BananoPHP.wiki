@@ -18,7 +18,7 @@
 - Light wallet CLI manager
 - RPC 2.0 support (lib,ncm)
 - IPC support (lib,ncm)
-- Arduano serial communication
+- arduano serial interface
 
 ## Discarded features
 
