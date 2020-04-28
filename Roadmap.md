@@ -1,5 +1,17 @@
 ## Planned features
 
+
+- More NanoTools functions
+  - validate an account
+  - get public key from an account
+  - sign a block
+  - generate a seed
+  - generate a key pair
+  - generate a key pair from a seed (with indexing)
+  - generate a work
+  - check a signature
+  - check a work
+  - generate a universal block (send,receive,open,change)
 - Light wallet
 - Light wallet CLI manager
 - RPC 2.0 support (lib,ncm)
