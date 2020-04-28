@@ -1,7 +1,7 @@
 ## Planned features
 
 
-- More NanoTools functions
+- NanoTools
   - validate an account
   - get public key from an account
   - get account from a pubblic key
