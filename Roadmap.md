@@ -27,5 +27,5 @@ WebSocket is a better solution
 
 - WebSocket
 
-Since usage is pretty custom in each situation, I've decided to don't develop any class or ncm implementation<br/>
+Since WebSocket usage is pretty custom in each situation, I won't develop any class or implementation<br/>
 If you are looking for an easy way to implement a WebSocket client for PHP I suggest [Textalk/websocket-php](https://github.com/Textalk/websocket-php) repository
