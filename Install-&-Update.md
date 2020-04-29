@@ -3,7 +3,7 @@
 Inside the folder you wish to contain php4nano, run
 
 ```
-git clone https://github.com/mikerow/php4nano.git --branch <version>
+git clone https://github.com/mikerow/php4nano.git --branch <release>
 ```
 
 ## Update
@@ -11,7 +11,7 @@ git clone https://github.com/mikerow/php4nano.git --branch <version>
 Inside php4nano root folder, run
 
 ```
-git checkout <version>
+git checkout <release>
 ```
 or
 ```
