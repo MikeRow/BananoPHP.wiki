@@ -13,3 +13,7 @@ Inside php4nano folder, run
 ```
 git checkout <version>
 ```
+or
+```
+php update.php
+```
