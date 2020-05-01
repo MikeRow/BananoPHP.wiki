@@ -75,7 +75,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool)   false if not valid account
+(bool)   false if not valid
 (string) public key if valid
 </pre>
 
@@ -92,7 +92,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) true if valid account
+(bool) true if valid
 </pre>
 
 ```php
