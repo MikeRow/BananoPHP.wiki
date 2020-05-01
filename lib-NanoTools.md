@@ -80,7 +80,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::account_key( 'account_id' );
+NanoTools::account2public( 'account_id' );
 ```
 
 ### account_validate
