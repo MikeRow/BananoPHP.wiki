@@ -83,6 +83,22 @@ Return:
 NanoTools::account2public( 'account_id' );
 ```
 
+### public2account
+> get account from public key
+<pre>
+Arguments:
+(string) public_key
+</pre>
+<pre>
+Return:
+(bool)   false if not valid
+(string) account if valid
+</pre>
+
+```php
+NanoTools::public2account( 'public_key' );
+```
+
 ### account_validate
 > validate nano account
 <pre>
