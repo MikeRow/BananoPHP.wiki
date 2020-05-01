@@ -1,11 +1,5 @@
 ## Configuration
 
-Include NanoRPC.php
-
-```php
-require_once 'path/to/php4nano/lib/NanoRPC.php';
-```
-
 Include NanoRPCExtension.php
 
 ```php
