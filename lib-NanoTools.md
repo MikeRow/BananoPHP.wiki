@@ -67,7 +67,7 @@ Return:
 NanoTools::den2den( '5', 'NANO', 'knano' );
 ```
 
-### account_key
+### account2public
 > get public key from account
 <pre>
 Arguments:
