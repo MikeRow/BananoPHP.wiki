@@ -44,10 +44,10 @@ Return:
 [
     balances =
     [
-         account_id = (source account)
+         account_id = (string) source account
          [
-             block = block_id (source block)
-             amount = amount (sent amount)
+             block  = (string) source block
+             amount = (string) sent amount)
          ],
          ...
     ]
@@ -74,10 +74,10 @@ Return:
 [
     balances =
     [
-         account_id = (source account)
+         account_id = (string) source account
          [
-             block = block_id (source block)
-             amount = amount (sent amount)
+             block  = (string) source block
+             amount = (string) sent amount
          ],
          ...
     ]
@@ -100,10 +100,10 @@ sort   = (string) asc/desc/list (default list)
 <pre>
 Return:
 [
-    weight = weight (overall wallet weight)
+    weight = (string) overall wallet weight
     weights =
     [
-         account_id (in-wallet account) = weight (in-wallet account weight),
+         account_id = (string) in-wallet account weight,
          ...
     ]
 ]
