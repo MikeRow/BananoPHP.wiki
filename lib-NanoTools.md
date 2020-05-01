@@ -22,8 +22,8 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-amount,
-denomination
+(numeric/string) amount,
+(string) denomination
 </pre>
 <pre>
 Return:
@@ -38,8 +38,8 @@ NanoTools::den2raw( 5, 'NANO' );
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-amount,
-denomination
+(numeric/string) amount,
+(string) denomination
 </pre>
 <pre>
 Return:
@@ -54,9 +54,9 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
 > convert amount from a denomination to another
 <pre>
 Arguments:
-amount,
-denomination_from,
-denomination_to
+(numeric/string) amount,
+(string) denomination_from,
+(string)denomination_to
 </pre>
 <pre>
 Return:
@@ -72,7 +72,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 <pre>
 Arguments:
 (string) account_id
-(bool) use_salt (default true, on)
+(bool) php-blake2 (default false, off)
 </pre>
 <pre>
 Return:
