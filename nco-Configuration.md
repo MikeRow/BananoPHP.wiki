@@ -78,22 +78,22 @@ nano path/to/php4nano/nco/data/nodes.json
 |---|
 
 #### hostname
-> target address
+> (string) target address
 
 #### username
-> login username
+> (string) login username
 
 #### password
-> login password
+> (string) login password
 
 #### key_path
-> path to local private key file
+> (string) path to local private key file
 
 #### auth_type
-> accepted: password, key, protected-key
+> (string) accepted: password, key, protected-key
 
 #### ncm_path
-> path to remote ncm.php script
+> (string) path to remote ncm.php script
 
 <br/>
 
