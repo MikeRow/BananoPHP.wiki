@@ -71,7 +71,8 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 > validate nano account
 <pre>
 Arguments:
-account_id
+(string) account_id
+(bool) use_salt (default true, on)
 </pre>
 <pre>
 Return:
