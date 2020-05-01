@@ -23,7 +23,7 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 <pre>
 Arguments:
 (numeric/string) amount,
-(string) denomination
+(string)         denomination
 </pre>
 <pre>
 Return:
@@ -55,8 +55,8 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
 <pre>
 Arguments:
 (numeric/string) amount,
-(string) denomination_from,
-(string) denomination_to
+(string)         denomination_from,
+(string)         denomination_to
 </pre>
 <pre>
 Return:
@@ -72,7 +72,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 <pre>
 Arguments:
 (string) account_id
-(bool) php-blake2 (default false, off)
+(bool)   php-blake2 (default false, off)
 </pre>
 <pre>
 Return:
