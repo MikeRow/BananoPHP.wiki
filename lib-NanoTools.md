@@ -38,7 +38,7 @@ NanoTools::den2raw( 5, 'NANO' );
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(numeric/string) amount,
+(string) amount,
 (string) denomination
 </pre>
 <pre>
