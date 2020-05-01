@@ -82,3 +82,9 @@ Return:
 ```php
 NanoTools::account_validate( 'account_id' );
 ```
+
+Using php-blake2 extension
+
+```php
+NanoTools::account_validate( 'account_id', true );
+```
