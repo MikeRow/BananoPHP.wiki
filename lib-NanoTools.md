@@ -56,7 +56,7 @@ NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
 Arguments:
 (numeric/string) amount,
 (string) denomination_from,
-(string)denomination_to
+(string) denomination_to
 </pre>
 <pre>
 Return:
@@ -76,7 +76,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) true if valid account, false if not
+(bool) true if valid account
 </pre>
 
 ```php
