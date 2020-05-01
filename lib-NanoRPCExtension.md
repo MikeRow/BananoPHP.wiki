@@ -34,9 +34,9 @@ $nanorpc->account_balance( ['account'=>'account_id'] );
 <pre>
 Arguments:
 [
-    wallet =      (string) wallet_id,
+    wallet      = (string) wallet_id,
     destination = (string) account_id,
-    sort =        (string) asc/desc/list (default list)
+    sort        = (string) asc/desc/list (default list)
 ]
 </pre>
 <pre>
@@ -63,10 +63,10 @@ $nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'
 <pre>
 Arguments:
 [
-wallet =      (string) wallet_id,
+wallet      = (string) wallet_id,
 destination = (string) account_id,
-amount =      (string) amount,
-sort =        (string) asc/desc/list (default list)
+amount      = (string) amount,
+sort        = (string) asc/desc/list (default list)
 ]
 </pre>
 <pre>
@@ -94,7 +94,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 Arguments:
 [
 wallet = (string) wallet_id,
-sort =   (string) asc/desc/list (default list)
+sort   = (string) asc/desc/list (default list)
 ]
 </pre>
 <pre>
