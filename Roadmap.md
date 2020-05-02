@@ -1,7 +1,7 @@
 ## Planned features
 
 - NanoTools
-  - sign a block
+  - generate a signature
   - generate a key pair from a seed (with indexing)
   - generate a work
   - check a signature
