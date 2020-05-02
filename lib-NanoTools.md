@@ -117,7 +117,6 @@ NanoTools::private2public( 'private_key' );
 <pre>
 Arguments:
 (string) account_id
-(bool)   php-blake2 (default false, off)
 </pre>
 <pre>
 Return:
@@ -126,12 +125,6 @@ Return:
 
 ```php
 NanoTools::account_validate( 'account_id' );
-```
-
-Using php-blake2 extension
-
-```php
-NanoTools::account_validate( 'account_id', true );
 ```
 
 ### keys
