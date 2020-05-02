@@ -2,8 +2,6 @@
 
 - NanoTools
   - sign a block
-  - generate a seed
-  - generate a key pair
   - generate a key pair from a seed (with indexing)
   - generate a work
   - check a signature
