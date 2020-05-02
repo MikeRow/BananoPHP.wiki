@@ -97,6 +97,21 @@ Return:
 NanoTools::public2account( 'public_key' );
 ```
 
+### private2public
+> get public key from private key
+<pre>
+Arguments:
+(string) private_key
+</pre>
+<pre>
+Return:
+(bool/string) false if invalid private key, public key if valid
+</pre>
+
+```php
+NanoTools::private2public( 'private_key' );
+```
+
 ### account_validate
 > validate nano account
 <pre>
