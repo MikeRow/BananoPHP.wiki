@@ -163,7 +163,7 @@ NanoTools::keys( true );
 > get seed
 <pre>
 Return:
-(string) seed,
+(string) seed
 </pre>
 
 ```php
