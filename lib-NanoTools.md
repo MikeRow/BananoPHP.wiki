@@ -138,7 +138,7 @@ NanoTools::account_validate( 'account_id', true );
 > get random private and public keys
 <pre>
 Arguments:
-(bool) get_account
+(bool) get_account (default false, off)
 </pre>
 <pre>
 Return:
