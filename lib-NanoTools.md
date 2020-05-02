@@ -160,7 +160,7 @@ NanoTools::keys( true );
 ```
 
 ### seed
-> get seed
+> get random seed
 <pre>
 Return:
 (string) seed
