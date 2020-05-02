@@ -158,3 +158,14 @@ Including account
 ```php
 NanoTools::keys( true );
 ```
+
+### seed
+> get seed
+<pre>
+Return:
+(string) seed,
+</pre>
+
+```php
+NanoTools::seed();
+```
