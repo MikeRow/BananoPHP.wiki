@@ -1,7 +1,6 @@
 ## Planned features
 
 - NanoTools
-  - get public key from private key
   - sign a block
   - generate a seed
   - generate a key pair
