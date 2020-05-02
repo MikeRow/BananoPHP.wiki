@@ -162,3 +162,30 @@ Return:
 ```php
 NanoTools::seed();
 ```
+
+### seed2keys
+> get private and public keys from seed
+<pre>
+Arguments:
+(string) seed
+(int)    index
+(bool)   get_account (default false, off)
+</pre>
+<pre>
+Return:
+[
+    (string) private key,
+    (string) public key,
+    (string) account
+]
+</pre>
+
+```php
+NanoTools::seed2keys( '3BB6AEE699F325595B7588A7EC38C565C3A354620E51D1CE2D2BAFF3B8BEB38C', 2 );
+```
+
+Including account
+
+```php
+NanoTools::seed2keys( '3BB6AEE699F325595B7588A7EC38C565C3A354620E51D1CE2D2BAFF3B8BEB38C', 2, true );
+```
