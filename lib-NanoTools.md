@@ -133,3 +133,17 @@ Using php-blake2 extension
 ```php
 NanoTools::account_validate( 'account_id', true );
 ```
+
+### keys
+> get random private and public keys
+<pre>
+Return:
+[
+    (string) private key,
+    (string) public key
+]
+</pre>
+
+```php
+NanoTools::keys();
+```
