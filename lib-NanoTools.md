@@ -137,13 +137,24 @@ NanoTools::account_validate( 'account_id', true );
 ### keys
 > get random private and public keys
 <pre>
+Arguments:
+(bool) get_account
+</pre>
+<pre>
 Return:
 [
     (string) private key,
-    (string) public key
+    (string) public key,
+    (string) account
 ]
 </pre>
 
 ```php
 NanoTools::keys();
+```
+
+Including account
+
+```php
+NanoTools::keys( true );
 ```
