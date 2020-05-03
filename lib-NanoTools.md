@@ -181,13 +181,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::seed2keys( 'seed', 'index' );
+NanoTools::seed2keys( 'seed', index );
 ```
 
 Including account
 
 ```php
-NanoTools::seed2keys( 'seed', 'index', true );
+NanoTools::seed2keys( 'seed', index, true );
 ```
 
 ### sign
