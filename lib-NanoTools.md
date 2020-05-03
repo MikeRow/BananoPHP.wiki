@@ -79,7 +79,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::account2public( account_id );
+NanoTools::account2public( 'account_id' );
 ```
 
 ### public2account
