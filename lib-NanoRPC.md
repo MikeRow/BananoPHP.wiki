@@ -9,7 +9,7 @@ require_once 'path/to/php4nano/lib/NanoRPC.php';
 Initialize NanoRPC object
 
 ```php
-$nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'host', 'port' );
+$nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port' );
 ```
 
 If you wish to setup a SSL connection you can set an optional CA certificate or leave blank<br/>
