@@ -206,7 +206,7 @@ Return:
 NanoTools::sign( 'private_key', 'message' );
 ```
 
-### sig_validate
+### sign_validate
 > validate signature
 <pre>
 Arguments:
