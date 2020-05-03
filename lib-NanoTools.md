@@ -136,9 +136,9 @@ Arguments:
 <pre>
 Return:
 [
-    (string) private key,
-    (string) public key,
-    (string) account
+    (string) private_key,
+    (string) public_key,
+    (string) account_id
 ]
 </pre>
 
@@ -174,9 +174,9 @@ Arguments:
 <pre>
 Return:
 [
-    (string) private key,
-    (string) public key,
-    (string) account
+    (string) private_key,
+    (string) public_key,
+    (string) account_id
 ]
 </pre>
 
@@ -194,7 +194,7 @@ NanoTools::seed2keys( 'seed', 'index', true );
 > sign message
 <pre>
 Arguments:
-(string) private key
+(string) private_key
 (string) message
 </pre>
 <pre>
@@ -212,7 +212,7 @@ NanoTools::sign( 'private_key', 'message' );
 Arguments:
 (string) message
 (string) signature
-(string) account
+(string) account_id
 </pre>
 <pre>
 Return:
