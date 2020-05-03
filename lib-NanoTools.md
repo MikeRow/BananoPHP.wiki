@@ -79,7 +79,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::account2public( 'account_id' );
+NanoTools::account2public( account_id );
 ```
 
 ### public2account
@@ -181,11 +181,44 @@ Return:
 </pre>
 
 ```php
-NanoTools::seed2keys( '3BB6AEE699F325595B7588A7EC38C565C3A354620E51D1CE2D2BAFF3B8BEB38C', 2 );
+NanoTools::seed2keys( 'seed', 'index' );
 ```
 
 Including account
 
 ```php
-NanoTools::seed2keys( '3BB6AEE699F325595B7588A7EC38C565C3A354620E51D1CE2D2BAFF3B8BEB38C', 2, true );
+NanoTools::seed2keys( 'seed', 'index', true );
+```
+
+### sign
+> sign message
+<pre>
+Arguments:
+(string) private key
+(string) message
+</pre>
+<pre>
+Return:
+(string) signed message
+</pre>
+
+```php
+NanoTools::sign( 'private_key', 'message' );
+```
+
+### sig_validate
+> validate signature
+<pre>
+Arguments:
+(string) message
+(string) signature
+(string) account
+</pre>
+<pre>
+Return:
+(bool/string) signed message
+</pre>
+
+```php
+NanoTools::sig_validate( 'message', 'signature', 'account_id' );
 ```
