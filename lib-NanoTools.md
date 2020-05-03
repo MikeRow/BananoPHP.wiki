@@ -220,5 +220,5 @@ Return:
 </pre>
 
 ```php
-NanoTools::sig_validate( 'message', 'signature', 'account_id' );
+NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
