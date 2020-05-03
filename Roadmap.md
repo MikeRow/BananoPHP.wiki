@@ -1,9 +1,7 @@
 ## Planned features
 
 - NanoTools
-  - generate a signature
   - generate a work
-  - check a signature
   - check a work
   - generate a universal block (send,receive,open,change)
 - Light wallet
