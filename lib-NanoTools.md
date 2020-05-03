@@ -113,7 +113,7 @@ NanoTools::private2public( 'private_key' );
 ```
 
 ### account_validate
-> validate nano account
+> validate account
 <pre>
 Arguments:
 (string) account_id
