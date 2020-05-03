@@ -216,7 +216,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) signed message
+(bool/string) false if invalid signature, signed message
 </pre>
 
 ```php
