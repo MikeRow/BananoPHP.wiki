@@ -3,7 +3,6 @@
 - NanoTools
   - generate a work
   - check a work
-  - generate a universal block (send,receive,open,change)
 - RPC 2.0 support (lib,ncm)
 - IPC support (lib,ncm)
 
