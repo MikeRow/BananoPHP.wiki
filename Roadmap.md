@@ -4,8 +4,6 @@
   - generate a work
   - check a work
   - generate a universal block (send,receive,open,change)
-- Light wallet
-- Light wallet CLI manager
 - RPC 2.0 support (lib,ncm)
 - IPC support (lib,ncm)
 
