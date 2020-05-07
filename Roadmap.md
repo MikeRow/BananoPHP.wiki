@@ -1,8 +1,5 @@
 ## Planned features
 
-- NanoTools
-  - generate a work
-  - check a work
 - RPC 2.0 support (lib,ncm)
 - IPC support (lib,ncm)
 
