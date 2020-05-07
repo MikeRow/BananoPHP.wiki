@@ -212,9 +212,9 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 > validate work
 <pre>
 Arguments:
-(string) hash (hex)
-(string) work (hex)
-(string) difficulty (hex)
+(string) hash
+(string) work
+(string) difficulty
 </pre>
 <pre>
 Return:
