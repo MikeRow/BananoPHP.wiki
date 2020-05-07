@@ -68,7 +68,7 @@ NanoTools::den2den( '5', 'NANO', 'knano' );
 ```
 
 ### account2public
-> get public key from account
+> get public key from account, can be also used to validate an account
 <pre>
 Arguments:
 (string) account_id
@@ -110,21 +110,6 @@ Return:
 
 ```php
 NanoTools::private2public( 'private_key' );
-```
-
-### account_validate
-> validate account
-<pre>
-Arguments:
-(string) account_id
-</pre>
-<pre>
-Return:
-(bool) true if valid, false if not
-</pre>
-
-```php
-NanoTools::account_validate( 'account_id' );
 ```
 
 ### keys
