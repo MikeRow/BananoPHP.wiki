@@ -207,3 +207,20 @@ Return:
 ```php
 NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
+
+### work_validate
+> validate work
+<pre>
+Arguments:
+(string) hash (hex)
+(string) work (hex)
+(string) difficulty (hex)
+</pre>
+<pre>
+Return:
+(bool) true if valid work, false if invalid
+</pre>
+
+```php
+NanoTools::work_validate( 'hash', 'work', 'difficulty' );
+```
