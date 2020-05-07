@@ -8,5 +8,4 @@ PHP >= 7.2 (64bit)
 - php-gmp
 - php-mbstring
 - php-openssl
-- php-sodium
 
