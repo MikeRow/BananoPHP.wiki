@@ -233,6 +233,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 
 ### work
 > generate work
+
 | ⚠️ Temporarily disabled due its to slowness |
 |---|
 <pre>
