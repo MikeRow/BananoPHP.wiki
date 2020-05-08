@@ -34,9 +34,9 @@ $nanorpc->account_balance( ['account'=>'account_id'] );
 <pre>
 Arguments:
 [
-    wallet      = (string) wallet_id,
-    destination = (string) account_id,
-    sort        = (string) asc/desc/list (default list)
+    wallet      = (hex_string) wallet_id,
+    destination = (string)     account_id,
+    sort        = (string)     asc/desc/list (default list)
 ]
 </pre>
 <pre>
@@ -44,10 +44,10 @@ Return:
 [
     balances =
     [
-         account_id = (string) source account
+         account_id = (string) source account_id
          [
-             block  = (string) source block
-             amount = (string) sent amount)
+             block  = (hex_string) source block
+             amount = (string)     sent amount
          ],
          ...
     ]
@@ -63,10 +63,10 @@ $nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'
 <pre>
 Arguments:
 [
-    wallet      = (string) wallet_id,
-    destination = (string) account_id,
-    amount      = (string) amount,
-    sort        = (string) asc/desc/list (default list)
+    wallet      = (hex_string) wallet_id,
+    destination = (string)     account_id,
+    amount      = (string)     amount,
+    sort        = (string)     asc/desc/list (default list)
 ]
 </pre>
 <pre>
@@ -76,8 +76,8 @@ Return:
     [
          account_id = (string) source account
          [
-             block  = (string) source block
-             amount = (string) sent amount
+             block  = (hex_string) source block
+             amount = (string)     sent amount
          ],
          ...
     ]
@@ -93,8 +93,8 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 <pre>
 Arguments:
 [
-    wallet = (string) wallet_id,
-    sort   = (string) asc/desc/list (default list)
+    wallet = (hex_string) wallet_id,
+    sort   = (string)     asc/desc/list (default list)
 ]
 </pre>
 <pre>
@@ -103,7 +103,7 @@ Return:
     weight = (string) overall wallet weight
     weights =
     [
-         account_id = (string) in-wallet account weight,
+         account_id = (string) in-wallet account_id weight,
          ...
     ]
 ]
