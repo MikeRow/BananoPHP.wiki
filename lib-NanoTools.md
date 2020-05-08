@@ -82,6 +82,9 @@ Return:
 NanoTools::account2public( 'account_id' );
 ```
 
+### account2public_ext
+> as above but using the php-blake2 extension
+
 ### public2account
 > get account from public key
 <pre>
