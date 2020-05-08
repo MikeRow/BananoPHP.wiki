@@ -27,7 +27,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) raw amount
+(bool/string) false if fails, raw amount if ok
 </pre>
 
 ```php
@@ -43,7 +43,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(bool/string) false if fails, denomination amount if ok
 </pre>
 
 ```php
@@ -60,7 +60,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(bool/string) false if fails, denomination amount if ok
 </pre>
 
 ```php
@@ -75,7 +75,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account, public key if valid
+(bool/hex_string) false if invalid account, public_key if valid
 </pre>
 
 ```php
@@ -109,7 +109,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid private key, public key if valid
+(bool/hex_string) false if invalid private key, public_key if valid
 </pre>
 
 ```php
@@ -162,6 +162,7 @@ Arguments:
 </pre>
 <pre>
 Return:
+(bool/array) false if fails, array if ok
 [
     (hex_string) private_key,
     (hex_string) public_key,
@@ -191,7 +192,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) hash
+(bool/hex_string) false if fails, hash if ok
 </pre>
 
 ```php
@@ -207,7 +208,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) signed message
+(bool/hex_string) false if fails, signed message if ok
 </pre>
 
 ```php
@@ -224,7 +225,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature, true or proof if valid
+(bool/string) false if invalid signature, result if valid
 </pre>
 
 ```php
@@ -243,7 +244,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) work
+(bool/hex_string) false if fails, work if ok
 </pre>
 
 ```php
