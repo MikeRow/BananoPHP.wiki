@@ -1,4 +1,4 @@
-## Planned features
+## Thinked features
 
 - lib
   - RPC 2.0
