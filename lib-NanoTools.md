@@ -75,7 +75,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid account, public key if valid
+(bool/hex_string) false if invalid account, public key if valid
 </pre>
 
 ```php
@@ -86,11 +86,11 @@ NanoTools::account2public( 'account_id' );
 > get account from public key
 <pre>
 Arguments:
-(string) public_key
+(hex_string) public_key
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid public key, account if valid
+(bool/string) false if invalid public key, account_id if valid
 </pre>
 
 ```php
@@ -101,11 +101,11 @@ NanoTools::public2account( 'public_key' );
 > get public key from private key
 <pre>
 Arguments:
-(string) private_key
+(hex_string) private_key
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid private key, public key if valid
+(bool/hex_string) false if invalid private key, public key if valid
 </pre>
 
 ```php
@@ -121,9 +121,9 @@ Arguments:
 <pre>
 Return:
 [
-    (string) private_key,
-    (string) public_key,
-    (string) account_id
+    (hex_string) private_key,
+    (hex_string) public_key,
+    (string)     account_id
 ]
 </pre>
 
@@ -141,7 +141,7 @@ NanoTools::keys( true );
 > get random seed
 <pre>
 Return:
-(string) seed
+(hex_string) seed
 </pre>
 
 ```php
@@ -152,16 +152,16 @@ NanoTools::seed();
 > get private and public keys from seed
 <pre>
 Arguments:
-(string) seed
-(int)    index
-(bool)   get_account (default false, off)
+(hex_string) seed
+(int)        index
+(bool)       get_account (default false, off)
 </pre>
 <pre>
 Return:
 [
-    (string) private_key,
-    (string) public_key,
-    (string) account_id
+    (hex_string) private_key,
+    (hex_string) public_key,
+    (string)     account_id
 ]
 </pre>
 
@@ -175,16 +175,35 @@ Including account
 NanoTools::seed2keys( 'seed', index, true );
 ```
 
+### hash_array
+> hash multiple array elements to get a message or a block id
+<pre>
+Arguments:
+[
+    (hex_string) element,
+    ...
+],
+(int)    size
+</pre>
+<pre>
+Return:
+(hex_string) hash
+</pre>
+
+```php
+NanoTools::hash_array( ['hex_string','hex_string'], 32 );
+```
+
 ### sign
 > sign message
 <pre>
 Arguments:
-(string) private_key
-(string) message
+(hex_string) private_key
+(hex_string) message
 </pre>
 <pre>
 Return:
-(string) signed message
+(hex_string) signed message
 </pre>
 
 ```php
@@ -195,8 +214,8 @@ NanoTools::sign( 'private_key', 'message' );
 > validate signature
 <pre>
 Arguments:
-(string) message
-(string) signature
+(hex_string) message
+(hex_string) signature
 (string) account_id
 </pre>
 <pre>
@@ -208,13 +227,28 @@ Return:
 NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
 
+### work
+> generate work (temporarily disabled due its to slowness)
+Arguments:
+(hex_string) hash
+(hex_string) difficulty
+</pre>
+<pre>
+Return:
+(hex_string) work
+</pre>
+
+```php
+NanoTools::work( 'hash', 'difficulty' );
+```
+
 ### work_validate
 > validate work
 <pre>
 Arguments:
-(string) hash
-(string) work
-(string) difficulty
+(hex_string) hash
+(hex_string) work
+(hex_string) difficulty
 </pre>
 <pre>
 Return:
