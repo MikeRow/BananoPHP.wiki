@@ -191,7 +191,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hash_array( ['hex_string','hex_string'], 32 );
+NanoTools::hash_array( ['element','element'], size );
 ```
 
 ### sign
@@ -216,7 +216,7 @@ NanoTools::sign( 'private_key', 'message' );
 Arguments:
 (hex_string) message
 (hex_string) signature
-(string) account_id
+(string)     account_id
 </pre>
 <pre>
 Return:
