@@ -232,7 +232,9 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
 
 ### work
-> generate work (temporarily disabled due its to slowness)
+> generate work
+| ⚠️ Temporarily disabled due its to slowness |
+|---|
 <pre>
 Arguments:
 (hex_string) hash
