@@ -4,13 +4,13 @@ PHP >= 7.2 (64bit)
 
 ## PHP extensions
 
-### Common
+### Common use
 
 - php-curl
 - php-gmp
 - php-mbstring
 - php-openssl
 
-### Special uses
+### Minor use
 
 - [php-blake2](https://github.com/strawbrary/php-blake2)
