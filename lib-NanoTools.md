@@ -81,7 +81,7 @@ Return:
 ```php
 NanoTools::account2public( 'account_id' );
 ```
-For a faster result using php-blake2 extension
+For a faster result, using php-blake2 extension
 ```php
 NanoTools::account2public_ext( 'account_id' );
 ```
