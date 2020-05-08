@@ -8,6 +8,7 @@
     - add more php-blake2, php-ed25519 functions
     - increase work() performances
 - ncm
+  - real-time status monitor
   - RPC 2.0
   - IPC
 - nco
