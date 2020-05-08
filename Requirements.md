@@ -11,6 +11,6 @@ PHP >= 7.2 (64bit)
 - php-mbstring
 - php-openssl
 
-### Special cases
+### Special uses
 
 - [php-blake2](https://github.com/strawbrary/php-blake2)
