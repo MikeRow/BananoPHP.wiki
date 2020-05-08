@@ -1,7 +1,17 @@
 ## Planned features
 
-- RPC 2.0 support (lib,ncm)
-- IPC support (lib,ncm)
+- lib
+  - RPC 2.0
+  - IPC
+  - NanoTools
+    - add Blocks() class
+    - add more php-blake2, php-ed25519 functions
+    - increase work() performances
+- ncm
+  - RPC 2.0
+  - IPC
+- nco
+  - parallel SSH connections
 
 ## Discarded features
 
