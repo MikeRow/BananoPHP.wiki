@@ -81,9 +81,10 @@ Return:
 ```php
 NanoTools::account2public( 'account_id' );
 ```
-
-### account2public_ext
-> as above but using the php-blake2 extension
+For a faster result using php-blake2 extension
+```php
+NanoTools::account2public_ext( 'account_id' );
+```
 
 ### public2account
 > get account from public key
