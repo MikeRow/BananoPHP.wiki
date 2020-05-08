@@ -31,7 +31,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::den2raw( 5, 'NANO' );
+NanoTools::den2raw( 'amount', 'denomination' );
 ```
 
 ### raw2den
@@ -47,7 +47,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::raw2den( '5000000000000000000000000000000', 'NANO' );
+NanoTools::raw2den( 'amount', 'denomination' );
 ```
 
 ### den2den
@@ -64,7 +64,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::den2den( '5', 'NANO', 'knano' );
+NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ```
 
 ### account2public
