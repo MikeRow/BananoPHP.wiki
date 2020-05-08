@@ -13,6 +13,9 @@
   - IPC
 - nco
   - parallel SSH connections
+- liwa, light wallet
+  - CLI commands
+  - script-includable library
 
 ## Discarded features
 
