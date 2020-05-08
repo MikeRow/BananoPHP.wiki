@@ -191,7 +191,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hash_array( ['element','element'], size );
+NanoTools::hash_array( ['element1','element2'], size );
 ```
 
 ### sign
