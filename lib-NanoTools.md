@@ -22,8 +22,8 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-(float/string)   amount,
-(string)         denomination
+(float/string) amount,
+(string)       denomination
 </pre>
 <pre>
 Return:
@@ -54,9 +54,9 @@ NanoTools::raw2den( 'amount', 'denomination' );
 > convert amount from a denomination to another
 <pre>
 Arguments:
-(float/string)   amount,
-(string)         denomination_from,
-(string)         denomination_to
+(float/string) amount,
+(string)       denomination_from,
+(string)       denomination_to
 </pre>
 <pre>
 Return:
