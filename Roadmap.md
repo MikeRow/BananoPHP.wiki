@@ -4,7 +4,7 @@
   - RPC 2.0
   - IPC
   - NanoTools
-    - add class to generate a block: send, receive, open, change
+    - add class to generate blocks: send, receive, open, change
     - add more functions using [php-blake2](https://github.com/strawbrary/php-blake2), [php-ed25519](https://github.com/encedo/php-ed25519-ext)
     - increase work() performances
 - ncm
