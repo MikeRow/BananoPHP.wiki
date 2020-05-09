@@ -188,7 +188,7 @@ Arguments:
     (hex_string) element,
     ...
 ],
-(int)    size
+(int) size
 </pre>
 <pre>
 Return:
