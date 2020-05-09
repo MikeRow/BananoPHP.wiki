@@ -100,6 +100,10 @@ Return:
 ```php
 NanoTools::public2account( 'public_key' );
 ```
+For a faster result, using php-blake2 extension
+```php
+NanoTools::public2account_ext( 'public_key' );
+```
 
 ### private2public
 > get public key from private key
