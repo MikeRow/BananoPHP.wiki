@@ -83,7 +83,7 @@ NanoTools::account2public( 'account_id' );
 ```
 
 ### account2public_ext
-> As above, but uses php-blake2 extension for faster results
+> As above, using php-blake2 extension for faster results
 ```php
 NanoTools::account2public_ext( 'account_id' );
 ```
@@ -104,7 +104,7 @@ NanoTools::public2account( 'public_key' );
 ```
 
 ### public2account_ext
-> As above, but uses php-blake2 extension for faster results
+> As above, using php-blake2 extension for faster results
 ```php
 NanoTools::public2account_ext( 'public_key' );
 ```
