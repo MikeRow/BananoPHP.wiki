@@ -81,7 +81,9 @@ Return:
 ```php
 NanoTools::account2public( 'account_id' );
 ```
-For a faster result, using php-blake2 extension
+
+### account2public_ext
+> As above, but uses php-blake2 for faster results
 ```php
 NanoTools::account2public_ext( 'account_id' );
 ```
@@ -100,7 +102,9 @@ Return:
 ```php
 NanoTools::public2account( 'public_key' );
 ```
-For a faster result, using php-blake2 extension
+
+### public2account_ext
+> As above, but uses php-blake2 for faster results
 ```php
 NanoTools::public2account_ext( 'public_key' );
 ```
@@ -121,7 +125,7 @@ NanoTools::private2public( 'private_key' );
 ```
 
 ### keys
-> get random private and public keys
+> get random private and public keys, can be also used to get a seed
 <pre>
 Arguments:
 (bool) get_account (default false, off)
@@ -143,17 +147,6 @@ Including account
 
 ```php
 NanoTools::keys( true );
-```
-
-### seed
-> get random seed
-<pre>
-Return:
-(hex_string) seed
-</pre>
-
-```php
-NanoTools::seed();
 ```
 
 ### seed2keys
