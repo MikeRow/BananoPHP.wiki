@@ -13,9 +13,6 @@
   - IPC
 - nco
   - parallel SSH connections
-- liwa (PHP light wallet for Nano)
-  - CLI commands
-  - script-includable class
 
 ## Discarded features
 
