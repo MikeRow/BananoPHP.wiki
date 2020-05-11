@@ -1,17 +1,17 @@
 ## Thinked features
 
-lib
+**lib**
 - RPC 2.0
 - IPC
 - NanoTools
   - add class to generate blocks: send, receive, open, change
   - increase work() performances
 
-ncm
+**ncm**
 - RPC 2.0
 - IPC
 
-nco
+**nco**
 - parallel SSH connections
 
 ## Discarded features
