@@ -45,6 +45,13 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 ncm status
 ```
 
+### monitor
+> print node summary informations in real-time
+
+```
+ncm monitor
+```
+
 ### account_info
 > print account info (override regular call)
 <pre>
