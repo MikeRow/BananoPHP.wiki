@@ -43,7 +43,7 @@ nano path/to/php4nano/nco/data/nodes.json
 
 ##### decimals
 
-> (int) decimals to display for each Nano amount
+> (int) decimals to display for Nano amounts
 
 ### delay
 
