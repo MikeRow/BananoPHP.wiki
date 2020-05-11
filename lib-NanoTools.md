@@ -68,7 +68,7 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ```
 
 ### account2public
-> get public key from account, also validate account
+> get public key from account / validate account
 <pre>
 Arguments:
 (string) account_id
@@ -125,7 +125,7 @@ NanoTools::private2public( 'private_key' );
 ```
 
 ### keys
-> get random private and public keys, also get seed
+> get random private and public keys / get seed (private key)
 <pre>
 Arguments:
 (bool) get_account (default false, off)
