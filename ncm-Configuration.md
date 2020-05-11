@@ -33,6 +33,10 @@ nano path/to/php4nano/ncm/data/config.json
 > (string) default Nano input/output denomination <br/>
 > accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
+##### decimals
+
+> (int) decimals to display for Nano amounts
+
 ##### node_file
 
 > (string) absolute path to nano_node
