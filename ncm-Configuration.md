@@ -35,7 +35,7 @@ nano path/to/php4nano/ncm/data/config.json
 
 ##### decimals
 
-> (int) decimals to display for Nano amounts
+> (int) decimals to display for Nano amounts (-1 for no limits)
 
 ##### node_file
 
