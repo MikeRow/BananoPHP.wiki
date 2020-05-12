@@ -26,7 +26,7 @@ echo gmp_strval( gmp_add( $raw1, $raw2 ) );
 
 ```php
 echo gmp_strval( gmp_sub( $raw1, $raw2 ) );
-```php
+```
 
 ### Multiplication
 
