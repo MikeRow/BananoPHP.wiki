@@ -6,20 +6,16 @@ The safest and most complete solution is undoubtedly to lean on your own node...
 
 Luckily someone thought about it and the solution is called Pippin!
 
-Pippin is basically a light wallet (or external keys manager) developed in Python by Appditto, already known for Natrium. For more informations please read this [page](https://medium.com/banano/introducing-pippin-high-performance-production-ready-developer-wallet-for-banano-and-nano-ccc90437faa2)
+[Pippin](https://github.com/appditto/pippin_nano_wallet) is basically a light wallet (or external keys manager) developed in Python by Appditto, already known for Natrium. For more informations please read this [page](https://medium.com/banano/introducing-pippin-high-performance-production-ready-developer-wallet-for-banano-and-nano-ccc90437faa2)
 
 But how to use it? It's easy, because the developers have integrated the exact same RPCs of the Nano node
 
 ## Examples
 
-Setup [Pippin](https://github.com/appditto/pippin_nano_wallet)
-
-Setup [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) or [NanoRPCExtension](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension)
-
-Then call Pippin like you would call Nano node RPCs
+Call Pippin like you would call Nano node RPCs
 
 ```php
-$pippin = new php4nano\lib\NanoRPC\NanoRPC( 'pippin_hostname', 'pippin_port' );
+$pippin = new php4nano\lib\NanoRPC\NanoRPCExtension( 'pippin_hostname', 'pippin_port' );
 
 print_r( $pippin->account_balance( ['account'=>'account_id'] ) );
 print_r( $pippin->wallet_create() );
