@@ -6,7 +6,7 @@ The safest and most complete solution is undoubtedly to lean on your own node...
 
 Luckily someone thought about it and the solution is called Pippin!
 
-Pippin is basically a light wallet developed in Python by Appditto, already known for Natrium. For more informations please read this [page](https://medium.com/banano/introducing-pippin-high-performance-production-ready-developer-wallet-for-banano-and-nano-ccc90437faa2)
+Pippin is basically a light wallet (or external keys manager) developed in Python by Appditto, already known for Natrium. For more informations please read this [page](https://medium.com/banano/introducing-pippin-high-performance-production-ready-developer-wallet-for-banano-and-nano-ccc90437faa2)
 
 But how to use it? It's easy, because the developers have integrated the exact same RPCs of the Nano node
 
