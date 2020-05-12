@@ -20,10 +20,8 @@ Then call Pippin like you would call Nano node RPCs
 
 ```php
 $pippin = new php4nano\lib\NanoRPC\NanoRPC( 'pippin_hostname', 'pippin_port' );
-$pippin->account_balance( ['account'=>'account_id'] );
 
 $pippin->account_balance( ['account'=>'account_id'] );
 $nanorpc->wallet_create();
 ```
-
-Ovviamente Pippin non supporta tutte le chiamate del nodo Nano, invito quindi a prendere visione dettagliatamente della [documentazione](https://github.com/appditto/pippin_nano_wallet) prima di procedere
+Obviously Pippin does not support all the calls of the Nano node, therefore I invite you to read the [documentation](https://github.com/appditto/pippin_nano_wallet) in detail before proceeding
