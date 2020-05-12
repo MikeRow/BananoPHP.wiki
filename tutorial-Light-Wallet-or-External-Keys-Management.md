@@ -1,6 +1,6 @@
 ## Introduction
 
-When your project for Nano get bigger, it is common for it to integrate the ability to send or receive funds.
+When your project for Nano get bigger, it is common for it to integrate the ability to send or receive funds
 
 The safest and most complete solution is undoubtedly to lean on your own node... but how do you do it when you don't have the possibility or the desire to manage one?
 
