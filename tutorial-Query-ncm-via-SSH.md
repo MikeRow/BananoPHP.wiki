@@ -18,7 +18,7 @@ function ncmCall( &$ssh, string $ncm_path, string $command, array $arguments = [
 }
 ```
 
-Some flags like json_in, json_out, no_confirm are set as default due to the nature of the custom function
+Some flags are set as default due to the nature of the custom function
 
 Then call the function to query the node as you wish
 
