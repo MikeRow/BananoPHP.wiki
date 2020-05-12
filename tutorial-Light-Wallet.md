@@ -16,7 +16,7 @@ Setup [Pippin](https://github.com/appditto/pippin_nano_wallet)
 
 Setup [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) or [NanoRPCExtension](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension)
 
-Then call Pippin like you would call Nano node RPC
+Then call Pippin like you would call Nano node RPCs
 
 ```php
 $pippin = new php4nano\lib\NanoRPC\NanoRPC( 'pippin_hostname', 'pippin_port' );
