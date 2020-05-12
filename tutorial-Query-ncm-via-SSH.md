@@ -4,7 +4,11 @@ ncm main purpose is to facilitate the node management, but it can also be used a
 
 A good start is using [phpseclib](https://github.com/phpseclib/phpseclib) repository, it helps.
 
-Once you have setup it properly, create a custom function like that
+Once you have setup it properly, proceed to 
+
+## Examples
+
+### Create the custom ncm call function
 
 ```php
 function ncmCall( &$ssh, string $ncm_path, string $command, array $arguments = [], string $flags = '', string $callerID = 'remote-script' )
@@ -18,11 +22,7 @@ function ncmCall( &$ssh, string $ncm_path, string $command, array $arguments = [
 }
 ```
 
-Some flags are set as default due to the nature of the custom function
-
-Then call the function to query the node as you wish
-
-## Examples
+Then query the node as you wish
 
 ### Get account details
 
