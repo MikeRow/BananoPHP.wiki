@@ -24,10 +24,6 @@
 
 [nco]...............................nodes CLI observer
     nco.php.........................nco script
-	
-[scripts]...........................useful scripts
-    nano-raws.php...................operations with raw amounts
-    ncm-remote.php..................managing a node via SSH and ncm
 
 LICENSE.............................license
 README.md...........................readme
