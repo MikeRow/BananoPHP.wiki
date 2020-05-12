@@ -27,4 +27,5 @@
 
 ## tutorial
 
-[Math with Nano raws](tutorial-Math-with-Nano-raws)
+[Math with Nano raws](tutorial-Math-with-Nano-raws)<br/>
+[Query ncm via SSH](tutorial-Query-ncm-via-SSH)
