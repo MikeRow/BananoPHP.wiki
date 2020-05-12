@@ -29,4 +29,5 @@
 
 [Math with Nano raws](tutorial-Math-with-Nano-raws)<br/>
 [Query ncm via SSH](tutorial-Query-ncm-via-SSH)<br/>
-[Light Wallet](tutorial-Light-Wallet)
+[Light Wallet](tutorial-Light-Wallet)<br/>
+[External Keys Manager](tutorial-External-Keys-Manager)
