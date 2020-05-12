@@ -1,6 +1,6 @@
 ## Introduction
 
-ncm main purpose is to facilitate the node management, but it can also be used as a gateway between your scripts and a remote node
+ncm main purpose is to facilitate the node management, but it can also be used as a gateway between your scripts and the remote node
 
 A good start is using [phpseclib](https://github.com/phpseclib/phpseclib) repository, it helps.
 
