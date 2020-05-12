@@ -23,4 +23,4 @@ nodes CLI observer, a tool developed to monitor multiple nodes via CLI, it simpl
 
 ### What is tutorial?
 
-It's a collection of guides to facilitate the integration between PHP and Nano
+It's a collection of guides to facilitate the integration of Nano in PHP
