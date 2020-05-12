@@ -22,7 +22,7 @@ Some flags are set as default due to the nature of the custom function
 
 Then call the function to query the node as you wish
 
-## Example
+## Examples
 
 ### Get account details
 
