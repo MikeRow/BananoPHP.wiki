@@ -6,7 +6,7 @@ Nano uses huge integers to represent even tiny value, for example
 </pre>
 Since PHP doesn't support mathematical operations with such huge integers, you need an alternative
 
-GNU Multiple Precision (GMP) is a default PHP extension that fits the work
+GNU Multiple Precision (GMP) is a default PHP extension that fits the job
 
 ## Examples
 
