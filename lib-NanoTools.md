@@ -1,4 +1,5 @@
-[php-blake2](https://github.com/strawbrary/php-blake2)
+| ⚠️ Higly recommended [php-blake2](https://github.com/strawbrary/php-blake2) extension for faster results |
+|---|
 
 ## Configuration
 
