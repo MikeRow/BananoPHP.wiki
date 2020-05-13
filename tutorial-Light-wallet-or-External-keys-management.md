@@ -10,6 +10,8 @@ Luckily someone thought about it and the solution is called Pippin!
 
 But how to use it? It's easy, because the developers have integrated the exact same RPCs of the Nano node
 
+<br/>
+
 ## Examples
 
 Call Pippin like you would call Nano node RPCs
