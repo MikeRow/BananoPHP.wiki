@@ -4,13 +4,15 @@ PHP >= 7.2 (64bit)
 
 ## PHP extensions
 
-### Common use
+### Required
 
 - php-curl
 - php-gmp
 - php-mbstring
 - php-openssl
 
-### Special use
+### Recommended
 
 - [php-blake2](https://github.com/strawbrary/php-blake2)
+  - NanoTools::account2public() generate faster results
+  - NanoTools::public2account() generate faster results
