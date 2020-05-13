@@ -1,3 +1,5 @@
+[php-blake2](https://github.com/strawbrary/php-blake2)
+
 ## Configuration
 
 Include NanoTools.php
