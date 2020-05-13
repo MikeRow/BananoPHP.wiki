@@ -1,28 +1,25 @@
 ## Thinked features
 
-### lib
+- lib
+  - RPC 2.0
+  - IPC
+  - NanoTools::work(): increase performances
 
-- RPC 2.0
-- IPC
-- increase NanoTools::work() performances
+- ncm
+  - RPC 2.0
+  - IPC
 
-### ncm
-
-- RPC 2.0
-- IPC
-
-### nco
-
-- parallel SSH connections
+- nco
+  - parallel SSH connections
 
 
 ## Discarded features
 
-### HTTP Callback
+- HTTP Callback
 
 WebSocket is a better solution
 
-### WebSocket
+- WebSocket
 
 Since WebSocket usage is pretty custom in each situation, I won't develop any class or implementation<br/>
 For integration, I suggest [Textalk/websocket-php](https://github.com/Textalk/websocket-php) repository
