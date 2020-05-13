@@ -3,8 +3,7 @@
 #### lib
 - RPC 2.0
 - IPC
-- NanoTools
-  - work(): increase performances
+- Increase performances for NanoTools::work()
 
 #### ncm
 - RPC 2.0
