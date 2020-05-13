@@ -18,6 +18,20 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
+### constant: raw2
+> Array containing raw values for each denomination
+
+```php
+NanoTools::raw2['denomination'];
+```
+
+### constant: preamble
+> String containing the block preamble for state blocks
+
+```php
+NanoTools::preamble;
+```
+
 ### den2raw
 > convert denomination amount to raw amount
 <pre>
