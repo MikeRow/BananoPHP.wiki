@@ -15,7 +15,7 @@ But how to use it? It's easy, because the developers have integrated the exact s
 Call Pippin like you would call Nano node RPCs
 
 ```php
-$pippin = new php4nano\lib\NanoRPC\NanoRPCExtension( 'pippin_hostname', 'pippin_port' );
+$pippin = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'pippin_hostname', 'pippin_port' );
 
 print_r( $pippin->account_balance( ['account'=>'account_id'] ) );
 print_r( $pippin->wallet_create() );
