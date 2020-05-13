@@ -18,6 +18,8 @@ Call Pippin like you would call Nano node RPCs
 
 Read [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) documentation
 
+Obviously Pippin does not support all the calls of the Nano node, therefore I invite you to read the [documentation](https://github.com/appditto/pippin_nano_wallet) in detail before proceeding
+
 ```php
 $pippin = new php4nano\lib\NanoRPC\NanoRPC( 'pippin_hostname', 'pippin_port' );
 
@@ -33,5 +35,3 @@ $pippin = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'pippin_hostname',
 
 print_r( $pippin->wallet_weight( ['wallet'=>'wallet_id'] ) );
 ```
-
-Obviously Pippin does not support all the calls of the Nano node, therefore I invite you to read the [documentation](https://github.com/appditto/pippin_nano_wallet) in detail before proceeding
