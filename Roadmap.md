@@ -1,16 +1,9 @@
 ## Thinked features
 
-#### lib
-- RPC 2.0
-- IPC
+- RPC 2.0 (lib,ncm)
+- IPC (lib,ncm)
 - Increase performances for NanoTools::work()
-
-#### ncm
-- RPC 2.0
-- IPC
-
-#### nco
-  - parallel SSH connections
+- nco: parallel SSH connections
 
 ## Discarded features
 
