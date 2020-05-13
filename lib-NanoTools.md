@@ -20,6 +20,10 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ### constant: raw2
 > Array containing raw values for each denomination
+<pre>
+Return:
+(string) raw value
+</pre>
 
 ```php
 NanoTools::raw2['denomination'];
@@ -27,6 +31,10 @@ NanoTools::raw2['denomination'];
 
 ### constant: preamble
 > String containing the block preamble for state blocks
+<pre>
+Return:
+(hex_string) block preamble
+</pre>
 
 ```php
 NanoTools::preamble;
