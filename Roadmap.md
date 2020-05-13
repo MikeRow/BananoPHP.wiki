@@ -12,7 +12,6 @@
 - nco
   - parallel SSH connections
 
-
 ## Discarded features
 
 - HTTP Callback
