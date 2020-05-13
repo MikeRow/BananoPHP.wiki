@@ -13,6 +13,8 @@ PHP >= 7.2 (64bit)
 
 ### Recommended
 
-- [php-blake2](https://github.com/strawbrary/php-blake2)
+#### [php-blake2](https://github.com/strawbrary/php-blake2)
 
-For faster results of NanoTools::account2public(), NanoTools::public2account()
+For faster results of 
+- NanoTools::account2public()
+- NanoTools::public2account()
