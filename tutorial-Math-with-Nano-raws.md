@@ -8,6 +8,8 @@ Since PHP doesn't support mathematical operations with such huge integers, you n
 
 GNU Multiple Precision (GMP) is a default PHP extension that fits the job
 
+<br/>
+
 ## Examples
 
 ```php
