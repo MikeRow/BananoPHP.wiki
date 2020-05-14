@@ -250,6 +250,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 
 | ℹ️ [php-blake2](https://github.com/strawbrary/php-blake2) extension is recommended for faster results |
 |---|
+
 | ⚠️ Temporarily disabled due its to slowness |
 |---|
 <pre>
