@@ -22,7 +22,7 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
 ### constant: raw4
-> Array containing raw values for each denomination
+> Array containing raw value for each denomination
 <pre>
 Return:
 (string) raw value
