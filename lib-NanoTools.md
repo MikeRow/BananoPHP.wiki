@@ -191,7 +191,7 @@ NanoTools::seed2keys( 'seed', index, true );
 ```
 
 ### hash_array
-> hash multiple array elements to get a message or a block id
+> hash multiple array elements to get a message (block id)
 <pre>
 Arguments:
 [
