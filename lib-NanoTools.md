@@ -21,7 +21,7 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
-### constant: raw2
+### constant: raw4
 > Array containing raw values for each denomination
 <pre>
 Return:
@@ -29,7 +29,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::raw2['denomination'];
+NanoTools::raw4['denomination'];
 ```
 
 ### constant: preamble
