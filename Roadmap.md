@@ -3,6 +3,7 @@
 - RPC 2.0 (lib,ncm)
 - IPC (lib,ncm)
 - Increase performances for NanoTools::work()
+- Examples for creating blocks (wiki)
 
 ## Discarded features
 
