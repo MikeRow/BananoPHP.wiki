@@ -89,7 +89,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 ```
 
 ### wallet_weight
-> return raw weight of wallet and of every its account
+> return raw weight of wallet and of every its accounts
 <pre>
 Arguments:
 [
