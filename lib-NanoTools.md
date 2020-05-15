@@ -92,7 +92,7 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ### account2public
 > get public key from account / validate account
 
-| ℹ️ Use [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
 |---|
 <pre>
 Arguments:
@@ -110,7 +110,7 @@ NanoTools::account2public( 'account_id' );
 ### public2account
 > get account from public key
 
-| ℹ️ Use [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
 |---|
 <pre>
 Arguments:
@@ -248,7 +248,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ### work
 > generate work
 
-| ℹ️ Use [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
 |---|
 
 | ⚠️ Temporarily disabled due its to slowness |
