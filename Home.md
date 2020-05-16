@@ -14,19 +14,19 @@
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
 - NanoCLI
 
-interface for nano_node CLI
+Interface for nano_node CLI
 
 - NanoRPC
 
-interface for nano_node RPC
+Interface for nano_node RPC
 
 - NanoRPCExtension
 
-extension commands for nano_node RPC
+Extension commands for nano_node RPC
 
 - NanoTools
 
-usefull node-independent tools
+Usefull node-independent tools
 
 ### What is ncm?
 
