@@ -11,7 +11,9 @@ More information on building blocks can be found in this [page](https://docs.nan
 
 ## Examples
 
-These examples use NanoTools::work() to generate work, but I highly recommend to use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances
+These examples use NanoTools::work() to generate work, but I highly recommend to use one of this tools
+- [nano-work-server](https://github.com/nanocurrency/nano-work-server)
+- [nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
 ### Common data
 
