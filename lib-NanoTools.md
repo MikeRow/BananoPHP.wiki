@@ -248,10 +248,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ### work
 > generate work
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
-|---|
-
-| ⚠️ Temporarily disabled due its to slowness |
+| ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) for results in acceptable times |
 |---|
 <pre>
 Arguments:
