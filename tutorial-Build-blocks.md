@@ -25,13 +25,14 @@ These examples use NanoTools::work() to generate work, but I highly recommend to
 
 ```php
 $balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
+$pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = NanoTools::account2public( $owner ); 
 $raw_signature[] = NanoTools::empty32;
 $raw_signature[] = NanoTools::account2public( $representative ); 
 $raw_signature[] = $balance;
-$raw_signature[] = 'block_id'; // Pairing block's hash (block id sending funds)
+$raw_signature[] = $pairing_block;
 
 $block_id = NanoTools::hash_array( $raw_signature, 64 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
@@ -44,6 +45,7 @@ $block =
     'previous'       => NanoTools::empty32,
     'representative' => $representative,
     'balance'        => hex2dec( $balance),
+    'link'           => $pairing_block,
     'signature'      => $signature,
     'work'           => $work
 ];
