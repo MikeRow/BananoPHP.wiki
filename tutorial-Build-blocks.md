@@ -5,7 +5,7 @@ For some reasons, may arise the need of build a block to propagate it on the net
 Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) class is possible to build easily and quickly a Nano block
 
 The following examples will show the structure of 4 types of block usable via [process](https://docs.nano.org/commands/rpc-protocol/#process) action<br/>
-More information about building blocks can be found in this [page](https://docs.nano.org/integration-guides/the-basics/#blocks-specifications)
+More information on building blocks can be found in this [page](https://docs.nano.org/integration-guides/the-basics/#blocks-specifications)
 
 <br/>
 
