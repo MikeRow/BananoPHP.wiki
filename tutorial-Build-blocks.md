@@ -11,3 +11,7 @@ The following examples will show the structure of 4 types of block usable via [p
 ## Examples
 
 ### Open
+
+```php
+
+```
