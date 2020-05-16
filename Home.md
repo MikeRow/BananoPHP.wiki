@@ -12,21 +12,12 @@
 ### What is lib?
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
-- NanoCLI
-
-Interface for nano_node CLI
-
-- NanoRPC
-
-Interface for nano_node RPC
-
-- NanoRPCExtension
-
-Extension commands for nano_node RPC
-
-- NanoTools
-
-Usefull node-independent tools
+<pre>
+NanoCLI ........... Interface for nano_node CLI
+NanoRPC ........... Interface for nano_node RPC
+NanoRPCExtension .. Extension commands for nano_node RPC
+NanoTools ......... Usefull node-independent tools
+</pre>
 
 ### What is ncm?
 
