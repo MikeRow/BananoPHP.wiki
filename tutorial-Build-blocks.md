@@ -1,6 +1,6 @@
 ## Introduction
 
-For some reasons, the need may arise to build a block to propagate it on the network at the right time, or to manage a custom wallet.
+For some reasons, may arise the need of build a block to propagate it on the network at the right time, or to manage a custom wallet.
 
 Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) class is possible to build easily and quickly a Nano block.
 
