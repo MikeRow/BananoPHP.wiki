@@ -6,6 +6,8 @@ Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) class 
 
 The following examples will show the structure of 4 types of block usable via [process](https://docs.nano.org/commands/rpc-protocol/#process) action
 
+More information about block building can be found in this [page](https://docs.nano.org/integration-guides/the-basics/#blocks-specifications)
+
 <br/>
 
 ## Examples
@@ -15,9 +17,10 @@ These examples use NanoTools::work() to generate work, but I highly recommend to
 ### Common data
 
 ```php
-$secret_key     = 'secret_key'; // Owner account secret key
-$difficulty     = 'difficulty'; // PoW difficulty to match, hexadecimal format
 $owner          = 'account_id'; // Owner account
+$secret_key     = 'secret_key'; // Owner account secret key
+$public_key     = 'public_key'; // Owner account public key
+$difficulty     = 'difficulty'; // PoW difficulty to match, hexadecimal format
 $representative = 'account_id'; // Representative account to delegate weight
 $raw_signature  = [];
 $block          = [];
@@ -30,7 +33,7 @@ $balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
 $pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
-$raw_signature[] = NanoTools::account2public( $owner ); 
+$raw_signature[] = $public_key; 
 $raw_signature[] = NanoTools::empty32;
 $raw_signature[] = NanoTools::account2public( $representative ); 
 $raw_signature[] = $balance;
@@ -38,7 +41,7 @@ $raw_signature[] = $pairing_block;
 
 $block_id = NanoTools::hash_array( $raw_signature, 64 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
-$work = NanoTools::work( $block_id, $difficulty ); // Generate a work
+$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
 
 $block =
 [
