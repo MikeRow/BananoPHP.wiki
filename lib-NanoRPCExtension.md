@@ -47,7 +47,7 @@ Return:
          account_id = (string) source account_id
          [
              block  = (hex_string) source block
-             amount = (string)     sent amount
+             amount = (string)     sent raw amount
          ],
          ...
     ]
@@ -65,7 +65,7 @@ Arguments:
 [
     wallet      = (hex_string) wallet_id,
     destination = (string)     account_id,
-    amount      = (string)     amount,
+    amount      = (string)     raw amount,
     sort        = (string)     asc/desc/list (default list)
 ]
 </pre>
@@ -77,7 +77,7 @@ Return:
          account_id = (string) source account
          [
              block  = (hex_string) source block
-             amount = (string)     sent amount
+             amount = (string)     sent raw amount
          ],
          ...
     ]
@@ -100,10 +100,10 @@ Arguments:
 <pre>
 Return:
 [
-    weight = (string) overall wallet weight
+    weight = (string) overall wallet raw weight
     weights =
     [
-         account_id = (string) in-wallet account_id weight,
+         account_id = (string) in-wallet account_id raw weight,
          ...
     ]
 ]
