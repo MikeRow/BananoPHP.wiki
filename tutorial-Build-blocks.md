@@ -10,6 +10,8 @@ The following examples will show the structure of 4 types of block usable via [p
 
 ## Examples
 
+These examples use NanoTools::work() to generate work, but I highly recommend to use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances
+
 ```php
 $secret_key     = 'secret_key'; // Owner account secret key
 $difficulty     = 'difficulty'; // PoW difficulty to match, hexadecimal format
@@ -18,8 +20,6 @@ $representative = 'account_id'; // Representative account to delegate weight
 $raw_signature  = [];
 $block          = [];
 ```
-
-These examples use NanoTools::work() to generate work, but I highly recommend to use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances
 
 ### Open
 
