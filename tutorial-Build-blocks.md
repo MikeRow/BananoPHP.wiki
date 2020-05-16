@@ -29,14 +29,14 @@ $block          = [];
 ### Open
 
 ```php
-$balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
+$received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
 $pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = $public_key; 
 $raw_signature[] = NanoTools::empty32;
 $raw_signature[] = NanoTools::account2public( $representative ); 
-$raw_signature[] = $balance;
+$raw_signature[] = $received_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id = NanoTools::hash_array( $raw_signature, 64 ); // Get block id / message to sign
@@ -49,7 +49,40 @@ $block =
     'account'        => $owner,
     'previous'       => NanoTools::empty32,
     'representative' => $representative,
-    'balance'        => hex2dec( $balance),
+    'balance'        => hex2dec( $received_balance ),
+    'link'           => $pairing_block,
+    'signature'      => $signature,
+    'work'           => $work
+];
+```
+
+### Receive
+
+```php
+$previous_block = 'block_id'; // Owner account last block id
+$previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
+$received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
+$new_balance = dechex( gmp_strval( gmp_sum( hexdec( $previous_balance ), hexdec( $received_balance ) ) ) );
+$pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
+
+$raw_signature[] = NanoTools::preamble;
+$raw_signature[] = $public_key; 
+$raw_signature[] = $previous_block;
+$raw_signature[] = NanoTools::account2public( $representative ); 
+$raw_signature[] = h$balance;
+$raw_signature[] = $pairing_block;
+
+$block_id = NanoTools::hash_array( $raw_signature, 64 ); // Get block id / message to sign
+$signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
+$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
+
+$block =
+[
+    'type'           => 'state',
+    'account'        => $owner,
+    'previous'       => NanoTools::empty32,
+    'representative' => $representative,
+    'balance'        => hex2dec( $balance ),
     'link'           => $pairing_block,
     'signature'      => $signature,
     'work'           => $work
