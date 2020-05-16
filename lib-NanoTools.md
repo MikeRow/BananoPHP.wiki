@@ -248,7 +248,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ### work
 > generate work
 
-| ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) instead of this function for passable performances |
+| ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for passable performances |
 |---|
 <pre>
 Arguments:
