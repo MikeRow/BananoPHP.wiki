@@ -40,6 +40,18 @@ Return:
 NanoTools::preamble;
 ```
 
+
+### constant: empty32
+> String containing 64 zeros
+<pre>
+Return:
+(hex_string) 64 zeros
+</pre>
+
+```php
+NanoTools::empty32;
+```
+
 ### den2raw
 > convert denomination amount to raw amount
 <pre>
