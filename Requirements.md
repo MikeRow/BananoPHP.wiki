@@ -19,4 +19,4 @@ PHP >= 7.2 (64bit)
 
 There are two obstacles that prevent php-sodium from being used for Nano crypto functions
 - sodium_crypto_generichash_* don't allow output smaller than 16 bytes
-- sodium_crypto_sign_* use Ed25519 with SHA-2 (Nano use Blake2 instead SHA-2)
+- sodium_crypto_sign_* use Ed25519 with SHA-2 (Nano uses Blake2 instead SHA-2)
