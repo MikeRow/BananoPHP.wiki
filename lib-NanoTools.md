@@ -40,7 +40,6 @@ Return:
 NanoTools::preamble;
 ```
 
-
 ### constant: empty32
 > String containing 64 zeros
 <pre>
@@ -51,6 +50,34 @@ Return:
 ```php
 NanoTools::empty32;
 ```
+
+### bin_arr2str
+> convert binary array to binary string
+<pre>
+Arguments:
+[
+    (int) 0-255,
+    ...
+]
+</pre>
+<pre>
+Return:
+(string) binary string
+</pre>
+
+### bin_str2arr
+> convert binary string to binary array
+<pre>
+Arguments:
+(string) binary string
+</pre>
+<pre>
+Return:
+[
+    (int) 0-255,
+    ...
+]
+</pre>
 
 ### den2raw
 > convert denomination amount to raw amount
