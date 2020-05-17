@@ -85,7 +85,7 @@ Return:
 NanoTools::bin_str2arr( 'string' );
 ```
 
-### hex2dec
+### str_hex2dec
 > convert hexadecimal string to decimal string
 <pre>
 Arguments:
@@ -96,10 +96,10 @@ Return:
 (dec_string) string
 </pre>
 ```php
-NanoTools::hex2dec( 'string' );
+NanoTools::str_hex2dec( 'string' );
 ```
 
-### dec2hex
+### str_dec2hex
 > convert decimal string to hexadecimal string
 <pre>
 Arguments:
@@ -110,7 +110,7 @@ Return:
 (hex_string) string
 </pre>
 ```php
-NanoTools::dec2hex( 'string' );
+NanoTools::str_dec2hex( 'string' );
 ```
 
 ### den2raw
