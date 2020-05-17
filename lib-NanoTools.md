@@ -62,14 +62,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) binary string
+(bin_string) string
 </pre>
+```php
+NanoTools::bin_arr2str( [0-255,...] );
+```
 
 ### bin_str2arr
 > convert binary string to binary array
 <pre>
 Arguments:
-(string) binary string
+(bin_string) string
 </pre>
 <pre>
 Return:
@@ -78,6 +81,37 @@ Return:
     ...
 ]
 </pre>
+```php
+NanoTools::bin_str2arr( 'string' );
+```
+
+### hex2dec
+> convert hexadecimal string to decimal string
+<pre>
+Arguments:
+(hex_string) string
+</pre>
+<pre>
+Return:
+(dec_string) string
+</pre>
+```php
+NanoTools::hex2dec( 'string' );
+```
+
+### dec2hex
+> convert decimal string to hexadecimal string
+<pre>
+Arguments:
+(dec_string) string
+</pre>
+<pre>
+Return:
+(hex_string) string
+</pre>
+```php
+NanoTools::dec2hex( 'string' );
+```
 
 ### den2raw
 > convert denomination amount to raw amount
