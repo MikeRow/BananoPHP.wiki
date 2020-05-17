@@ -4,7 +4,7 @@ ncm main purpose is to facilitate the node management, but it can also be used a
 
 Start by setup a SSH connection to the remote host using [phpseclib](https://github.com/phpseclib/phpseclib) repository
 
-Once you have setup it properly, proceed to create a custom call function
+Then proceed to create a custom call function
 
 <br/>
 
