@@ -2,7 +2,7 @@
 
 ncm main purpose is to facilitate the node management, but it can also be used as a gateway between your scripts and the remote node
 
-A good start is using [phpseclib](https://github.com/phpseclib/phpseclib) repository, it helps.
+Start by setup a SSH connection to the remote host using [phpseclib](https://github.com/phpseclib/phpseclib) repository
 
 Once you have setup it properly, proceed to create a custom call function
 
