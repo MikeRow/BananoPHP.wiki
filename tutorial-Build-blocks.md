@@ -50,7 +50,7 @@ $block =
     'account'        => $owner,
     'previous'       => NanoTools::empty32,
     'representative' => $representative,
-    'balance'        => hex2dec( $received_balance ),
+    'balance'        => NanoTools::hex2dec( $received_balance ),
     'link'           => $pairing_block,
     'signature'      => $signature,
     'work'           => $work
@@ -63,14 +63,14 @@ $block =
 $previous_block = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
-$new_balance = dechex( gmp_strval( gmp_sum( hexdec( $previous_balance ), hexdec( $received_balance ) ) ) );
+$new_balance = NanoTools::dec2hex( gmp_strval( gmp_sum( NanoTools::hex2dec( $previous_balance ), NanoTools::hex2dec( $received_balance ) ) ) );
 $pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = $public_key; 
 $raw_signature[] = $previous_block;
 $raw_signature[] = NanoTools::account2public( $representative ); 
-$raw_signature[] = h$balance;
+$raw_signature[] = $new_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id = NanoTools::hash_array( $raw_signature, 64 ); // Get block id / message to sign
@@ -81,7 +81,7 @@ $block =
 [
     'type'           => 'state',
     'account'        => $owner,
-    'previous'       => NanoTools::empty32,
+    'previous'       => $previous_block,
     'representative' => $representative,
     'balance'        => hex2dec( $balance ),
     'link'           => $pairing_block,
