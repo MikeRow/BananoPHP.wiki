@@ -31,7 +31,7 @@ $block          = [];
 
 ```php
 $received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
-$pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
+$pairing_block    = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = $public_key; 
@@ -40,9 +40,9 @@ $raw_signature[] = NanoTools::account2public( $representative );
 $raw_signature[] = $received_balance;
 $raw_signature[] = $pairing_block;
 
-$block_id = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
+$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
-$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
+$work      = NanoTools::work( $public_key, $difficulty ); // Generate a work
 
 $block =
 [
@@ -60,11 +60,11 @@ $block =
 ### Receive
 
 ```php
-$previous_block = 'block_id'; // Owner account last block id
+$previous_block   = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
-$new_balance = NanoTools::dec2hex( gmp_strval( gmp_sum( NanoTools::hex2dec( $previous_balance ), NanoTools::hex2dec( $received_balance ) ) ) );
-$pairing_block = 'block_id'; // Pairing block's hash (block id sending funds)
+$new_balance      = NanoTools::dec2hex( gmp_strval( gmp_sum( NanoTools::hex2dec( $previous_balance ), NanoTools::hex2dec( $received_balance ) ) ) );
+$pairing_block    = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = $public_key; 
@@ -73,9 +73,9 @@ $raw_signature[] = NanoTools::account2public( $representative );
 $raw_signature[] = $new_balance;
 $raw_signature[] = $pairing_block;
 
-$block_id = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
+$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
-$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
+$work      = NanoTools::work( $public_key, $difficulty ); // Generate a work
 
 $block =
 [
@@ -93,11 +93,11 @@ $block =
 ### Send
 
 ```php
-$previous_block = 'block_id'; // Owner account last block id
+$previous_block   = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
-$sent_balance = 'balance'; // Raw funds sent, 16 byte hexadecimal format
-$new_balance = NanoTools::dec2hex( gmp_strval( gmp_sub( NanoTools::hex2dec( $previous_balance ), NanoTools::hex2dec( $sent_balance ) ) ) );
-$destination = 'account_id'; // Destination account
+$sent_balance     = 'balance'; // Raw funds sent, 16 byte hexadecimal format
+$new_balance      = NanoTools::dec2hex( gmp_strval( gmp_sub( NanoTools::hex2dec( $previous_balance ), NanoTools::hex2dec( $sent_balance ) ) ) );
+$destination      = 'account_id'; // Destination account
 
 $raw_signature[] = NanoTools::preamble;
 $raw_signature[] = $public_key; 
@@ -106,9 +106,9 @@ $raw_signature[] = NanoTools::account2public( $representative );
 $raw_signature[] = $new_balance;
 $raw_signature[] = NanoTools::account2public( $destination );
 
-$block_id = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
+$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
-$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
+$work      = NanoTools::work( $public_key, $difficulty ); // Generate a work
 
 $block =
 [
@@ -126,8 +126,8 @@ $block =
 ### Change
 
 ```php
-$previous_block = 'block_id'; // Owner account last block id
-$balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
+$previous_block     = 'block_id'; // Owner account last block id
+$balance            = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $new_representative = 'account_id'; // New representative account to delegate weight
 
 $raw_signature[] = NanoTools::preamble;
@@ -137,9 +137,9 @@ $raw_signature[] = NanoTools::account2public( $new_representative );
 $raw_signature[] = $balance;
 $raw_signature[] = NanoTools::empty32;
 
-$block_id = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
+$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
 $signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
-$work = NanoTools::work( $public_key, $difficulty ); // Generate a work
+$work      = NanoTools::work( $public_key, $difficulty ); // Generate a work
 
 $block =
 [
