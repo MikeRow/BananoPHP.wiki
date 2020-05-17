@@ -21,7 +21,7 @@ NanoTools::work() is used to generate work, but I highly recommend one of this t
 $owner          = 'account_id'; // Owner account
 $secret_key     = 'secret_key'; // Owner account secret key
 $public_key     = 'public_key'; // Owner account public key
-$difficulty     = 'difficulty'; // PoW difficulty to match, hexadecimal format
+$difficulty     = 'difficulty'; // PoW difficulty to match, 8 byte hexadecimal format
 $representative = 'account_id'; // Representative account to delegate weight
 $raw_signature  = [];
 $block          = [];
