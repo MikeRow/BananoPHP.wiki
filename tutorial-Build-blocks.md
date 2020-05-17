@@ -15,8 +15,6 @@ NanoTools::work() is used to generate work, but I highly recommend one of this t
 - [nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
-### Shared data
-
 ```php
 $owner          = 'account_id'; // Owner account
 $secret_key     = 'secret_key'; // Owner account secret key
