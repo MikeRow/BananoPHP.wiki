@@ -2,6 +2,7 @@
 
 - RPC 2.0 (lib,ncm) with Nano V22.0
 - IPC (lib,ncm) with Nano V22.0
+- increase NanoTools::work() performances using php-blake2
 
 ## Discarded features
 
