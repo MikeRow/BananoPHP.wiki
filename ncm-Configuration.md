@@ -19,7 +19,7 @@ alias ncm='php path/to/php4nano/ncm/ncm.php'
 
 Edit config.json with you own parameters
 ```
-nano path/to/php4nano/../ncm/data/config.json
+nano path/to/php4nano/../ncm/config.json
 ```
 
 <br/>
