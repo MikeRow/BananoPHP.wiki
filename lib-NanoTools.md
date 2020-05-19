@@ -170,14 +170,19 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 <pre>
 Arguments:
 (string) account_id
+(bool)   get_public_key (default true, on)
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account, public_key if valid
+(bool/hex_string) false if invalid account, public_key or true if valid
 </pre>
 
 ```php
 NanoTools::account2public( 'account_id' );
+```
+Returning only true if valid account
+```php
+NanoTools::account2public( 'account_id', false );
 ```
 
 ### public2account
