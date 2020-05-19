@@ -325,6 +325,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 
 ### work()
 > generate work
+
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
 |---|
 
