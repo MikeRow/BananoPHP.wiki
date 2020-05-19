@@ -39,7 +39,7 @@ $raw_signature[] = $received_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
+$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
 $work      = NanoTools::work( $public_key, $difficulty ); // Generate work
 
 $block =
@@ -72,7 +72,7 @@ $raw_signature[] = $new_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
+$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
 $work      = NanoTools::work( $public_key, $difficulty ); // Generate work
 
 $block =
@@ -105,7 +105,7 @@ $raw_signature[] = $new_balance;
 $raw_signature[] = NanoTools::account2public( $destination );
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
+$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
 $work      = NanoTools::work( $public_key, $difficulty ); // Generate work
 
 $block =
@@ -136,7 +136,7 @@ $raw_signature[] = $balance;
 $raw_signature[] = NanoTools::empty32;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign the message
+$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
 $work      = NanoTools::work( $public_key, $difficulty ); // Generate work
 
 $block =
