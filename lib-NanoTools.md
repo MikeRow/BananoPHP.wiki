@@ -86,7 +86,7 @@ NanoTools::bin_str2arr( 'string' );
 ```
 
 ### str_hex2dec()
-> convert hexadecimal string to decimal string, necessary for > PHP_INT_MAX integers
+> convert hexadecimal string to decimal string, necessary for integers > PHP_INT_MAX
 <pre>
 Arguments:
 (hex_string) string
@@ -100,7 +100,7 @@ NanoTools::str_hex2dec( 'string' );
 ```
 
 ### str_dec2hex()
-> convert decimal string to hexadecimal string, necessary for > PHP_INT_MAX integers
+> convert decimal string to hexadecimal string, necessary for integers > PHP_INT_MAX
 <pre>
 Arguments:
 (dec_string) string
