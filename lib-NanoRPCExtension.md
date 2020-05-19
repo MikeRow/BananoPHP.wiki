@@ -29,7 +29,7 @@ This is an extension class, native RPC calls are still available
 $nanorpc->account_balance( ['account'=>'account_id'] );
 ```
 
-### wallet_wipe
+### wallet_wipe()
 > send all funds from wallet to destination account
 <pre>
 Arguments:
@@ -58,7 +58,7 @@ Return:
 $nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc'] );
 ```
 
-### wallet_send
+### wallet_send()
 > send raw amount from wallet to destination account
 <pre>
 Arguments:
@@ -88,7 +88,7 @@ Return:
 $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc'] );
 ```
 
-### wallet_weight
+### wallet_weight()
 > return raw weight of wallet and of every its accounts
 <pre>
 Arguments:
