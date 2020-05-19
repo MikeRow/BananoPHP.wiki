@@ -86,7 +86,7 @@ NanoTools::bin_str2arr( 'string' );
 ```
 
 ### str_hex2dec()
-> convert hexadecimal string to decimal string
+> convert hexadecimal string to decimal string, necessary for > PHP_INT_MAX integers
 <pre>
 Arguments:
 (hex_string) string
@@ -100,7 +100,7 @@ NanoTools::str_hex2dec( 'string' );
 ```
 
 ### str_dec2hex()
-> convert decimal string to hexadecimal string
+> convert decimal string to hexadecimal string, necessary for > PHP_INT_MAX integers
 <pre>
 Arguments:
 (dec_string) string
@@ -325,6 +325,8 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 
 ### work()
 > generate work
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+|---|
 
 | ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances |
 |---|
