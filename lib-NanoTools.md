@@ -237,7 +237,7 @@ Return:
 NanoTools::keys();
 ```
 
-Including account
+Include account
 
 ```php
 NanoTools::keys( true );
@@ -265,7 +265,7 @@ Return:
 NanoTools::seed2keys( 'seed', index );
 ```
 
-Including account
+Include account
 
 ```php
 NanoTools::seed2keys( 'seed', index, true );
