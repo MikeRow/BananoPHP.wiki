@@ -18,7 +18,7 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
-### constant: raw4
+### raw4
 > Array containing raw value for each denomination
 <pre>
 Return:
@@ -29,7 +29,7 @@ Return:
 NanoTools::raw4['denomination'];
 ```
 
-### constant: preamble
+### preamble
 > String containing the block preamble for state blocks
 <pre>
 Return:
@@ -40,7 +40,7 @@ Return:
 NanoTools::preamble;
 ```
 
-### constant: empty32
+### empty32
 > String containing 64 zeros
 <pre>
 Return:
@@ -51,7 +51,7 @@ Return:
 NanoTools::empty32;
 ```
 
-### bin_arr2str
+### bin_arr2str()
 > convert binary array to binary string
 <pre>
 Arguments:
@@ -68,7 +68,7 @@ Return:
 NanoTools::bin_arr2str( [0-255,...] );
 ```
 
-### bin_str2arr
+### bin_str2arr()
 > convert binary string to binary array
 <pre>
 Arguments:
@@ -85,7 +85,7 @@ Return:
 NanoTools::bin_str2arr( 'string' );
 ```
 
-### str_hex2dec
+### str_hex2dec()
 > convert hexadecimal string to decimal string
 <pre>
 Arguments:
@@ -99,7 +99,7 @@ Return:
 NanoTools::str_hex2dec( 'string' );
 ```
 
-### str_dec2hex
+### str_dec2hex()
 > convert decimal string to hexadecimal string
 <pre>
 Arguments:
@@ -113,7 +113,7 @@ Return:
 NanoTools::str_dec2hex( 'string' );
 ```
 
-### den2raw
+### den2raw()
 > convert denomination amount to raw amount
 <pre>
 Arguments:
@@ -129,7 +129,7 @@ Return:
 NanoTools::den2raw( 'amount', 'denomination' );
 ```
 
-### raw2den
+### raw2den()
 > convert raw amount to denomination amount
 <pre>
 Arguments:
@@ -145,7 +145,7 @@ Return:
 NanoTools::raw2den( 'amount', 'denomination' );
 ```
 
-### den2den
+### den2den()
 > convert amount from a denomination to another
 <pre>
 Arguments:
@@ -162,7 +162,7 @@ Return:
 NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ```
 
-### account2public
+### account2public()
 > get public key from account / validate account
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
@@ -185,7 +185,7 @@ Get only true if valid account
 NanoTools::account2public( 'account_id', false );
 ```
 
-### public2account
+### public2account()
 > get account from public key
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
@@ -203,7 +203,7 @@ Return:
 NanoTools::public2account( 'public_key' );
 ```
 
-### private2public
+### private2public()
 > get public key from private key
 <pre>
 Arguments:
@@ -218,7 +218,7 @@ Return:
 NanoTools::private2public( 'private_key' );
 ```
 
-### keys
+### keys()
 > get random private and public keys / get seed (private key)
 <pre>
 Arguments:
@@ -243,7 +243,7 @@ Including account
 NanoTools::keys( true );
 ```
 
-### seed2keys
+### seed2keys()
 > get private and public keys from seed
 <pre>
 Arguments:
@@ -271,7 +271,7 @@ Including account
 NanoTools::seed2keys( 'seed', index, true );
 ```
 
-### hash_array
+### hash_array()
 > hash multiple array elements to get a message (block id)
 <pre>
 Arguments:
@@ -290,7 +290,7 @@ Return:
 NanoTools::hash_array( ['element1','element2',...], size );
 ```
 
-### sign
+### sign()
 > sign message
 <pre>
 Arguments:
@@ -306,7 +306,7 @@ Return:
 NanoTools::sign( 'private_key', 'message' );
 ```
 
-### sign_validate
+### sign_validate()
 > validate signature
 <pre>
 Arguments:
@@ -323,7 +323,7 @@ Return:
 NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
 
-### work
+### work()
 > generate work
 
 | ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances |
@@ -342,7 +342,7 @@ Return:
 NanoTools::work( 'hash', 'difficulty' );
 ```
 
-### work_validate
+### work_validate()
 > validate work
 <pre>
 Arguments:
