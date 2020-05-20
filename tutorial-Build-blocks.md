@@ -11,7 +11,7 @@ More information about Nano blocks can be found in this [page](https://docs.nano
 
 ## Examples
 
-NanoTools::work() is used to generate work, but one of these tools is highly recommended instead
+`NanoTools::work()` is used to generate work, but one of these tools is highly recommended instead
 - [nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
