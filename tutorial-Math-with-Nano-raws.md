@@ -33,13 +33,13 @@ echo gmp_strval( gmp_sub( $raw1, $raw2 ) ); // '10000000000000000000000000000000
 ### Multiplication
 
 ```php
-echo gmp_strval( gmp_sub( $raw1, '5' ) ); // '10000000000000000000000000000000000000' 10 NANO
+echo gmp_strval( gmp_mul( $raw1, '5' ) ); // '10000000000000000000000000000000000000' 10 NANO
 ```
 
 ### Division
 
 ```php
-echo gmp_strval( gmp_sub( $raw1, '2' ) ); // '1000000000000000000000000000000000000' 1 NANO
+echo gmp_strval( gmp_div( $raw1, '2' ) ); // '1000000000000000000000000000000000000' 1 NANO
 ```
 
 ### Comparision
