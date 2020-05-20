@@ -64,7 +64,7 @@ $previous_block   = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
 $new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_sum( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $received_balance ) ) ) );
-$new_balance      = str_repeat( 'F', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
+$new_balance      = str_repeat( '0', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
 $pairing_block    = 'block_id'; // Pairing block's hash (block id sending funds)
 
 $raw_signature[] = NanoTools::preamble;
@@ -98,7 +98,7 @@ $previous_block   = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $sent_balance     = 'balance'; // Raw funds sent, 16 byte hexadecimal format
 $new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_sub( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $sent_balance ) ) ) );
-$new_balance      = str_repeat( 'F', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
+$new_balance      = str_repeat( '0', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
 $destination      = 'account_id'; // Destination account
 
 $raw_signature[] = NanoTools::preamble;
