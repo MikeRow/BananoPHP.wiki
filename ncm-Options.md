@@ -58,7 +58,7 @@ ncm wallet_info wallet=wallet_id/tag flags=all_decimals
 ```
 
 ### nano_raw
-> set output Nano denomination to raw
+> output Nano denomination in raw
 ```
 ncm wallet_info wallet=wallet_id/tag flags=nano_raw
 ```
