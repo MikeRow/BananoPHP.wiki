@@ -19,7 +19,7 @@ More information about Nano blocks can be found in this [page](https://docs.nano
 
 ```php
 $owner          = 'account_id'; // Owner account
-$secret_key     = 'secret_key'; // Owner account secret key
+$private_key    = 'private_key'; // Owner account private key
 $public_key     = 'public_key'; // Owner account public key
 $difficulty     = 'difficulty'; // PoW difficulty to match, 8 byte hexadecimal format
 $representative = 'account_id'; // Representative account to delegate weight
@@ -41,7 +41,7 @@ $raw_signature[] = $received_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
+$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
 $work      = NanoTools::work( $public_key, $difficulty ); // Generate work
 
 $block =
@@ -75,7 +75,7 @@ $raw_signature[] = $new_balance;
 $raw_signature[] = $pairing_block;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
+$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
 $work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
 
 $block =
@@ -109,7 +109,7 @@ $raw_signature[] = $new_balance;
 $raw_signature[] = NanoTools::account2public( $destination );
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
+$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
 $work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
 
 $block =
@@ -140,7 +140,7 @@ $raw_signature[] = $balance;
 $raw_signature[] = NanoTools::empty32;
 
 $block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $secret_key, $block_id ); // Sign message
+$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
 $work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
 
 $block =
