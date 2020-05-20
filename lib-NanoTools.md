@@ -165,7 +165,7 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ### account2public()
 > get public key from account / validate account
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
 <pre>
 Arguments:
@@ -188,7 +188,7 @@ NanoTools::account2public( 'account_id', false );
 ### public2account()
 > get account from public key
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
 <pre>
 Arguments:
@@ -326,7 +326,7 @@ NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ### work()
 > generate work
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) extension for higher performances |
+| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
 
 | ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances |
