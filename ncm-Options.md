@@ -50,6 +50,13 @@ ncm account_key account=account_id/tag flags=call
 ncm account_key account=account_id/tag flags=cli
 ```
 
+### all_decimals
+> doesn't crop decimals when printing Nano amounts
+
+```
+ncm wallet_info wallet=wallet_id/tag flags=all_decimals
+```
+
 ### no_confirm
 > doesn't ask for confirmations: sending amounts, etc.
 
