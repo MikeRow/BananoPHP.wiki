@@ -97,7 +97,7 @@ $block =
 $previous_block   = 'block_id'; // Owner account last block id
 $previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
 $sent_balance     = 'balance'; // Raw funds sent, 16 byte hexadecimal format
-$new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_sub( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $sent_balance ) ) ) );
+$new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_add( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $sent_balance ) ) ) );
 $new_balance      = str_repeat( '0', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
 $destination      = 'account_id'; // Destination account
 
