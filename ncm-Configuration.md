@@ -31,7 +31,7 @@ nano path/to/php4nano/../ncm/config.json
 ##### denomination
 
 > (string) default Nano input/output denomination <br/>
-> accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
+> accepted: raw, unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ##### decimals
 
