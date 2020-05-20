@@ -51,21 +51,27 @@ ncm account_key account=account_id/tag flags=cli
 ```
 
 ### all_decimals
-> doesn't crop decimals when printing Nano amounts
+> don't crop decimals when printing Nano amounts
 
 ```
 ncm wallet_info wallet=wallet_id/tag flags=all_decimals
 ```
 
+### nano_raw
+> set output Nano denomination to raw
+```
+ncm wallet_info wallet=wallet_id/tag flags=nano_raw
+```
+
 ### no_confirm
-> doesn't ask for confirmations: sending amounts, etc.
+> don't input confirmations: sending amounts, etc.
 
 ```
 ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag amount=5 id=uniqid flags=no_confirm
 ```
 
 ### no_log
-> doesn't save log regardless of what you set up in config.json
+> don't save log regardless of what is set in config.json
 
 ```
 ncm wallet_info wallet=wallet_id/tag flags=no_log
