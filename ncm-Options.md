@@ -57,12 +57,6 @@ ncm account_key account=account_id/tag flags=cli
 ncm wallet_info wallet=wallet_id/tag flags=all_decimals
 ```
 
-### nano_raw
-> output Nano amounts in raw
-```
-ncm wallet_info wallet=wallet_id/tag flags=nano_raw
-```
-
 ### no_confirm
 > don't input confirmations: sending amounts, etc.
 
