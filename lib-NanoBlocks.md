@@ -22,6 +22,7 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 > Set latest head block
 
 | ⚠️ Previous (head) block informations are required in order to build the next block |
+| --- |
 <pre>
 Arguments:
 (hex_string) head block_id
