@@ -36,7 +36,7 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 ### work_set()
 > Set next block work
 
-| ⚠️ Work is not generated automatically, it needs to be set manually in order to create next block |
+| ⚠️ Work needs to be set manually in order to create next block |
 | --- |
 <pre>
 Arguments:
