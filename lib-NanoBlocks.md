@@ -17,37 +17,24 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 ## Usage
 
 ### prev_set()
-> Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+> Set latest head block
 <pre>
 Arguments:
-array
+(hex_string) block id
+(array)      block content, read format https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
+
+```php
+$nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
+```
+
+### work_set()
+> Set next block work
 <pre>
-Return:
-array
+Arguments:
+(hex_string) work
 </pre>
 
 ```php
-$nanorpc->account_balance( ['account'=>'account_id'] );
+$nanoblocks->work_set( 'block_id', ['type'=>'state',...] );
 ```
-
-The return response is an array and stored in 
-```php
-$this->response
-```
-
-The raw JSON response is stored in
-```php
-$this->response_raw
-```
-
-When cURL or node call fails for any reason, it will return FALSE and put the error message in 
-```php
-$this->error
-```
-
-The HTTP status code can be found in
-```php
-$this->status
-```
-It will either be a valid HTTP status code or will be 0 if cURL was unable to connect
