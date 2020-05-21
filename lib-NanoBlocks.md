@@ -20,12 +20,12 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 
 <br/>
 
-`open()`, `receive()`, `send()`, `change()` return block hash is stored in 
+Functions `open()`, `receive()`, `send()`, `change()` return block hash is stored in 
 ```php
 $this->hash
 ```
 
-`open()`, `receive()`, `send()`, `change()` return block content is stored in 
+Functions `open()`, `receive()`, `send()`, `change()` return block content is stored in 
 ```php
 $this->block
 ```
