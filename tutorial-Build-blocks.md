@@ -54,6 +54,7 @@ $block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info[
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
+$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' ); // Get receive block, arguments: pairing block_id, received raw amount, new representative account_id (optional)
 	
@@ -70,6 +71,7 @@ $block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info[
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
+$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->send( 'account_id', 'amount', 'account_id' ); // Get send block, arguments: destination account_id, sent raw amount, new representative account_id (optional)
 	
@@ -86,6 +88,7 @@ $block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info[
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
+$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->change( 'account_id' ); // Get change block, arguments: representative account_id
 	
