@@ -18,6 +18,16 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks)
 
+`open`, `receive`, `send`, `change` return block hash is stored in 
+```php
+$this->hash
+```
+
+`open`, `receive`, `send`, `change` return block content is stored in 
+```php
+$this->block
+```
+
 ### prev_set()
 > Set latest head block
 <pre>
