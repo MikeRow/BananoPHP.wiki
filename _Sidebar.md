@@ -7,6 +7,7 @@
 
 ## lib
 
+[NanoBlocks](lib-NanoBlocks)<br/>
 [NanoCLI](lib-NanoCLI)<br/>
 [NanoRPC](lib-NanoRPC)<br/>
 [NanoRPCExtension](lib-NanoRPCExtension)<br/>
