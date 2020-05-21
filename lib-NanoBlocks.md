@@ -20,16 +20,6 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 
 <br/>
 
-Functions `open()`, `receive()`, `send()`, `change()` return block hash is stored in 
-```php
-$this->hash
-```
-
-Functions `open()`, `receive()`, `send()`, `change()` return block content is stored in 
-```php
-$this->block
-```
-
 ### prev_set()
 > Set latest head block
 <pre>
@@ -63,11 +53,19 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(array) block content
 </pre>
 
 ```php
 $nanoblocks->open( 'block_id', 'amount', 'account_id' );
+```
+Block hash is a string stored in 
+```php
+$this->hash
+```
+Block content is an array stored in 
+```php
+$this->block
 ```
 
 ### receive()
@@ -80,7 +78,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(array) block content
 </pre>
 
 ```php
@@ -88,6 +86,14 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' );
+```
+Block hash is a string stored in 
+```php
+$this->hash
+```
+Block content is an array stored in 
+```php
+$this->block
 ```
 
 ### send()
@@ -100,7 +106,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(array) block content
 </pre>
 
 ```php
@@ -108,6 +114,14 @@ $nanoblocks->send( 'account_id', 'amount' );
 ```
 ```php
 $nanoblocks->send( 'account_id', 'amount', 'account_id' );
+```
+Block hash is a string and stored in 
+```php
+$this->hash
+```
+Block content is an array and stored in 
+```php
+$this->block
 ```
 
 ### change()
@@ -118,9 +132,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(array) block content
 </pre>
 
 ```php
 $nanoblocks->change( 'account_id' );
+```
+Block hash is a string and stored in 
+```php
+$this->hash
+```
+Block content is an array and stored in 
+```php
+$this->block
 ```
