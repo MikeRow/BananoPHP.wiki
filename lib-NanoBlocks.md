@@ -51,7 +51,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
@@ -76,7 +76,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
@@ -104,7 +104,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
@@ -130,7 +130,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
