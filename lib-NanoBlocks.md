@@ -20,7 +20,8 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 
 ### prev_set()
 > Set latest head block
-<br/> When creating receive, send or change blocks previous (head) block informations are required in order to build the next block
+
+<sub><sup>When creating receive, send or change blocks previous (head) block informations are required in order to build the next block</sup></sub>
 <pre>
 Arguments:
 (hex_string) head block_id
