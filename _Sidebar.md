@@ -1,3 +1,5 @@
+<br/>
+
 # Index
 
 [Home](home)<br/>
@@ -31,3 +33,5 @@
 [Query ncm via SSH](tutorial-Query-ncm-via-SSH)<br/>
 [Light wallet<br/>External keys management](tutorial-Light-Wallet-or-External-Keys-Management)<br/>
 [Build blocks](tutorial-Build-blocks)
+
+<br/>
