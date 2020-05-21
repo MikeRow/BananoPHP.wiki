@@ -33,128 +33,41 @@ $account     = 'account_id';  // Owner account id
 ### Open
 
 ```php
-$received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
-$pairing_block    = 'block_id'; // Pairing block's hash (block id sending funds)
+$difficulty = 'ffffffc000000000'; // Current open difficulty
 
-$raw_signature[] = NanoTools::preamble;
-$raw_signature[] = $public_key; 
-$raw_signature[] = NanoTools::empty32;
-$raw_signature[] = NanoTools::account2public( $representative ); 
-$raw_signature[] = $received_balance;
-$raw_signature[] = $pairing_block;
-
-$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
-$work      = NanoTools::work( $public_key, $difficulty ); // Generate work
-
-$block =
-[
-    'type'           => 'state',
-    'account'        => $owner,
-    'previous'       => NanoTools::empty32,
-    'representative' => $representative,
-    'balance'        => NanoTools::str_hex2dec( $received_balance ),
-    'link'           => $pairing_block,
-    'signature'      => $signature,
-    'work'           => $work
-];
+$work = NanoTools::work( $public_key, $difficulty );
+	
+$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key );
+$nanoblocks->work_set( $work );
+$nanoblocks->open( 'block_id', 'amount', 'account_id' );
+	
+$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]);
 ```
 
 ### Receive
 
 ```php
-$previous_block   = 'block_id'; // Owner account last block id
-$previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
-$received_balance = 'balance'; // Raw funds received, 16 byte hexadecimal format
-$new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_sum( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $received_balance ) ) ) );
-$new_balance      = str_repeat( '0', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
-$pairing_block    = 'block_id'; // Pairing block's hash (block id sending funds)
+$difficulty = 'ffffffc000000000'; // Current receive difficulty
+$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get last block_id
+$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get last block_content
 
-$raw_signature[] = NanoTools::preamble;
-$raw_signature[] = $public_key; 
-$raw_signature[] = $previous_block;
-$raw_signature[] = NanoTools::account2public( $representative ); 
-$raw_signature[] = $new_balance;
-$raw_signature[] = $pairing_block;
-
-$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
-$work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
-
-$block =
-[
-    'type'           => 'state',
-    'account'        => $owner,
-    'previous'       => $previous_block,
-    'representative' => $representative,
-    'balance'        => NanoTools::str_hex2dec( $new_balance ),
-    'link'           => $pairing_block,
-    'signature'      => $signature,
-    'work'           => $work
-];
+$work = NanoTools::work( $account_info['frontier'], $difficulty );
+	
+$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key );
+$nanoblocks->work_set( $work );
+$nanoblocks->receive( 'block_id', 'amount', 'account_id' );
+	
+$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]);
 ```
 
 ### Send
 
 ```php
-$previous_block   = 'block_id'; // Owner account last block id
-$previous_balance = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
-$sent_balance     = 'balance'; // Raw funds sent, 16 byte hexadecimal format
-$new_balance      = NanoTools::str_dec2hex( gmp_strval( gmp_add( NanoTools::str_hex2dec( $previous_balance ), NanoTools::str_hex2dec( $sent_balance ) ) ) );
-$new_balance      = str_repeat( '0', ( 32 - strlen( $new_balance ) ) ) . $new_balance;
-$destination      = 'account_id'; // Destination account
 
-$raw_signature[] = NanoTools::preamble;
-$raw_signature[] = $public_key; 
-$raw_signature[] = $previous_block;
-$raw_signature[] = NanoTools::account2public( $representative ); 
-$raw_signature[] = $new_balance;
-$raw_signature[] = NanoTools::account2public( $destination );
-
-$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
-$work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
-
-$block =
-[
-    'type'           => 'state',
-    'account'        => $owner,
-    'previous'       => $previous_block,
-    'representative' => $representative,
-    'balance'        => NanoTools::str_hex2dec( $new_balance ),
-    'link'           => $destination,
-    'signature'      => $signature,
-    'work'           => $work
-];
 ```
 
 ### Change
 
 ```php
-$previous_block     = 'block_id'; // Owner account last block id
-$balance            = 'balance'; // Owner account raw balance, 16 byte hexadecimal format
-$new_representative = 'account_id'; // New representative account to delegate weight
 
-$raw_signature[] = NanoTools::preamble;
-$raw_signature[] = $public_key; 
-$raw_signature[] = $previous_block;
-$raw_signature[] = NanoTools::account2public( $new_representative ); 
-$raw_signature[] = $balance;
-$raw_signature[] = NanoTools::empty32;
-
-$block_id  = NanoTools::hash_array( $raw_signature, 32 ); // Get block id / message to sign
-$signature = NanoTools::sign( $private_key, $block_id ); // Sign message
-$work      = NanoTools::work( $previous_block, $difficulty ); // Generate work
-
-$block =
-[
-    'type'           => 'state',
-    'account'        => $owner,
-    'previous'       => $previous_block,
-    'representative' => $new_representative,
-    'balance'        => NanoTools::str_hex2dec( $balance ),
-    'link'           => NanoTools::empty32,
-    'signature'      => $signature,
-    'work'           => $work
-];
 ```
