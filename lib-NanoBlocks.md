@@ -47,7 +47,7 @@ $nanoblocks->work_set( 'work' );
 Arguments:
 (hex_string) pairing block_id
 (string)     received raw amount
-(string)     representative
+(string)     representative account_id
 </pre>
 <pre>
 Return:
@@ -64,7 +64,7 @@ $nanoblocks->open( 'block_id', 'amount', 'representative' );
 Arguments:
 (hex_string) pairing block_id
 (string)     received raw amount
-(string)     representative (default null, prev_set() one used)
+(string)     representative account_id (default null, prev_set() one used)
 </pre>
 <pre>
 Return:
@@ -76,4 +76,39 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'representative' );
+```
+
+### send()
+> Create send block
+<pre>
+Arguments:
+(string) destination account_id
+(string) sent raw amount
+(string) representative account_id (default null, prev_set() one used)
+</pre>
+<pre>
+Return:
+(array) block
+</pre>
+
+```php
+$nanoblocks->send( 'account_id', 'amount' );
+```
+```php
+$nanoblocks->send( 'account_id', 'amount', 'representative' );
+```
+
+### change()
+> Create change block
+<pre>
+Arguments:
+(string) representative account_id
+</pre>
+<pre>
+Return:
+(array) block
+</pre>
+
+```php
+$nanoblocks->change( 'account_id' );
 ```
