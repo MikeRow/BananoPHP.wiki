@@ -2,9 +2,8 @@
 
 For some reasons, may arise the need of build a block to propagate it on the network at the right time, or to manage a custom wallet
 
-Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) class is possible to build easily and quickly a Nano block
+Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) and [NanoBlocks](https://github.com/mikerow/php4nano/wiki/lib-NanoBlocks) classes is possible to build easily and quickly a Nano block
 
-The following examples will show the structure of 4 types of block usable via [process](https://docs.nano.org/commands/rpc-protocol/#process) action<br/>
 More information about Nano blocks can be found in this [page](https://docs.nano.org/integration-guides/the-basics/#blocks-specifications)
 
 <br/>
@@ -18,13 +17,17 @@ More information about Nano blocks can be found in this [page](https://docs.nano
 ### Shared code
 
 ```php
-$owner          = 'account_id'; // Owner account
-$private_key    = 'private_key'; // Owner account private key
-$public_key     = 'public_key'; // Owner account public key
-$difficulty     = 'difficulty'; // PoW difficulty to match, 8 byte hexadecimal format
-$representative = 'account_id'; // Representative account to delegate weight
-$raw_signature  = [];
-$block          = [];
+require_once 'path/to/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
+	
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+	
+$nanorpc = new php4nano\lib\NanoRPCExtension\NanoRPCExtension();
+
+$private_key = 'private_key'; // Owner account private key
+$public_key  = 'public_key';  // Owner account public key
+$account     = 'account_id';  // Owner account id
 ```
 
 ### Open
