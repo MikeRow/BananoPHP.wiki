@@ -23,7 +23,7 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 <pre>
 Arguments:
 (hex_string) head block_id
-(array)      head block content, read format https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(array)      head block content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
