@@ -16,7 +16,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 ## Usage
 
-### method as action
+### prev_set()
 > Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 <pre>
 Arguments:
