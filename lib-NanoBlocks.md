@@ -25,7 +25,7 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 <pre>
 Arguments:
 (hex_string) head block_id
-(array)      head block content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(array)      head block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
@@ -53,7 +53,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block content
+(array) block_content
 </pre>
 
 ```php
@@ -63,7 +63,7 @@ The return block_id is a string stored in
 ```php
 $this->hash
 ```
-The return block content is an array stored in 
+The return block_content is an array stored in 
 ```php
 $this->block
 ```
@@ -78,7 +78,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block content
+(array) block_content
 </pre>
 
 ```php
@@ -91,7 +91,7 @@ The return block_id is a string stored in
 ```php
 $this->hash
 ```
-The return block content is an array stored in 
+The return block_content is an array stored in 
 ```php
 $this->block
 ```
@@ -106,7 +106,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block content
+(array) block_content
 </pre>
 
 ```php
@@ -119,7 +119,7 @@ The return block_id is a string and stored in
 ```php
 $this->hash
 ```
-The return blodck content is an array and stored in 
+The return block_content is an array and stored in 
 ```php
 $this->block
 ```
@@ -132,7 +132,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block content
+(array) block_content
 </pre>
 
 ```php
@@ -142,7 +142,7 @@ The return block_id is a string and stored in
 ```php
 $this->hash
 ```
-The return block content is an array and stored in 
+The return block_content is an array and stored in 
 ```php
 $this->block
 ```
