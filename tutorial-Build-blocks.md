@@ -19,11 +19,11 @@ More information about Nano blocks can be found in this [page](https://docs.nano
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
-require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
+require_once 'path/to/php4nano/lib/NanoRPC.php';
 	
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 	
-$nanorpc = new php4nano\lib\NanoRPCExtension\NanoRPCExtension();
+$nanorpc = new php4nano\lib\NanoRPC\NanoRPC();
 
 $private_key = 'private_key'; // Owner account private key
 $public_key  = 'public_key';  // Owner account public key
