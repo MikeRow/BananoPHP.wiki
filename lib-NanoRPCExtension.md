@@ -44,12 +44,12 @@ Return:
 [
     balances =
     [
-         account_id = (string) source account_id
-         [
-             block  = (hex_string) source block
-             amount = (string)     sent raw amount
-         ],
-         ...
+        account_id = (string) source account_id
+        [
+            block  = (hex_string) source block
+            amount = (string)     sent raw amount
+        ],
+        ...
     ]
 ]
 </pre>
@@ -74,12 +74,12 @@ Return:
 [
     balances =
     [
-         account_id = (string) source account
-         [
-             block  = (hex_string) source block
-             amount = (string)     sent raw amount
-         ],
-         ...
+        account_id = (string) source account
+        [
+            block  = (hex_string) source block
+            amount = (string)     sent raw amount
+        ],
+        ...
     ]
 ]
 </pre>
@@ -103,8 +103,8 @@ Return:
     weight = (string) overall wallet raw weight
     weights =
     [
-         account_id = (string) in-wallet account_id raw weight,
-         ...
+        account_id = (string) in-wallet account_id raw weight,
+        ...
     ]
 ]
 </pre>
