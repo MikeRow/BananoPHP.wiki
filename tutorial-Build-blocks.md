@@ -41,7 +41,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set own
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->open( 'block_id', 'amount', 'account_id' ); // Get open block, arguments: pairing block_id, received raw amount, new representative account_id
 	
-$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
+$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
 ```
 
 ### Receive
@@ -58,7 +58,7 @@ $nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // 
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' ); // Get receive block, arguments: pairing block_id, received raw amount, new representative account_id (optional)
 	
-$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
+$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
 ```
 
 ### Send
@@ -75,7 +75,7 @@ $nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // 
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->send( 'account_id', 'amount', 'account_id' ); // Get send block, arguments: destination account_id, sent raw amount, new representative account_id (optional)
 	
-$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
+$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
 ```
 
 ### Change
@@ -92,5 +92,5 @@ $nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // 
 $nanoblocks->work_set( $work ); // Set work
 $nanoblocks->change( 'account_id' ); // Get change block, arguments: representative account_id
 	
-$nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
+$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
 ```
