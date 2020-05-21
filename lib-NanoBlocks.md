@@ -21,7 +21,7 @@ Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/
 ### prev_set()
 > Set latest head block
 
-| ⚠️ Previous (head) block informations are required in order to build the next block |
+| ⚠️ Previous (head) block informations are required in order to build next block |
 | --- |
 <pre>
 Arguments:
@@ -35,6 +35,9 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 
 ### work_set()
 > Set next block work
+
+| ⚠️ Work is not generated automatically, it needs to be set manually in order to create next block |
+| --- |
 <pre>
 Arguments:
 (hex_string) work
