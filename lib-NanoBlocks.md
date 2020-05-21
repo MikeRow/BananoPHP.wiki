@@ -55,7 +55,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open( 'block_id', 'amount', 'representative' );
+$nanoblocks->open( 'block_id', 'amount', 'account_id' );
 ```
 
 ### receive()
@@ -75,7 +75,7 @@ Return:
 $nanoblocks->receive( 'block_id', 'amount' );
 ```
 ```php
-$nanoblocks->receive( 'block_id', 'amount', 'representative' );
+$nanoblocks->receive( 'block_id', 'amount', 'account_id' );
 ```
 
 ### send()
@@ -95,7 +95,7 @@ Return:
 $nanoblocks->send( 'account_id', 'amount' );
 ```
 ```php
-$nanoblocks->send( 'account_id', 'amount', 'representative' );
+$nanoblocks->send( 'account_id', 'amount', 'account_id' );
 ```
 
 ### change()
