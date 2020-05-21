@@ -55,7 +55,7 @@ $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate w
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
 $nanoblocks->work_set( $work ); // Set work
-$nanoblocks->receive( 'block_id', 'amount', 'account_id' ); // Get receive block, arguments: pairing block_id, received raw amount, new representative (optional)
+$nanoblocks->receive( 'block_id', 'amount', 'account_id' ); // Get receive block, arguments: pairing block_id, received raw amount, new representative account_id (optional)
 	
 $nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
 ```
@@ -71,7 +71,7 @@ $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate w
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
 $nanoblocks->work_set( $work ); // Set work
-$nanoblocks->send( 'account_id', 'amount', 'account_id' ); // Get send block, arguments: destination account_id, sent raw amount, new representative (optional)
+$nanoblocks->send( 'account_id', 'amount', 'account_id' ); // Get send block, arguments: destination account_id, sent raw amount, new representative account_id (optional)
 	
 $nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
 ```
