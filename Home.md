@@ -13,11 +13,11 @@
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
 
-- **NanoBlocks** _______ class for building Nano blocks
-- **NanoCLI** __________ class for nano_node CLI
-- **NanoRPC** __________ class for nano_node RPC
-- **NanoRPCExtension** _ class extension commands for nano_node RPC
-- **NanoTools** ________ class containing node-independent tools
+- NanoBlocks _______ class for building Nano blocks
+- NanoCLI __________ class for nano_node CLI
+- NanoRPC __________ class for nano_node RPC
+- NanoRPCExtension _ class extension commands for nano_node RPC
+- NanoTools ________ class containing node-independent tools
 
 ### What is ncm?
 
