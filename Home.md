@@ -16,7 +16,7 @@ It's a library that contains useful classes for interfacing with the Nano node o
 - NanoBlocks - class for building Nano blocks
 - NanoCLI - class for nano_node CLI
 - NanoRPC - class for nano_node RPC
-- NanoRPCExtension - class extension commands for nano_node RPC
+- NanoRPCExtension - class extension for nano_node RPC
 - NanoTools - class containing node-independent tools
 
 ### What is ncm?
