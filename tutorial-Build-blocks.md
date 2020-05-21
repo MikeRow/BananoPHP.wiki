@@ -39,7 +39,7 @@ $work = NanoTools::work( $public_key, $difficulty ); // Generate work
 	
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
 $nanoblocks->work_set( $work ); // Set work
-$nanoblocks->open( 'block_id', 'amount', 'account_id' ); // Get open block, arguments: pairing block_id, received raw amount, new representative
+$nanoblocks->open( 'block_id', 'amount', 'account_id' ); // Get open block, arguments: pairing block_id, received raw amount, new representative account_id
 	
 $nanorpc->process(['json_block'=>'true','block'=>$nanoblocks->block]); // Process block
 ```
