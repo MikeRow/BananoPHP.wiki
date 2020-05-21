@@ -6,11 +6,13 @@ Include NanoBlocks.php
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
 ```
 
-Initialize NanoRPC object
+Initialize NanoBlocks object
 
 ```php
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 ```
+
+Read usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
 
 <br/>
 
@@ -20,8 +22,8 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 > Set latest head block
 <pre>
 Arguments:
-(hex_string) block id
-(array)      block content, read format https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(hex_string) head block_id
+(array)      head block content, read format https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
@@ -36,5 +38,42 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->work_set( 'block_id', ['type'=>'state',...] );
+$nanoblocks->work_set( 'work' );
+```
+
+### open()
+> Create open block
+<pre>
+Arguments:
+(hex_string) pairing block_id
+(string)     received raw amount
+(string)     representative
+</pre>
+<pre>
+Return:
+(array) block
+</pre>
+
+```php
+$nanoblocks->open( 'block_id', 'amount', 'representative' );
+```
+
+### receive()
+> Create receive block
+<pre>
+Arguments:
+(hex_string) pairing block_id
+(string)     received raw amount
+(string)     representative (default null, prev_set() one used)
+</pre>
+<pre>
+Return:
+(array) block
+</pre>
+
+```php
+$nanoblocks->receive( 'block_id', 'amount' );
+```
+```php
+$nanoblocks->receive( 'block_id', 'amount', 'representative' );
 ```
