@@ -16,8 +16,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 ## Usage
 
-| Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks) |
-| --- |
+> Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks)
 
 ### prev_set()
 > Set latest head block
