@@ -48,8 +48,8 @@ $nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Proc
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current receive difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get last block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get last block_content
+$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
+$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
 
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
@@ -65,8 +65,8 @@ $nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Proc
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current send difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get last block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get last block_content
+$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
+$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
 
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
@@ -82,8 +82,8 @@ $nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Proc
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current change difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get last block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get last block_content
+$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
+$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
 
 $work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
 	
