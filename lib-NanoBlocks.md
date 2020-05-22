@@ -63,11 +63,11 @@ Return:
 ```php
 $nanoblocks->open( 'block_id', 'amount', 'account_id' );
 ```
-The return block_id is a string stored in 
+The return block_id is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array stored in 
+The return block_content is an array and stored in 
 ```php
 $this->block
 ```
@@ -91,11 +91,11 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' );
 ```
-The return block_id is a string stored in 
+The return block_id is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array stored in 
+The return block_content is an array and stored in 
 ```php
 $this->block
 ```
