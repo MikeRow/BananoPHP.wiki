@@ -48,7 +48,7 @@ $nanoblocks->work_set( 'work' );
 ```
 
 ### open()
-> Create open block
+> Build open block
 <pre>
 Arguments:
 (hex_string) pairing block_id
@@ -73,7 +73,7 @@ $this->block
 ```
 
 ### receive()
-> Create receive block
+> Build receive block
 <pre>
 Arguments:
 (hex_string) pairing block_id
@@ -101,7 +101,7 @@ $this->block
 ```
 
 ### send()
-> Create send block
+> Build send block
 <pre>
 Arguments:
 (string) destination account_id
@@ -129,7 +129,7 @@ $this->block
 ```
 
 ### change()
-> Create change block
+> Build change block
 <pre>
 Arguments:
 (string) representative account_id
