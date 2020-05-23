@@ -15,5 +15,5 @@ WebSocket is a better solution
 
 - **WebSocket**
 
-Since WebSocket usage is pretty custom in each situation, I won't develop any class or implementation<br/>
+Since WebSocket usage is pretty custom in each situation, there is no need to develop any class or implementation<br/>
 For integration, I suggest [Textalk/websocket-php](https://github.com/Textalk/websocket-php) repository
