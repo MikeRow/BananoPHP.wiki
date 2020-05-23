@@ -19,14 +19,14 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks)
 
 ### prev_set()
-> Set latest head block
+> Set previous (head) block
 
 | ⚠️ Previous (head) block informations are required in order to build next block |
 | --- |
 <pre>
 Arguments:
-(hex_string) head block_id
-(array)      head block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(hex_string) previous block_id
+(array)      previous block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
 
 ```php
