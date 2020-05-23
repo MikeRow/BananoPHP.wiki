@@ -5,12 +5,12 @@
 
 ## Discarded features
 
-#### Light Wallet
+- **Light Wallet**
 [Pippin](https://github.com/appditto/pippin_nano_wallet) is already a working solution and has been developed to be very fast and light
 
-#### HTTP Callback
+- **HTTP Callback**
 WebSocket is a better solution
 
-#### WebSocket
+- **WebSocket**
 Since WebSocket usage is pretty custom in each situation, I won't develop any class or implementation<br/>
 For integration, I suggest [Textalk/websocket-php](https://github.com/Textalk/websocket-php) repository
