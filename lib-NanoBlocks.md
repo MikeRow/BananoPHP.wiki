@@ -38,7 +38,7 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 
 <pre>
 Arguments:
-(bool) update
+(bool) auto
 </pre>
 
 Previous (head) block isn't automatically set (default)
