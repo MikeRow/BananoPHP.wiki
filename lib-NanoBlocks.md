@@ -34,18 +34,18 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 ```
 
 ### prev_auto()
-> Automatically update previous (head) block with the last built
+> Automatically set previous (head) block with the last built
 
 <pre>
 Arguments:
 (bool) update
 </pre>
 
-Previous (head) block is automatically updated
+Previous (head) block is automatically set
 ```php
 $nanoblocks->prev_auto( true );
 ```
-Previous (head) block isn't automatically updated (default)
+Previous (head) block isn't automatically set (default)
 ```php
 $nanoblocks->prev_auto( false );
 ```
