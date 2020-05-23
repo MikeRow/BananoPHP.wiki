@@ -45,9 +45,9 @@ nano path/to/php4nano/../nco/nodes.json
 
 > (int) decimals to display for Nano amounts (-1 for no limit)
 
-### delay
+### wait
 
-> (int) delay between each data refresh in milliseconds <br/>
+> (int) waiting between each data refresh in milliseconds <br/>
 > note: due to network or hardware slowness, you may experience an higher delay
 
 ### timezone
