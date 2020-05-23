@@ -6,7 +6,7 @@
 ## Discarded features
 
 #### Light Wallet
-[Pippin](https://github.com/appditto/pippin_nano_wallet) has been already developed and it's optimized to be as fast as possible.
+[Pippin](https://github.com/appditto/pippin_nano_wallet) is already a working solution and has been developed to be very fast and light
 
 #### HTTP Callback
 WebSocket is a better solution
