@@ -41,11 +41,11 @@ Arguments:
 (bool) update
 </pre>
 
-Previous (head) block is automatically update
+Previous (head) block is automatically updated
 ```php
 $nanoblocks->prev_auto( true );
 ```
-Previous (head) block isn't automatically update (default)
+Previous (head) block isn't automatically updated (default)
 ```php
 $nanoblocks->prev_auto( false );
 ```
