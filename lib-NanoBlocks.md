@@ -38,16 +38,11 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 
 <pre>
 Arguments:
-(bool) auto
+(bool) auto (default false, off)
 </pre>
 
-Previous (head) block isn't automatically set (default)
 ```php
-$nanoblocks->prev_auto( false );
-```
-Previous (head) block is automatically set
-```php
-$nanoblocks->prev_auto( true );
+$nanoblocks->prev_auto( bool);
 ```
 
 ### work_set()
