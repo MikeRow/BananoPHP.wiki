@@ -323,6 +323,22 @@ Return:
 NanoTools::sign_validate( 'message', 'signature', 'account_id' );
 ```
 
+### difficulty_multiply()
+> get difficulty multiplied by multiplier
+<pre>
+Arguments:
+(hex_string) difficulty
+(float)      multiplier
+</pre>
+<pre>
+Return:
+(hex_string) multiplied difficulty
+</pre>
+
+```php
+NanoTools::difficulty_multiply( 'difficulty', multiplier );
+```
+
 ### work()
 > generate work
 
