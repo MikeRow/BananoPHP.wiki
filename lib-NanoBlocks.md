@@ -72,6 +72,8 @@ $nanoblocks->prev_auto( bool );
 ### work_set()
 > Set block work
 
+| ℹ️ Work can be also added later by editing the returned block_content |
+| --- |
 <pre>
 Arguments:
 (hex_string) work
