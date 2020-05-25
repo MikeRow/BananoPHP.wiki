@@ -19,6 +19,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks)
 
 <pre>
+Format for block_content:
 [
     'type': 'state",
     'account': account_id,
