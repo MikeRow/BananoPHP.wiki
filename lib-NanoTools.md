@@ -272,11 +272,11 @@ NanoTools::seed2keys( 'seed', index, true );
 ```
 
 ### hash_array()
-> hash multiple array elements to get a message (block id)
+> hash array of hexadecimal strings to get a message (block id)
 <pre>
 Arguments:
 [
-    (hex_string) element,
+    (hex_string) string,
     ...
 ],
 (int) size
@@ -287,7 +287,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hash_array( ['element1','element2',...], size );
+NanoTools::hash_array( ['string1','string2',...], size );
 ```
 
 ### sign()
