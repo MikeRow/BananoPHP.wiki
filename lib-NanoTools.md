@@ -271,8 +271,8 @@ Include account
 NanoTools::seed2keys( 'seed', index, true );
 ```
 
-### message()
-> get message / block_id (hash)
+### block_id()
+> get block_id (hash)
 <pre>
 Arguments:
 [
@@ -286,15 +286,15 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, hash if ok
+(bool/hex_string) false if fails, block_id if ok
 </pre>
 
 ```php
-NanoTools::message( ['preamble','public_key','block_id','public_key','balance','link'] );
+NanoTools::block_id( ['preamble','public_key','block_id','public_key','balance','link'] );
 ```
 
 ### sign()
-> sign message
+> sign block_id (hash)
 <pre>
 Arguments:
 (hex_string) private_key
@@ -302,11 +302,11 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, signed message if ok
+(bool/hex_string) false if fails, signature if ok
 </pre>
 
 ```php
-NanoTools::sign( 'private_key', 'message' );
+NanoTools::sign( 'private_key', 'block_id' );
 ```
 
 ### sign_validate()
