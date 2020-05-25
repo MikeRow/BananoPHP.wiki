@@ -319,7 +319,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature, result if valid
+(bool/string) false if invalid signature, proof if valid
 </pre>
 
 ```php
