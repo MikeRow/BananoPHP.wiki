@@ -23,12 +23,12 @@ Format for `block_content` in this [page](https://docs.nano.org/commands/rpc-pro
 ### prev_set()
 > Set previous (head) block
 
-| ⚠️ Previous (head) block informations are required in order to build next block |
+| ⚠️ Previous block informations are required in order to build next block |
 | --- |
 <pre>
 Arguments:
-(hex_string) previous (head) block_id
-(array)      previous (head) block_content
+(hex_string) previous block_id
+(array)      previous block_content
 </pre>
 <pre>
 Return:
@@ -46,7 +46,7 @@ $nanoblocks->prev_set( 'block_id', 'block_content' );
 | --- |
 <pre>
 Arguments:
-(bool) automatically set previous (head) block
+(bool) automatically set previous block
 </pre>
 <pre>
 Return:
