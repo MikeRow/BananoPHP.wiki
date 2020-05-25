@@ -23,10 +23,10 @@ Format for block_content:
 [
     'type': 'state",
     'account': account_id,
-    'previous': block_id (hash),
+    'previous': block_id,
     'representative': account_id,
     'balance': raw amount,
-    'link': block_id (hash) / account_id,
+    'link': block_id / account_id,
     'signature': signature,
     'work': work
 ]
