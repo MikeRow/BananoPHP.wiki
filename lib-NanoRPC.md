@@ -46,6 +46,8 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 
 Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
+<br/>
+
 ### __call()
 > method as action
 <pre>
