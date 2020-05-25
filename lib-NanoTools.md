@@ -276,8 +276,12 @@ NanoTools::seed2keys( 'seed', index, true );
 <pre>
 Arguments:
 [
-    (hex_string) string,
-    ...
+    (hex_string) preamble,
+    (hex_string) owner public_key,
+    (hex_string) previous block_id,
+    (hex_string) representative public_key,
+    (hex_string) balance,
+    (hex_string) link
 ]
 </pre>
 <pre>
@@ -286,7 +290,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::message( ['string1','string2',...] );
+NanoTools::message( ['preamble','public_key','block_id','public_key','balance','link'] );
 ```
 
 ### sign()
