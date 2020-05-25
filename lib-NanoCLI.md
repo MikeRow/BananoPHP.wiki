@@ -6,7 +6,16 @@ Include NanoCLI.php
 require_once 'path/to/php4nano/lib/NanoCLI.php';
 ```
 
-Initialize NanoCLI object
+### __construct()
+> initialize NanoCLI object
+<pre>
+Arguments:
+(string) path to nano_node
+</pre>
+<pre>
+Return:
+(bool) true
+</pre>
 
 ```php
 $nanocli = new php4nano\lib\NanoCLI\NanoCLI( 'path/to/nano_node' );
