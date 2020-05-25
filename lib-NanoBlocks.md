@@ -18,7 +18,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 Detailed usage examples in this [page](https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks)
 
-Format for block_content in this [page](https://docs.nano.org/commands/rpc-protocol/#block_info) (subtree 'contents')
+Format for `block_content` in this [page](https://docs.nano.org/commands/rpc-protocol/#block_info) (subtree 'contents')
 
 ### prev_set()
 > Set previous (head) block
