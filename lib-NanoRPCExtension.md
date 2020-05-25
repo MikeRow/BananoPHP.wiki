@@ -50,6 +50,8 @@ This is an extension class, native RPC calls are still available
 $nanorpc->account_balance( ['account'=>'account_id'] );
 ```
 
+<br/>
+
 ### wallet_wipe()
 > send all funds from wallet to destination account
 <pre>
