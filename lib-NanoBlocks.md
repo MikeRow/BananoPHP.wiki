@@ -36,7 +36,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
+$nanoblocks->prev_set( 'block_id', 'block_content' );
 ```
 
 ### prev_auto()
