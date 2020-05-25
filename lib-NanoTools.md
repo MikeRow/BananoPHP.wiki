@@ -299,6 +299,7 @@ Return:
 
 ```php
 NanoTools::BIP39_seed2mnem( 'seed' );
+```
 
 ### block_id()
 > get block_id (hash)
