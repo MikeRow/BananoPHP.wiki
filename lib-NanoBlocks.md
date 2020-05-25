@@ -6,7 +6,16 @@ Include NanoBlocks.php
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
 ```
 
-Initialize NanoBlocks object
+### __construct()
+> initialize NanoBlocks object
+<pre>
+Arguments:
+(hex_string) owner private_key
+</pre>
+<pre>
+Return:
+(bool) false if fails, true if ok
+</pre>
 
 ```php
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
