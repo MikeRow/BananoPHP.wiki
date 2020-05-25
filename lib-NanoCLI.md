@@ -14,7 +14,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) true
+(bool) false if fails, true if ok
 </pre>
 
 ```php
