@@ -18,8 +18,6 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
-<br/>
-
 ### raw4
 > Array containing raw value for each denomination
 <pre>
