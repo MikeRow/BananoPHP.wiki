@@ -28,6 +28,10 @@ Arguments:
 (hex_string) previous block_id
 (array)      previous block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
 </pre>
+<pre>
+Return:
+(bool) false if fails, true if ok
+</pre>
 
 ```php
 $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
@@ -42,6 +46,10 @@ $nanoblocks->prev_set( 'block_id', ['type'=>'state',...] );
 Arguments:
 (bool) auto
 </pre>
+<pre>
+Return:
+(bool) true
+</pre>
 
 ```php
 $nanoblocks->prev_auto( bool );
@@ -55,6 +63,10 @@ $nanoblocks->prev_auto( bool );
 <pre>
 Arguments:
 (hex_string) work
+</pre>
+<pre>
+Return:
+(bool) false if fails, true if ok
 </pre>
 
 ```php
@@ -71,7 +83,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(bool/array) fails if fails, block_content if ok
 </pre>
 
 ```php
@@ -96,7 +108,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(bool/array) fails if fails, block_content if ok
 </pre>
 
 ```php
@@ -124,7 +136,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(bool/array) fails if fails, block_content if ok
 </pre>
 
 ```php
@@ -150,7 +162,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(bool/array) fails if fails, block_content if ok
 </pre>
 
 ```php
