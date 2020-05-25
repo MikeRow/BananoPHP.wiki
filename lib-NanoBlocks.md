@@ -27,8 +27,8 @@ Format for `block_content` in this [page](https://docs.nano.org/commands/rpc-pro
 | --- |
 <pre>
 Arguments:
-(hex_string) previous block_id
-(array)      previous block_content, format at https://docs.nano.org/commands/rpc-protocol/#block_info (subtree 'content')
+(hex_string) previous (head) block_id
+(array)      previous (head) block_content
 </pre>
 <pre>
 Return:
