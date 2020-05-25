@@ -83,7 +83,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) fails if fails, block_content if ok
+(bool/array) false if fails, block_content if ok
 </pre>
 
 ```php
@@ -108,7 +108,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) fails if fails, block_content if ok
+(bool/array) false if fails, block_content if ok
 </pre>
 
 ```php
@@ -136,7 +136,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) fails if fails, block_content if ok
+(bool/array) false if fails, block_content if ok
 </pre>
 
 ```php
@@ -162,7 +162,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) fails if fails, block_content if ok
+(bool/array) false if fails, block_content if ok
 </pre>
 
 ```php
