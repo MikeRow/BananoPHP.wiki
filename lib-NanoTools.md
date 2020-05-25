@@ -271,6 +271,21 @@ Include account
 NanoTools::seed2keys( 'seed', index, true );
 ```
 
+### BIP39_mnem2seed()
+> get seed from BIP39 mnemonic words
+<pre>
+Arguments:
+(array) BIP39 mnemonic words
+</pre>
+<pre>
+Return:
+(bool/hex_string) false if fails, seed if ok
+</pre>
+
+```php
+NanoTools::BIP39mnem2seed( [words] );
+```
+
 ### block_id()
 > get block_id (hash)
 <pre>
