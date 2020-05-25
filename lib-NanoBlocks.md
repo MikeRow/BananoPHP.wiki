@@ -70,10 +70,8 @@ $nanoblocks->prev_auto( bool );
 ```
 
 ### work_set()
-> Set next block work
+> Set block work
 
-| ⚠️ Work needs to be set manually in order to build next block |
-| --- |
 <pre>
 Arguments:
 (hex_string) work
