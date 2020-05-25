@@ -298,7 +298,7 @@ NanoTools::block_id( ['preamble','public_key','block_id','public_key','balance',
 <pre>
 Arguments:
 (hex_string) private_key
-(hex_string) message
+(hex_string) block_id
 </pre>
 <pre>
 Return:
@@ -313,7 +313,7 @@ NanoTools::sign( 'private_key', 'block_id' );
 > validate signature
 <pre>
 Arguments:
-(hex_string) message
+(hex_string) block_id
 (hex_string) signature
 (string)     account_id
 </pre>
@@ -323,7 +323,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::sign_validate( 'message', 'signature', 'account_id' );
+NanoTools::sign_validate( 'block_id', 'signature', 'account_id' );
 ```
 
 ### difficulty_multiply()
