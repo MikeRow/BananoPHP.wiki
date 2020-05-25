@@ -6,7 +6,17 @@ Include NanoRPC.php
 require_once 'path/to/php4nano/lib/NanoRPC.php';
 ```
 
-Initialize NanoRPC object
+### __construct()
+> initialize NanoRPC object
+<pre>
+Arguments:
+(string) hostname
+(string) port
+</pre>
+<pre>
+Return:
+(bool) true
+</pre>
 
 ```php
 $nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port' );
@@ -23,15 +33,17 @@ $nanorpc->setSSL( 'path/to/mycertificate.cert' );
 	
 ## Usage
 
-### method as action
-> Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
+### __call()
+> method as action
 <pre>
 Arguments:
-array
+(array)
 </pre>
 <pre>
 Return:
-array
+(array)
 </pre>
 
 ```php
