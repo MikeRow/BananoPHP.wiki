@@ -278,8 +278,7 @@ Arguments:
 [
     (hex_string) string,
     ...
-],
-(int) output_size
+]
 </pre>
 <pre>
 Return:
@@ -287,7 +286,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::message( ['string1','string2',...], output_size );
+NanoTools::message( ['string1','string2',...] );
 ```
 
 ### sign()
