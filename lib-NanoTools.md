@@ -271,8 +271,8 @@ Include account
 NanoTools::seed2keys( 'seed', index, true );
 ```
 
-### hash_array()
-> hash array of hexadecimal strings to get a message (block id)
+### message()
+> get message (block id)
 <pre>
 Arguments:
 [
@@ -287,7 +287,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hash_array( ['string1','string2',...], output_size );
+NanoTools::message( ['string1','string2',...], output_size );
 ```
 
 ### sign()
