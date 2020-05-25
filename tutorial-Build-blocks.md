@@ -4,7 +4,7 @@ For some reasons, may arise the need of build a block to propagate it on the net
 
 Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) and [NanoBlocks](https://github.com/mikerow/php4nano/wiki/lib-NanoBlocks) classes is possible to build easily and quickly Nano blocks
 
-More information about Nano blocks can be found in this [page](https://docs.nano.org/integration-guides/the-basics/#blocks-specifications)
+Detailed information about Nano blocks at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
 
 <br/>
 
