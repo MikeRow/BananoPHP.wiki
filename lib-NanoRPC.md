@@ -33,11 +33,11 @@ Return:
 (bool) true
 </pre>
 ```php
-$nanorpc->setSSL( 'path/to/mycertificate.cert' );
+$nanorpc->SSL_set();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->setSSL( 'path/to/mycertificate.cert' );
+$nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 ```
 		
 <br/>
