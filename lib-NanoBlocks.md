@@ -77,7 +77,7 @@ Return:
 ```php
 $nanoblocks->open( 'block_id', 'amount', 'account_id' );
 ```
-The return block_id (hash) is a string and stored in 
+The block_id (hash) is a string and stored in 
 ```php
 $this->hash
 ```
@@ -105,7 +105,7 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' );
 ```
-The return block_id (hash) is a string and stored in 
+The block_id (hash) is a string and stored in 
 ```php
 $this->hash
 ```
@@ -133,7 +133,7 @@ $nanoblocks->send( 'account_id', 'amount' );
 ```php
 $nanoblocks->send( 'account_id', 'amount', 'account_id' );
 ```
-The return block_id (hash) is a string and stored in 
+The block_id (hash) is a string and stored in 
 ```php
 $this->hash
 ```
@@ -156,7 +156,7 @@ Return:
 ```php
 $nanoblocks->change( 'account_id' );
 ```
-The return block_id (hash) is a string and stored in 
+The block_id (hash) is a string and stored in 
 ```php
 $this->hash
 ```
