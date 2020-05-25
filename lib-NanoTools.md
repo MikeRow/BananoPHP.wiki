@@ -279,7 +279,7 @@ Arguments:
     (hex_string) string,
     ...
 ],
-(int) size
+(int) output_size
 </pre>
 <pre>
 Return:
@@ -287,7 +287,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hash_array( ['string1','string2',...], size );
+NanoTools::hash_array( ['string1','string2',...], output_size );
 ```
 
 ### sign()
