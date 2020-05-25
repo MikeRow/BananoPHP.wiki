@@ -283,8 +283,22 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP39mnem2seed( [words] );
+NanoTools::BIP39_mnem2seed( [words] );
 ```
+
+### BIP39_seed2mnem()
+> get BIP39 mnemonic words from seed
+<pre>
+Arguments:
+(hex_string) seed
+</pre>
+<pre>
+Return:
+(bool/array) false if fails, array of BIP39 mnemonic words if ok
+</pre>
+
+```php
+NanoTools::BIP39_seed2mnem( 'seed' );
 
 ### block_id()
 > get block_id (hash)
