@@ -272,7 +272,7 @@ NanoTools::seed2keys( 'seed', index, true );
 ```
 
 ### message()
-> get message (block id)
+> get message / block_id
 <pre>
 Arguments:
 [
