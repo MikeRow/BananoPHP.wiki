@@ -219,7 +219,7 @@ NanoTools::private2public( 'private_key' );
 ```
 
 ### keys()
-> get private_key, public_key and account_id / seed (private_key)
+> get private_key, public_key, account_id / seed (private_key)
 <pre>
 Arguments:
 (bool) get_account_id (default false, off)
@@ -244,7 +244,7 @@ NanoTools::keys( true );
 ```
 
 ### seed2keys()
-> get private_key, public_key and account_id from seed
+> get private_key, public_key, account_id from seed
 <pre>
 Arguments:
 (hex_string) seed
