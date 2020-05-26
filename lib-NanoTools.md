@@ -243,8 +243,8 @@ Get `account_id`
 NanoTools::keys( true );
 ```
 
-### seed2keys()
-> get private_key, public_key, account_id from seed
+### BLAKE2_seed2keys()
+> (BLAKE2) get private_key, public_key, account_id from seed
 <pre>
 Arguments:
 (hex_string) seed
@@ -261,7 +261,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::seed2keys( 'seed', index );
+NanoTools::BLAKE2_seed2keys( 'seed', index );
 ```
 
 Get `account_id`
