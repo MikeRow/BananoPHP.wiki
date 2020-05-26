@@ -300,6 +300,48 @@ Return:
 NanoTools::BIP39_seed2mnem( 'seed' );
 ```
 
+### BIP39_mnem2mseed()
+> get master seed for BIP44 derivation
+<pre>
+Arguments:
+(array) 24 BIP39 mnemonic words
+</pre>
+<pre>
+Return:
+(hex_string) master seed
+</pre>
+
+```php
+NanoTools::BIP39_mnem2mseed( [words] );
+```
+
+### BIP44_mseed2keys()
+> get private_key, public_key, account_id from master seed using BIP44 derivation
+<pre>
+Arguments:
+(hex_string) master seed
+(int)        index
+(bool)       get_account_id (default false, off)
+</pre>
+<pre>
+Return:
+[
+    (hex_string) private_key,
+    (hex_string) public_key,
+    (string)     account_id
+]
+</pre>
+
+```php
+NanoTools::BIP44_mseed2keys( 'seed', index );
+```
+
+Get `account_id`
+
+```php
+NanoTools::BIP44_mseed2keys( 'seed', index, true );
+```
+
 ### block_id()
 > get block_id (hash)
 <pre>
