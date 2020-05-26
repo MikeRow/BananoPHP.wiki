@@ -122,7 +122,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if fails, raw amount if ok
+(string) raw amount
 </pre>
 
 ```php
@@ -138,7 +138,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if fails, denomination amount if ok
+(string) denomination amount
 </pre>
 
 ```php
@@ -155,7 +155,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if fails, denomination amount if ok
+(string) denomination amount
 </pre>
 
 ```php
@@ -211,7 +211,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid private key, public_key if valid
+(hex_string) public_key
 </pre>
 
 ```php
@@ -253,7 +253,6 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, array if ok
 [
     (hex_string) private_key,
     (hex_string) public_key,
@@ -279,7 +278,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, seed if ok
+(hex_string) seed
 </pre>
 
 ```php
@@ -294,7 +293,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, array of 24 BIP39 mnemonic words if ok
+(array) 24 BIP39 mnemonic words
 </pre>
 
 ```php
@@ -316,7 +315,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, block_id if ok
+(hex_string) block_id
 </pre>
 
 ```php
@@ -332,7 +331,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, signature if ok
+(hex_string) signature
 </pre>
 
 ```php
@@ -387,7 +386,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if fails, work if ok
+(hex_string) work
 </pre>
 
 ```php
