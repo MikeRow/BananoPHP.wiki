@@ -244,7 +244,7 @@ NanoTools::keys( true );
 ```
 
 ### BLAKE2_seed2keys()
-> (BLAKE2) get private_key, public_key, account_id from seed
+> get private_key, public_key, account_id from seed using BLAKE2 derivation (nano_node)
 <pre>
 Arguments:
 (hex_string) seed
@@ -271,7 +271,7 @@ NanoTools::seed2keys( 'seed', index, true );
 ```
 
 ### BIP39_mnem2seed()
-> (BIP39) get seed from 24 mnemonic words
+> get seed from 24 mnemonic words using BIP39 derivation
 <pre>
 Arguments:
 (array) 24 BIP39 mnemonic words
@@ -286,7 +286,7 @@ NanoTools::BIP39_mnem2seed( [words] );
 ```
 
 ### BIP39_seed2mnem()
-> (BIP39) get 24 mnemonic words from seed
+> get 24 mnemonic words from seed using BIP39 derivation
 <pre>
 Arguments:
 (hex_string) seed
