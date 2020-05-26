@@ -12,10 +12,6 @@ require_once 'path/to/php4nano/lib/NanoBlocks.php';
 Arguments:
 (hex_string) owner private_key
 </pre>
-<pre>
-Return:
-(bool) false if fails, true if ok
-</pre>
 
 ```php
 $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
@@ -53,10 +49,6 @@ Arguments:
 (hex_string) previous block_id
 (array)      previous block_content
 </pre>
-<pre>
-Return:
-(bool) false if fails, true if ok
-</pre>
 
 ```php
 $nanoblocks->prev_set( 'block_id', 'block_content' );
@@ -71,10 +63,6 @@ $nanoblocks->prev_set( 'block_id', 'block_content' );
 Arguments:
 (bool) automatically set previous block
 </pre>
-<pre>
-Return:
-(bool) true
-</pre>
 
 ```php
 $nanoblocks->prev_auto( bool );
@@ -88,10 +76,6 @@ $nanoblocks->prev_auto( bool );
 <pre>
 Arguments:
 (hex_string) work
-</pre>
-<pre>
-Return:
-(bool) false if fails, true if ok
 </pre>
 
 ```php
@@ -108,17 +92,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, block_content if ok
+(array) block_content
 </pre>
 
 ```php
 $nanoblocks->open( 'block_id', 'amount', 'account_id' );
 ```
-The block_id (hash) is a string and stored in 
+The `block_id` (hash) is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array and stored in 
+The return `block_content` is an array and stored in 
 ```php
 $this->block
 ```
@@ -133,7 +117,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, block_content if ok
+(array) block_content
 </pre>
 
 ```php
@@ -142,11 +126,11 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' );
 ```
-The block_id (hash) is a string and stored in 
+The `block_id` (hash) is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array and stored in 
+The return `block_content` is an array and stored in 
 ```php
 $this->block
 ```
@@ -161,7 +145,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, block_content if ok
+(array) block_content
 </pre>
 
 ```php
@@ -170,11 +154,11 @@ $nanoblocks->send( 'account_id', 'amount' );
 ```php
 $nanoblocks->send( 'account_id', 'amount', 'account_id' );
 ```
-The block_id (hash) is a string and stored in 
+The `block_id` (hash) is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array and stored in 
+The return `block_content` is an array and stored in 
 ```php
 $this->block
 ```
@@ -187,17 +171,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if fails, block_content if ok
+(array) block_content
 </pre>
 
 ```php
 $nanoblocks->change( 'account_id' );
 ```
-The block_id (hash) is a string and stored in 
+The `block_id` (hash) is a string and stored in 
 ```php
 $this->hash
 ```
-The return block_content is an array and stored in 
+The return `block_content` is an array and stored in 
 ```php
 $this->block
 ```
