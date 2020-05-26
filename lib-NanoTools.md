@@ -248,7 +248,7 @@ NanoTools::keys( true );
 <pre>
 Arguments:
 (hex_string) seed
-(int)        index
+(int)        index (default 0)
 (bool)       get_account_id (default false, off)
 </pre>
 <pre>
@@ -293,35 +293,21 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) 24 BIP39 mnemonic words
+(array) 24 mnemonic words
 </pre>
 
 ```php
 NanoTools::BIP39_seed2mnem( 'seed' );
 ```
 
-### BIP39_mnem2mseed()
-> get master seed from 24 mnemonic words using BIP39 derivation
+### BIP3944_mnem2keys()
+> get private_key, public_key, account_id from master mnemonic words using BIP39/44 derivation
 <pre>
 Arguments:
-(array) 24 BIP39 mnemonic words
-</pre>
-<pre>
-Return:
-(hex_string) master seed
-</pre>
-
-```php
-NanoTools::BIP39_mnem2mseed( [words] );
-```
-
-### BIP44_mseed2keys()
-> get private_key, public_key, account_id from master seed using BIP44 derivation
-<pre>
-Arguments:
-(hex_string) master seed
-(int)        index
-(bool)       get_account_id (default false, off)
+(array)  24 mnemonic words
+(string) passphrase (default '')
+(int)    index (default 0)
+(bool)   get_account_id (default false, off)
 </pre>
 <pre>
 Return:
@@ -333,13 +319,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP44_mseed2keys( 'seed', index );
+NanoTools::BIP3944_mnem2keys( 'seed', 'passphrase', index );
 ```
 
 Get `account_id`
 
 ```php
-NanoTools::BIP44_mseed2keys( 'seed', index, true );
+NanoTools::BIP3944_mnem2keys( 'seed', 'passphrase', index, true );
 ```
 
 ### block_id()
