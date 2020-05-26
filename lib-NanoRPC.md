@@ -75,4 +75,4 @@ The HTTP status code can be found in
 ```php
 $this->status
 ```
-It will either be a valid HTTP status code or will be 0 if cURL was unable to connect
+It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
