@@ -174,7 +174,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account, public_key or true if valid
+(bool/hex_string) false if invalid account_id, public_key or true if valid
 </pre>
 
 ```php
@@ -196,7 +196,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid public key, account_id if valid
+(string) account_id
 </pre>
 
 ```php
