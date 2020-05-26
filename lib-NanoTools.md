@@ -180,7 +180,7 @@ Return:
 ```php
 NanoTools::account2public( 'account_id' );
 ```
-Get only true if valid account
+Get true if valid account
 ```php
 NanoTools::account2public( 'account_id', false );
 ```
