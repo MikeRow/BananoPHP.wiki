@@ -40,7 +40,7 @@ Return:
 $nanocli->account_key( ['account'=>'account_id'] );
 ```
 
-The return response is an array, in which each element represents a row of the output, and stored in 
+The return response is an `array`, in which each element represents a row of the output, and stored in 
 ```php
 $this->response
 ```
