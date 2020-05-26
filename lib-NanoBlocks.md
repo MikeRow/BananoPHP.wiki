@@ -98,11 +98,11 @@ Return:
 ```php
 $nanoblocks->open( 'block_id', 'amount', 'account_id' );
 ```
-The `block_id` (hash) is a string and stored in 
+The `block_id` (hash) is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an array and stored in 
+The return `block_content` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -126,11 +126,11 @@ $nanoblocks->receive( 'block_id', 'amount' );
 ```php
 $nanoblocks->receive( 'block_id', 'amount', 'account_id' );
 ```
-The `block_id` (hash) is a string and stored in 
+The `block_id` (hash) is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an array and stored in 
+The return `block_content` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -154,11 +154,11 @@ $nanoblocks->send( 'account_id', 'amount' );
 ```php
 $nanoblocks->send( 'account_id', 'amount', 'account_id' );
 ```
-The `block_id` (hash) is a string and stored in 
+The `block_id` (hash) is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an array and stored in 
+The return `block_content` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -177,11 +177,11 @@ Return:
 ```php
 $nanoblocks->change( 'account_id' );
 ```
-The `block_id` (hash) is a string and stored in 
+The `block_id` (hash) is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an array and stored in 
+The return `block_content` is an `array` and stored in 
 ```php
 $this->block
 ```
