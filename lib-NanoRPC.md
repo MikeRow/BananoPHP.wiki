@@ -13,10 +13,6 @@ Arguments:
 (string) hostname
 (string) port
 </pre>
-<pre>
-Return:
-(bool) true
-</pre>
 
 ```php
 $nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port' );
@@ -28,10 +24,7 @@ $nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port' );
 Arguments:
 (string) path to certificate (default null)
 </pre>
-<pre>
-Return:
-(bool) true
-</pre>
+
 ```php
 $nanorpc->SSL_set();
 ```
