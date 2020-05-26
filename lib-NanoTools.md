@@ -301,7 +301,7 @@ NanoTools::BIP39_seed2mnem( 'seed' );
 ```
 
 ### BIP39_mnem2mseed()
-> get master seed for BIP44 derivation
+> get master seed from 24 mnemonic words using BIP39 derivation
 <pre>
 Arguments:
 (array) 24 BIP39 mnemonic words
