@@ -403,7 +403,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) true if valid work, false if invalid
+(bool) false if invalid, true if valid
 </pre>
 
 ```php
