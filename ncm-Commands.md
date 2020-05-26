@@ -256,8 +256,7 @@ ncm wallet_weight wallet=wallet_id/tag
 
 ## Node call
 
-Read full RPC documentation at<br/>
-https://docs.nano.org/commands/rpc-protocol/
+Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ```
 ncm account_balance account=account_id/tag
@@ -273,8 +272,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniq
 
 ## Node extension call
 
-Read full extension call documentation at<br/>
-https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension
+Read full extension call documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension
 
 ```
 ncm wallet_wipe wallet=wallet_id/tag destination=account_id/tag sort=desc
