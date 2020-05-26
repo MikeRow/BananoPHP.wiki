@@ -237,7 +237,7 @@ Return:
 NanoTools::keys();
 ```
 
-Get `account_id'
+Get `account_id`
 
 ```php
 NanoTools::keys( true );
