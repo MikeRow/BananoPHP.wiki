@@ -163,7 +163,7 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ```
 
 ### account2public()
-> get public key from account / validate account
+> get public_key from account_id / validate account
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
@@ -186,7 +186,7 @@ NanoTools::account2public( 'account_id', false );
 ```
 
 ### public2account()
-> get account from public key
+> get account_id from public_key
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
@@ -204,7 +204,7 @@ NanoTools::public2account( 'public_key' );
 ```
 
 ### private2public()
-> get public key from private key
+> get public_key from private_key
 <pre>
 Arguments:
 (hex_string) private_key
@@ -219,10 +219,10 @@ NanoTools::private2public( 'private_key' );
 ```
 
 ### keys()
-> get random private and public keys / get seed (private key)
+> get private_key, public_key and account_id / seed (private_key)
 <pre>
 Arguments:
-(bool) get_account (default false, off)
+(bool) get_account_id (default false, off)
 </pre>
 <pre>
 Return:
@@ -244,12 +244,12 @@ NanoTools::keys( true );
 ```
 
 ### seed2keys()
-> get private and public keys from seed
+> get private_key, public_key and account_id from seed
 <pre>
 Arguments:
 (hex_string) seed
 (int)        index
-(bool)       get_account (default false, off)
+(bool)       get_account_id (default false, off)
 </pre>
 <pre>
 Return:
