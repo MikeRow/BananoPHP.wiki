@@ -29,7 +29,7 @@ Return:
 NanoTools::raw4['denomination'];
 ```
 
-### preamble
+### [preamble](#preamble)
 > String containing the block preamble for state blocks
 <pre>
 Return:
@@ -40,7 +40,7 @@ Return:
 NanoTools::preamble;
 ```
 
-### empty32
+### [empty32](#empty32)
 > String containing 64 zeros
 <pre>
 Return:
@@ -51,7 +51,7 @@ Return:
 NanoTools::empty32;
 ```
 
-### bin_arr2str()
+### [bin_arr2str()](#bin_arr2str)
 > convert binary array to binary string
 <pre>
 Arguments:
