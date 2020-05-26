@@ -12,10 +12,6 @@ require_once 'path/to/php4nano/lib/NanoCLI.php';
 Arguments:
 (string) path to nano_node
 </pre>
-<pre>
-Return:
-(bool) false if fails, true if ok
-</pre>
 
 ```php
 $nanocli = new php4nano\lib\NanoCLI\NanoCLI( 'path/to/nano_node' );
