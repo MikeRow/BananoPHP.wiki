@@ -46,7 +46,7 @@ $nanorpc->account_balance( ['account'=>'account_id'] );
 <br/>
 
 ### wallet_wipe()
-> send all funds from wallet to destination account
+> send all funds from wallet_id to destination account_id
 <pre>
 Arguments:
 [
@@ -75,7 +75,7 @@ $nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'
 ```
 
 ### wallet_send()
-> send raw amount from wallet to destination account
+> send raw amount from wallet_id to destination account_id
 <pre>
 Arguments:
 [
@@ -105,7 +105,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 ```
 
 ### wallet_weight()
-> return raw weight of wallet and of every its accounts
+> return raw weight of wallet_id and of every its accounts
 <pre>
 Arguments:
 [
