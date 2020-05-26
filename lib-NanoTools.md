@@ -267,7 +267,7 @@ NanoTools::BLAKE2_seed2keys( 'seed', index );
 Get `account_id`
 
 ```php
-NanoTools::seed2keys( 'seed', index, true );
+NanoTools::BLAKE2_seed2keys( 'seed', index, true );
 ```
 
 ### BIP39_mnem2seed()
