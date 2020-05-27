@@ -2,6 +2,8 @@
 
 [**Configuration**](#configuration)
 
+- [__construct()](#__construct)
+
 [**Usage**](#usage)
 
 - [prev_set()](#prev_set)
@@ -21,6 +23,8 @@ Include NanoBlocks.php
 ```php
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
 ```
+
+<br/>
 
 ### __construct()
 > initialize NanoBlocks object
