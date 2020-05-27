@@ -40,7 +40,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 
 ## Index
 
-**ncm dedicated**
+[**ncm dedicated**](#ncm-dedicated)
 
 - [status](#status)
 - [monitor](#monitor)
