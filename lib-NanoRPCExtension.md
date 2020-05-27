@@ -1,3 +1,5 @@
+Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
 ## Index
 
 [**Configuration**](#configuration)
@@ -54,9 +56,7 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 ## Usage
 
 ### __call()
-> default RPC call
-
-https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#usage
+> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#__call
 
 ### wallet_wipe()
 > send all funds from wallet_id to destination account_id
