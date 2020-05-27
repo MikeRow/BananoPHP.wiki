@@ -21,3 +21,12 @@ It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP
 <br/>
 
 ## Examples
+
+### Get keys from 32 byte seed
+
+```php
+require_once 'path/to/php4nano/lib/NanoTools.php';
+
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+```
+
