@@ -30,9 +30,9 @@ require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 > initialize NanoRPCExtension object
 <pre>
 Arguments:
-(string)     hostname | default 'localhost'
-(dec_string) port     | default '7076'
-(string)     url      | default null
+(string)     hostname , default 'localhost'
+(dec_string) port     , default '7076'
+(string)     url      , default null
 </pre>
 
 ```php
@@ -43,7 +43,7 @@ $nanorpc = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'hostname', 'port
 > set SSL connection 
 <pre>
 Arguments:
-(string) path to certificate | default null
+(string) path to certificate , default null
 </pre>
 
 ```php
@@ -59,7 +59,7 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 <pre>
 Arguments:
 (string) username
-(string) password | default null
+(string) password , default null
 </pre>
 
 ```php
@@ -83,7 +83,7 @@ Arguments:
 [
     wallet      = (hex_string) wallet_id
     destination = (string)     account_id
-    sort        = (string)     asc/desc/list | default 'list'
+    sort        = (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
@@ -95,7 +95,7 @@ Return:
         [
             block  = (hex_string) source block
             amount = (string)     sent raw amount
-        ],
+        ]
         ...
     ]
 ]
@@ -113,7 +113,7 @@ Arguments:
     wallet      = (hex_string) wallet_id
     destination = (string)     account_id
     amount      = (string)     raw amount
-    sort        = (string)     asc/desc/list | default 'list'
+    sort        = (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
@@ -125,7 +125,7 @@ Return:
         [
             block  = (hex_string) source block
             amount = (string)     sent raw amount
-        ],
+        ]
         ...
     ]
 ]
@@ -141,7 +141,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 Arguments:
 [
     wallet = (hex_string) wallet_id
-    sort   = (string)     asc/desc/list | default 'list'
+    sort   = (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
@@ -150,7 +150,7 @@ Return:
     weight = (string) overall wallet raw weight
     weights =
     [
-        account_id = (string) in-wallet account_id raw weight,
+        account_id = (string) in-wallet account_id raw weight
         ...
     ]
 ]
