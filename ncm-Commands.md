@@ -62,9 +62,9 @@ ncm dedicated
 - [wallet_list](#wallet_list)
 - [wallet_weight](#wallet_weight)
 
-[Node call](#Node call)
+[Node call](#Node-call)
 
-[Node extension call](#Node extension call)
+[Node extension call](#Node-extension-call)
 
 <br/>
 
