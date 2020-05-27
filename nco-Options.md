@@ -15,8 +15,6 @@ Multiple flags must be combined in the same argument
 nco sync flags=json_out,no_refresh
 ```
 
-<br/>
-
 ### json_out
 > output is provided as json
 
