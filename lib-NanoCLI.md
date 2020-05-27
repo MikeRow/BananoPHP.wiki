@@ -1,3 +1,15 @@
+Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
+
+## Index
+
+[**Configuration**](#configuration)
+
+[**Usage**](#usage)
+
+- [__call()](#__call)
+
+<br/>
+
 ## Configuration
 
 Include NanoCLI.php
@@ -20,10 +32,6 @@ $nanocli = new php4nano\lib\NanoCLI\NanoCLI( 'path/to/nano_node' );
 <br/>
 
 ## Usage
-
-Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
-
-<br/>
 
 ### __call()
 > method as command
