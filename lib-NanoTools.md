@@ -2,6 +2,10 @@
 
 [**Configuration**](#configuration)
 
+[**Data type**](#data-type)
+
+- [denomination](#denomination)
+
 [**Usage**](#usage)
 
 - [Data type: denomination](#data-type-denomination)
@@ -47,15 +51,17 @@ use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
 <br/>
 
-## Usage
+## Data type
 
-### Data type: denomination
+### denomination
 
 <pre>
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
 <br/>
+
+## Usage
 
 ### raw4
 > Array containing raw value for each denomination
