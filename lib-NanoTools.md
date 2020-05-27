@@ -18,6 +18,33 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
+- [raw4](#raw4)
+- [preamble](#preamble)
+- [empty32](#empty32)
+- [hardened](#hardened)
+- [bin_arr2str()](#bin_arr2str)
+- [bin_str2arr()](#bin_str2arr)
+- [str_hex2dec()](#str_hex2dec)
+- [str_dec2hex()](#str_dec2hex)
+- [den2raw()](#den2raw)
+- [raw2den()](#raw2den)
+- [den2den()](#den2den)
+- [account2public()](#account2public)
+- [public2account()](#public2account)
+- [private2public()](#private2public)
+- [keys()](#keys)
+- [BLAKE2_seed2keys()](#BLAKE2_seed2keys)
+- [BIP39_mnem2seed()](#BIP39_mnem2seed)
+- [BIP39_seed2mnem()](#BIP39_seed2mnem)
+- [BIP3944_mnem2seed()]
+- [BIP3944_seed2keys()](#BIP3944_mnem2keys)
+- [block_id()](#block_id)
+- [sign()](#sign)
+- [sign_validate()](#sign_validate)
+- [difficulty_multiply()](#difficulty_multiply)
+- [work()](#work)
+- [work_validate()](#work_validate)
+
 ### raw4
 > Array containing raw value for each denomination
 <pre>
