@@ -12,7 +12,7 @@ It generates a seed from a 32 byte entropy, accounts are derived using BLAKE2 de
 
 It generates a seed from a 32 byte entropy, accounts are derived using BLAKE2 derivation
 
-It is possible to save the seed in mnemonic form using BIP39 derivation, which also makes it usable in the Nano node
+It is possible to save the seed in mnemonic form using BIP39 derivation or hexadecimal form, which also makes it usable in the Nano node
 
 ### Ledger / Magnum
 
