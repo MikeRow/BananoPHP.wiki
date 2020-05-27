@@ -30,9 +30,9 @@ require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 > initialize NanoRPCExtension object
 <pre>
 Arguments:
-(string) hostname
-(string) port
-(string) url
+(string)     hostname
+(dec_string) port
+(string)     url
 </pre>
 
 ```php
