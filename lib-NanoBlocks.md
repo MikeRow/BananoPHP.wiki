@@ -51,7 +51,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 <pre>
 [
-    'type': 'state"
+    'type': 'state'
     'account': account_id
     'previous': block_id
     'representative': account_id
