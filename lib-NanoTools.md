@@ -18,7 +18,7 @@ Accepted denominations:
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
 
-### #raw4
+### raw4
 > Array containing raw value for each denomination
 <pre>
 Return:
@@ -29,7 +29,7 @@ Return:
 NanoTools::raw4['denomination'];
 ```
 
-### [preamble](#preamble)
+### preamble
 > String representing 32 byte 0x06
 <pre>
 Return:
@@ -40,7 +40,7 @@ Return:
 NanoTools::preamble;
 ```
 
-### [empty32](#empty32)
+### empty32
 > String representing 32 byte 0x00
 <pre>
 Return:
@@ -51,7 +51,7 @@ Return:
 NanoTools::empty32;
 ```
 
-[### hardened]
+### hardened
 > Integer representing 0x80000000
 <pre>
 Return:
@@ -62,7 +62,7 @@ Return:
 NanoTools::hardened;
 ```
 
-### [bin_arr2str()](#bin_arr2str)
+### bin_arr2str()
 > convert binary array to binary string
 <pre>
 Arguments:
@@ -79,7 +79,7 @@ Return:
 NanoTools::bin_arr2str( [0-255,...] );
 ```
 
-### [bin_str2arr()](#bin_str2arr)
+### bin_str2arr()
 > convert binary string to binary array
 <pre>
 Arguments:
@@ -96,7 +96,7 @@ Return:
 NanoTools::bin_str2arr( 'string' );
 ```
 
-### [str_hex2dec()](#str_hex2dec)
+### str_hex2dec()
 > convert hexadecimal string to decimal string, necessary for integers > PHP_INT_MAX
 <pre>
 Arguments:
@@ -110,7 +110,7 @@ Return:
 NanoTools::str_hex2dec( 'string' );
 ```
 
-### [str_dec2hex()](#str_dec2hex)
+### str_dec2hex()
 > convert decimal string to hexadecimal string, necessary for integers > PHP_INT_MAX
 <pre>
 Arguments:
@@ -124,7 +124,7 @@ Return:
 NanoTools::str_dec2hex( 'string' );
 ```
 
-### [den2raw()](#den2raw)
+### den2raw()
 > convert denomination amount to raw amount
 <pre>
 Arguments:
@@ -140,7 +140,7 @@ Return:
 NanoTools::den2raw( 'amount', 'denomination' );
 ```
 
-### [raw2den()](#raw2den)
+### raw2den()
 > convert raw amount to denomination amount
 <pre>
 Arguments:
@@ -156,7 +156,7 @@ Return:
 NanoTools::raw2den( 'amount', 'denomination' );
 ```
 
-### [den2den()](#den2den)
+### den2den()
 > convert amount from a denomination to another
 <pre>
 Arguments:
@@ -173,7 +173,7 @@ Return:
 NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 ```
 
-### [account2public()](#account2public)
+### account2public()
 > get public_key from account_id / validate account_id
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
@@ -196,7 +196,7 @@ Get `true` if valid `account_id`
 NanoTools::account2public( 'account_id', false );
 ```
 
-### [public2account()](#public2account)
+### public2account()
 > get account_id from public_key
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
@@ -214,7 +214,7 @@ Return:
 NanoTools::public2account( 'public_key' );
 ```
 
-### [private2public()](#private2public)
+### private2public()
 > get public_key from private_key
 <pre>
 Arguments:
@@ -229,7 +229,7 @@ Return:
 NanoTools::private2public( 'private_key' );
 ```
 
-### [keys()](#keys)
+### keys()
 > get private_key, public_key, account_id / get seed (private_key)
 <pre>
 Arguments:
@@ -254,7 +254,7 @@ Get `account_id`
 NanoTools::keys( true );
 ```
 
-### [BLAKE2_seed2keys()](#BLAKE2_seed2keys)
+### BLAKE2_seed2keys()
 > get private_key, public_key, account_id from seed using BLAKE2 derivation (nano_node)
 <pre>
 Arguments:
@@ -281,7 +281,7 @@ Get `account_id`
 NanoTools::BLAKE2_seed2keys( 'seed', index, true );
 ```
 
-### [BIP39_mnem2seed()](#BIP39_mnem2seed)
+### BIP39_mnem2seed()
 > get seed from mnemonic words using BIP39 derivation
 <pre>
 Arguments:
@@ -296,7 +296,7 @@ Return:
 NanoTools::BIP39_mnem2seed( [words] );
 ```
 
-### [BIP39_seed2mnem()](#BIP39_seed2mnem)
+### BIP39_seed2mnem()
 > get mnemonic words from seed using BIP39 derivation
 <pre>
 Arguments:
@@ -311,7 +311,7 @@ Return:
 NanoTools::BIP39_seed2mnem( 'seed' );
 ```
 
-### [BIP3944_mnem2seed()]
+### BIP3944_mnem2seed()
 > get seed from mnemonic words using BIP39/44 derivation
 <pre>
 Arguments:
@@ -327,7 +327,7 @@ Return:
 NanoTools::BIP3944_mnem2seed( 'seed', 'passphrase' );
 ```
 
-### [BIP3944_seed2keys()](#BIP3944_mnem2keys)
+### BIP3944_seed2keys()
 > get private_key, public_key, account_id from seed using BIP39/44 derivation
 <pre>
 Arguments:
@@ -354,7 +354,7 @@ Get `account_id`
 NanoTools::BIP3944_seed2keys( 'seed', index, true );
 ```
 
-### [block_id()](#block_id)
+### block_id()
 > get block_id (hash)
 <pre>
 Arguments:
@@ -376,7 +376,7 @@ Return:
 NanoTools::block_id( ['preamble','public_key','block_id','public_key','balance','link'] );
 ```
 
-### [sign()](#sign)
+### sign()
 > sign block_id (hash)
 <pre>
 Arguments:
@@ -392,7 +392,7 @@ Return:
 NanoTools::sign( 'private_key', 'block_id' );
 ```
 
-### [sign_validate()](#sign_validate)
+### sign_validate()
 > validate signature
 <pre>
 Arguments:
@@ -409,7 +409,7 @@ Return:
 NanoTools::sign_validate( 'block_id', 'signature', 'account_id' );
 ```
 
-### [difficulty_multiply()](#difficulty_multiply)
+### difficulty_multiply()
 > get difficulty multiplied by multiplier
 <pre>
 Arguments:
@@ -425,7 +425,7 @@ Return:
 NanoTools::difficulty_multiply( 'difficulty', multiplier );
 ```
 
-### [work()](#work)
+### work()
 > generate work
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
@@ -447,7 +447,7 @@ Return:
 NanoTools::work( 'hash', 'difficulty' );
 ```
 
-### [work_validate()](#work_validate)
+### work_validate()
 > validate work
 <pre>
 Arguments:
