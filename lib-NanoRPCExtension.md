@@ -66,8 +66,8 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet_id,
-    destination = (string)     account_id,
+    wallet      = (hex_string) wallet_id
+    destination = (string)     account_id
     sort        = (string)     asc/desc/list | default 'list'
 ]
 </pre>
@@ -95,9 +95,9 @@ $nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet_id,
-    destination = (string)     account_id,
-    amount      = (string)     raw amount,
+    wallet      = (hex_string) wallet_id
+    destination = (string)     account_id
+    amount      = (string)     raw amount
     sort        = (string)     asc/desc/list | default 'list'
 ]
 </pre>
@@ -125,7 +125,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 <pre>
 Arguments:
 [
-    wallet = (hex_string) wallet_id,
+    wallet = (hex_string) wallet_id
     sort   = (string)     asc/desc/list | default 'list'
 ]
 </pre>
