@@ -30,9 +30,9 @@ require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 > initialize NanoRPCExtension object
 <pre>
 Arguments:
-(string)     hostname (default 'localhost')
-(dec_string) port     (default '7076')
-(string)     url      (default null)
+(string)     hostname | default 'localhost'
+(dec_string) port     | default '7076'
+(string)     url      | default null
 </pre>
 
 ```php
@@ -68,7 +68,7 @@ Arguments:
 [
     wallet      = (hex_string) wallet_id,
     destination = (string)     account_id,
-    sort        = (string)     asc/desc/list (default list)
+    sort        = (string)     asc/desc/list | default 'list'
 ]
 </pre>
 <pre>
@@ -98,7 +98,7 @@ Arguments:
     wallet      = (hex_string) wallet_id,
     destination = (string)     account_id,
     amount      = (string)     raw amount,
-    sort        = (string)     asc/desc/list (default list)
+    sort        = (string)     asc/desc/list | default 'list'
 ]
 </pre>
 <pre>
@@ -126,7 +126,7 @@ $nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amoun
 Arguments:
 [
     wallet = (hex_string) wallet_id,
-    sort   = (string)     asc/desc/list (default list)
+    sort   = (string)     asc/desc/list | default 'list'
 ]
 </pre>
 <pre>
