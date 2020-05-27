@@ -111,12 +111,13 @@ ncm blockchain
 > print block count (override regular call)
 <pre>
 Arguments:
-block3 = bool (default false, off) (third-party block count is taken from mynano.ninja)
+block3 = (bool) | default false
 </pre>
 
 ```
 ncm block_count
 ```
+Get third-party block count from mynano.ninja
 ```
 ncm block_count block3=true
 ```
@@ -125,12 +126,12 @@ ncm block_count block3=true
 > print account's delegators summary (override regular call)
 <pre>
 Arguments:
-account = account_id/tag
-limit = int (default 0, off)
+account       = account_id/tag
+limit         = int (default 0, off)
 percent_limit = float (default 100, off)
-balance_min = float (default 0)
-balance_max = float (default available supply)
-sort = asc/desc (default desc)
+balance_min   = float (default 0)
+balance_max   = float (default available supply)
+sort          = asc/desc (default desc)
 </pre>
 
 ```
