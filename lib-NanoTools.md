@@ -30,10 +30,10 @@ NanoTools::raw4['denomination'];
 ```
 
 ### [preamble](#preamble)
-> String containing the block preamble for state blocks
+> String representing 32 byte 0x06
 <pre>
 Return:
-(hex_string) block preamble
+(hex_string) 63 zeros + 6
 </pre>
 
 ```php
@@ -41,7 +41,7 @@ NanoTools::preamble;
 ```
 
 ### [empty32](#empty32)
-> String containing 64 zeros
+> String representing 32 byte 0x00
 <pre>
 Return:
 (hex_string) 64 zeros
@@ -49,6 +49,17 @@ Return:
 
 ```php
 NanoTools::empty32;
+```
+
+### [hardened]
+> Integer representing 0x80000000
+<pre>
+Return:
+(int) 0x80000000
+</pre>
+
+```php
+NanoTools::hardened;
 ```
 
 ### [bin_arr2str()](#bin_arr2str)
@@ -300,14 +311,29 @@ Return:
 NanoTools::BIP39_seed2mnem( 'seed' );
 ```
 
+### [BIP3944_mnem2seed()]
+> get seed from mnemonic words BIP39/44 derivation
+<pre>
+Arguments:
+(array)  24 mnemonic words
+(string) passphrase
+</pre>
+<pre>
+Return:
+(hex_string) seed
+</pre>
+
+```php
+NanoTools::BIP3944_mnem2seed( 'seed', 'passphrase' );
+```
+
 ### [BIP3944_mnem2keys()](#BIP3944_mnem2keys)
 > get private_key, public_key, account_id from mnemonic words using BIP39/44 derivation
 <pre>
 Arguments:
-(array)  24 mnemonic words
-(string) passphrase (default '')
-(int)    index (default 0)
-(bool)   get_account_id (default false, off)
+(hex_string) seed
+(int)        index (default 0)
+(bool)       get_account_id (default false, off)
 </pre>
 <pre>
 Return:
@@ -319,13 +345,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP3944_mnem2keys( 'seed', 'passphrase', index );
+NanoTools::BIP3944_mnem2keys( 'seed', index );
 ```
 
 Get `account_id`
 
 ```php
-NanoTools::BIP3944_mnem2keys( 'seed', 'passphrase', index, true );
+NanoTools::BIP3944_mnem2keys( 'seed', index, true );
 ```
 
 ### [block_id()](#block_id)
