@@ -22,11 +22,37 @@ It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP
 
 ## Examples
 
-### Get keys from 32 byte seed
+### Nano node / Natrium: hexadecimal seed and keys
 
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
+
+$keys = NanoTools::keys(); // Get random key-pair
+$seed = $keys[0]; // Get seed (private key can be used as seed)
+
+$account0 = NanoTools::BLAKE2_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
 ```
 
+### Natrium: hexadecimal seed to mnemonic seed
+
+```php
+require_once 'path/to/php4nano/lib/NanoTools.php';
+
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+
+$seed = 'seed';
+
+$mnemonic = NanoTools::BIP39_seed2mnem( $seed ); // Get mnemonic form seed
+```
+
+### Ledger / Magnum: hexadecimal / mnemonic seed and keys
+
+```php
+require_once 'path/to/php4nano/lib/NanoTools.php';
+
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+
+
+```
