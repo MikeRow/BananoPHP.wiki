@@ -1,26 +1,10 @@
-## Configuration
+## Index
 
-Include NanoTools.php
+[**Configuration**](#configuration)
 
-```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
-```
-```php
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
-```
+[**Usage**](#usage)
 
-<br/>
-
-## Usage
-
-### Data type: denomination
-
-<pre>
-unano, mnano, nano, knano, Mnano, NANO, Gnano
-</pre>
-
-### Index
-
+- [Data type: denomination](#data-type:-denomination)
 - [raw4](#raw4)
 - [preamble](#preamble)
 - [empty32](#empty32)
@@ -47,6 +31,29 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 - [difficulty_multiply()](#difficulty_multiply)
 - [work()](#work)
 - [work_validate()](#work_validate)
+
+<br/>
+
+## Configuration
+
+Include NanoTools.php
+
+```php
+require_once 'path/to/php4nano/lib/NanoTools.php';
+```
+```php
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+```
+
+<br/>
+
+## Usage
+
+### Data type: denomination
+
+<pre>
+unano, mnano, nano, knano, Mnano, NANO, Gnano
+</pre>
 
 <br/>
 
