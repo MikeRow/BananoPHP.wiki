@@ -1,8 +1,14 @@
+Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
+
 ## Index
 
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
+
+[**Data type**](#data-type)
+
+- [block_content](#block_content)
 
 [**Usage**](#usage)
 
@@ -39,11 +45,9 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 <br/>
 
-## Usage
+## Data type
 
-Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
-
-### Data type: block_content
+### block_content
 
 <pre>
 [
@@ -59,6 +63,8 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 </pre>
 
 <br/>
+
+## Usage
 
 ### prev_set()
 > Set previous (head) block
