@@ -1,5 +1,7 @@
 Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
 
+<br/>
+
 ## Index
 
 [**Configuration**](#configuration)
