@@ -1,5 +1,7 @@
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
+<br/>
+
 ## Index
 
 [**Configuration**](#configuration)
