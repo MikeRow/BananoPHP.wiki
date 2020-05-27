@@ -36,7 +36,7 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 - [BLAKE2_seed2keys()](#BLAKE2_seed2keys)
 - [BIP39_mnem2seed()](#BIP39_mnem2seed)
 - [BIP39_seed2mnem()](#BIP39_seed2mnem)
-- [BIP3944_mnem2seed()]
+- [BIP3944_mnem2seed()](#BIP3944_mnem2seed)
 - [BIP3944_seed2keys()](#BIP3944_mnem2keys)
 - [block_id()](#block_id)
 - [sign()](#sign)
@@ -44,6 +44,8 @@ unano, mnano, nano, knano, Mnano, NANO, Gnano
 - [difficulty_multiply()](#difficulty_multiply)
 - [work()](#work)
 - [work_validate()](#work_validate)
+
+<br/>
 
 ### raw4
 > Array containing raw value for each denomination
