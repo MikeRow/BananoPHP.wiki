@@ -4,9 +4,29 @@
 | ℹ️ nco doesn't need to be installed on a machine that runs a node |
 |---|
 
-## First steps
+## Index
+
+[**First steps**](#first-steps)
+
+[**config.json**](#configjson)
+
+- [nano](#nano)
+- [wait](#wait)
+- [timezone](#timezone)
+- [format](#format)
+
+[**nodes.json**](#nodesjson)
+
+- [hostname](#hostname)
+- [username](#username)
+- [password](#password)
+- [key_path](#key_path)
+- [auth_type](#auth_type)
+- [ncm_path](#ncm_path)
 
 <br/>
+
+## First steps
 
 Initialize nco
 
@@ -32,7 +52,7 @@ nano path/to/php4nano/../nco/nodes.json
 
 <br/>
 
-## Details for config.json
+## config.json
 
 ### nano
 
@@ -70,7 +90,7 @@ nano path/to/php4nano/../nco/nodes.json
 
 <br/>
 
-## Details for nodes.json
+## nodes.json
 
 | ℹ️ Authentication to the nodes occurs through SSH |
 |---|
