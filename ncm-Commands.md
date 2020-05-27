@@ -12,7 +12,7 @@ ncm accounts_balances accounts=account1_id/tag,account2_id/tag,account3_id/tag
 
 Amount, balance, weight, etc. input is given in 4 different ways
 
-- default Nano denomination in config.json
+- default Nano denomination in `config.json`
 
 ```
 ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5
