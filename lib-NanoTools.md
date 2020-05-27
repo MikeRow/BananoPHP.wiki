@@ -327,7 +327,7 @@ NanoTools::BLAKE2_seed2keys( 'seed', index, true );
 ```
 
 ### BIP39_mnem2hex()
-> get seed from mnemonic words using BIP39 derivation
+> get hexadecimal from mnemonic words using BIP39 derivation
 <pre>
 Arguments:
 (array) 24 mnemonic words
@@ -342,7 +342,7 @@ NanoTools::BIP39_mnem2seed( [words] );
 ```
 
 ### BIP39_hex2mnem()
-> get mnemonic words from seed using BIP39 derivation
+> get mnemonic words from hexadecimal using BIP39 derivation
 <pre>
 Arguments:
 (hex_string) seed
