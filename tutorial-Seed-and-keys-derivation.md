@@ -16,7 +16,7 @@ It is possible to save the seed in mnemonic form using BIP39 derivation or hexad
 
 ### Ledger / Magnum
 
-It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP39 derivation, mnemonic form get converted to a 64 byte master seed using BIP39/44 derivation
+It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP39 derivation, mnemonic form get converted to a 64 byte master seed using BIP39/44 derivation, accounts are derived using BIP39/44 derivation
 
 <br/>
 
@@ -29,8 +29,8 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
-$keys = NanoTools::keys(); // Get random key-pair
-$seed = $keys[0]; // Get seed (private key can be used as seed)
+$keys = NanoTools::keys(); // Get random keypair
+$seed = $keys[0]; // Get seed (private key is a seed)
 
 $account0 = NanoTools::BLAKE2_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
 ```
@@ -66,5 +66,11 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
+$keys    = NanoTools::keys(); // Get random keypair
+$entropy = $keys[0]; // Get 32 byte entropy
 
+$mnem = NanoTools::BIP39_hex2mnem( $entropy ); // Get 24 words
+$seed = NanoTools::BIP3944_mnem2seed( $mnem ); // Get master seed using a blank passhprase
+
+$account0 = NanoTools::BIP3944_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
 ```
