@@ -40,6 +40,30 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 
 ## ncm dedicated
 
+### Index
+
+- [status](#status)
+- [monitor](#monitor)
+- [account_info](#account_info)
+- [blockchain](#blockchain)
+- [block_count](#block_count)
+- [delegators](#delegators)
+- [representatives](#representatives)
+- [representatives_online](#representatives_online)
+- [ticker](#ticker)
+- [tags](#tags)
+- [tag_add](#tag_add)
+- [tag_edit](#tag_edit)
+- [tag_remove](#tag_remove)
+- [tags3](#tags3)
+- [tags3_update](#tags3_update)
+- [version](#version)
+- [wallet_info](#wallet_info)
+- [wallet_list](#wallet_list)
+- [wallet_weight](#wallet_weight)
+
+<br/>
+
 ### status
 > print node summary informations
 
