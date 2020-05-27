@@ -1,10 +1,14 @@
-### Index
+## Index
+
+nco dedicated
 
 - [node](#node)
 - [sync](#sync)
 - [wallets](#wallets)
 
 <br/>
+
+## nco dedicated
 
 ### node
 > print nodes summary (version, uptime, blockchain size)
