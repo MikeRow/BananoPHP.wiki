@@ -111,7 +111,7 @@ ncm blockchain
 > print block count (override regular call)
 <pre>
 Arguments:
-block3 = bool | default false
+block3 = bool , default false
 </pre>
 
 ```
@@ -127,11 +127,11 @@ ncm block_count block3=true
 <pre>
 Arguments:
 account       = account_id/tag
-limit         = int            | default 0
-percent_limit = float          | default 100
-balance_min   = float          | default 0
-balance_max   = float          | default available supply
-sort          = asc/desc       | default desc
+limit         = int            , default 0
+percent_limit = float          , default 100
+balance_min   = float          , default 0
+balance_max   = float          , default available supply
+sort          = asc/desc       , default desc
 </pre>
 
 ```
@@ -142,10 +142,10 @@ ncm delegators account=account_id/tag limit=100 balance_min=10000 balance_max=20
 > print representatives and their weight (override regular call)
 <pre>
 Arguments:
-limit         = int   | default 0
-percent_limit = float | default 100
-weight_min    = float | default 0
-weight_max    = float | default available supply
+limit         = int   , default 0
+percent_limit = float , default 100
+weight_min    = float , default 0
+weight_max    = float , default available supply
 </pre>
 
 ```
@@ -156,11 +156,11 @@ ncm representatives limit=100 weight_min=10000 weight_max=200000
 > print online representatives (override regular call)
 <pre>
 Arguments:
-limit         = int      | default 0
-percent_limit = float    | default 100
-weight_min    = float    | default 0
-weight_max    = float    | default available supply
-sort          = asc/desc | default desc
+limit         = int      , default 0
+percent_limit = float    , default 100
+weight_min    = float    , default 0
+weight_max    = float    , default available supply
+sort          = asc/desc , default desc
 </pre>
 
 ```
@@ -171,7 +171,7 @@ ncm representatives_online limit=100 weight_min=10000 weight_max=200000
 > print latest NANO price compared to favourite vs currencies (if ticker enabled)
 <pre>
 Arguments:
-amount = float | default 1
+amount = float , default 1
 </pre>
 
 ```
@@ -251,7 +251,7 @@ ncm tags3_update
 > print node version (override regular call)
 <pre>
 Arguments:
-updates = bool | default false
+updates = bool , default false
 </pre>
 
 ```
