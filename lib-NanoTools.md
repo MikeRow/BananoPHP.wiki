@@ -285,7 +285,7 @@ NanoTools::BLAKE2_seed2keys( 'seed', index, true );
 > get seed from mnemonic words using BIP39 derivation
 <pre>
 Arguments:
-(array) 24 BIP39 mnemonic words
+(array) 24 mnemonic words
 </pre>
 <pre>
 Return:
