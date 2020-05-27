@@ -1,3 +1,21 @@
+## Index
+
+**Flags**
+
+- [raw_in](#raw_in)
+- [raw_out](#raw_out)
+- [json_in](#json_in)
+- [json_out](#json_out)
+- [call](#call)
+- [cli](#cli)
+- [all_decimals](#all_decimals)
+- [no_confirm](#no_confirm)
+- [no_log](#no_log)
+
+[**Caller Identification](#Caller-Identfication)
+
+<br/>
+
 ## Flags
 
 Multiple flags must be combined in the same argument
