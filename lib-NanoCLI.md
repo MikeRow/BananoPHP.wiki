@@ -38,7 +38,7 @@ $nanocli = new php4nano\lib\NanoCLI\NanoCLI( 'path/to/nano_node' );
 ## Usage
 
 ### __call()
-> method as command
+> method as command, [commands list](https://docs.nano.org/commands/command-line-interface/)
 <pre>
 Arguments:
 (array)
