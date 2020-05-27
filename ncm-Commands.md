@@ -38,44 +38,9 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 
 <br/>
 
-## Node call
+## Index
 
-Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
-
-```
-ncm account_balance account=account_id/tag
-```
-```
-ncm accounts_balances accounts=account_id/tag,account_id/tag,account_id/tag
-```
-```
-ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniqid automatically generates a uniqid() string)
-```
-
-<br/>
-
-## Node extension call
-
-Read full extension call documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension
-
-```
-ncm wallet_wipe wallet=wallet_id/tag destination=account_id/tag sort=desc
-```
-```
-ncm wallet_send wallet=wallet_id/tag destination=account_id/tag amount=5 sort=desc
-```
-```
-ncm wallet_send wallet=wallet_id/tag destination=account_id/tag amount=5-USD sort=desc (if ticker enabled)
-```
-```
-ncm wallet_weight wallet=wallet_id/tag sort=desc
-```
-
-<br/>
-
-## ncm dedicated
-
-### Index
+**ncm dedicated**
 
 - [status](#status)
 - [monitor](#monitor)
@@ -97,7 +62,13 @@ ncm wallet_weight wallet=wallet_id/tag sort=desc
 - [wallet_list](#wallet_list)
 - [wallet_weight](#wallet_weight)
 
+[**Node call**](#Node call)
+
+[**Node extension call**](#Node extension call)
+
 <br/>
+
+## ncm dedicated
 
 ### status
 > print node summary informations
@@ -311,4 +282,39 @@ wallet = wallet_id/tag
 
 ```
 ncm wallet_weight wallet=wallet_id/tag
+```
+
+<br/>
+
+## Node call
+
+Read full RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
+```
+ncm account_balance account=account_id/tag
+```
+```
+ncm accounts_balances accounts=account_id/tag,account_id/tag,account_id/tag
+```
+```
+ncm send wallet=id/tag source=id/tag destination=id/tag amount=5 id=uniqid (uniqid automatically generates a uniqid() string)
+```
+
+<br/>
+
+## Node extension call
+
+Read full extension call documentation at https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension
+
+```
+ncm wallet_wipe wallet=wallet_id/tag destination=account_id/tag sort=desc
+```
+```
+ncm wallet_send wallet=wallet_id/tag destination=account_id/tag amount=5 sort=desc
+```
+```
+ncm wallet_send wallet=wallet_id/tag destination=account_id/tag amount=5-USD sort=desc (if ticker enabled)
+```
+```
+ncm wallet_weight wallet=wallet_id/tag sort=desc
 ```
