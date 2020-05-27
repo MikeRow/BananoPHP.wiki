@@ -4,6 +4,8 @@
 | ℹ️ nco doesn't need to be installed on a machine that runs a node |
 |---|
 
+<br/>
+
 ## Index
 
 [**First steps**](#first-steps)
