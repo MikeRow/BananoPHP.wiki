@@ -51,7 +51,7 @@ Return:
 NanoTools::empty32;
 ```
 
-### [hardened]
+[### hardened]
 > Integer representing 0x80000000
 <pre>
 Return:
@@ -327,8 +327,8 @@ Return:
 NanoTools::BIP3944_mnem2seed( 'seed', 'passphrase' );
 ```
 
-### [BIP3944_mnem2keys()](#BIP3944_mnem2keys)
-> get private_key, public_key, account_id from mnemonic words using BIP39/44 derivation
+### [BIP3944_seed2keys()](#BIP3944_mnem2keys)
+> get private_key, public_key, account_id from seed using BIP39/44 derivation
 <pre>
 Arguments:
 (hex_string) seed
@@ -345,13 +345,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP3944_mnem2keys( 'seed', index );
+NanoTools::BIP3944_seed2keys( 'seed', index );
 ```
 
 Get `account_id`
 
 ```php
-NanoTools::BIP3944_mnem2keys( 'seed', index, true );
+NanoTools::BIP3944_seed2keys( 'seed', index, true );
 ```
 
 ### [block_id()](#block_id)
