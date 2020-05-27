@@ -1,6 +1,6 @@
 ## Index
 
-**nco dedicated**
+[**nco dedicated**](#nco-dedicated)
 
 - [node](#node)
 - [sync](#sync)
