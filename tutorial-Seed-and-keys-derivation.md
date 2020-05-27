@@ -35,16 +35,28 @@ $seed = $keys[0]; // Get seed (private key can be used as seed)
 $account0 = NanoTools::BLAKE2_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
 ```
 
-### Natrium: hexadecimal seed to mnemonic seed
+### Natrium: hexadecimal to mnemonic seed
 
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
-$seed = 'seed';
+$seed = 'seed'; // 32 byte hexadecimal
 
-$mnemonic = NanoTools::BIP39_seed2mnem( $seed ); // Get mnemonic form seed
+$mnemonic = NanoTools::BIP39_hex2mnem( $seed ); // Get mnemonic seed
+```
+
+### Natrium: mnemonic to hexadecimal seed
+
+```php
+require_once 'path/to/php4nano/lib/NanoTools.php';
+
+use php4nano\lib\NanoTools\NanoTools as NanoTools;
+
+$mnem = ['word1','word2',...]; // 24 mnemonic words
+
+$seed = NanoTools::BIP39_mnem2hex( $mnem ); // Get hexadecimal seed
 ```
 
 ### Ledger / Magnum: hexadecimal / mnemonic seed and keys
