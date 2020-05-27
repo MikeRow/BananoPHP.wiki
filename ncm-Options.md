@@ -24,8 +24,6 @@ Multiple flags must be combined in the same argument
 ncm wallet_info '{"wallet":"wallet_id/tag"}' flags=raw_in,raw_out,json_in,json_out,call,no_confirm,no_log
 ```
 
-<br/>
-
 ### raw_in
 > skip any input elaboration: tags, non-nano-raw amounts
 
