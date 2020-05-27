@@ -27,9 +27,9 @@ require_once 'path/to/php4nano/lib/NanoRPC.php';
 > initialize NanoRPC object
 <pre>
 Arguments:
-(string)     hostname | default 'localhost'
-(dec_string) port     | default '7076'
-(string)     url      | default null
+(string)     hostname , default 'localhost'
+(dec_string) port     , default '7076'
+(string)     url      , default null
 </pre>
 
 ```php
@@ -40,7 +40,7 @@ $nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port', 'url' );
 > set SSL connection 
 <pre>
 Arguments:
-(string) path to certificate | default null
+(string) path to certificate , default null
 </pre>
 
 ```php
@@ -56,7 +56,7 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 <pre>
 Arguments:
 (string) username
-(string) password | default null
+(string) password , default null
 </pre>
 
 ```php
