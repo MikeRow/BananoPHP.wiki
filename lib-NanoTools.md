@@ -230,7 +230,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account_id, public_key or true if valid
+(bool/hex_string) false if invalid account_id / public_key or true if valid
 </pre>
 
 ```php
@@ -447,7 +447,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature, proof if valid
+(bool/string) false if invalid signature / proof if valid
 </pre>
 
 ```php
@@ -502,7 +502,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) false if invalid work, true if valid
+(bool) false if invalid work / true if valid
 </pre>
 
 ```php
