@@ -1,3 +1,19 @@
+## Index
+
+[**Configuration**](#configuration)
+
+- [__construct()](#__construct)
+- [SSL_set()](#ssl_set)
+
+[**Usage**](#usage)
+
+- [__call()](#__call)
+- [wallet_wipe()](#wallet_wipe)
+- [wallet_send()](#wallet_send)
+- [wallet_weight()](#wallet_weight)
+
+<br/>
+
 ## Configuration
 
 Include NanoRPCExtension.php
@@ -36,15 +52,6 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 <br/>
 
 ## Usage
-
-### Index
-
-- [__call()](#__call)
-- [wallet_wipe()](#wallet_wipe)
-- [wallet_send()](#wallet_send)
-- [wallet_weight()](#wallet_weight)
-
-<br/>
 
 ### __call()
 > default RPC call
