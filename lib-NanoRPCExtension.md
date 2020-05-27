@@ -8,6 +8,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 - [__construct()](#__construct)
 - [SSL_set()](#ssl_set)
+- [auth_set()](#auth_set)
 
 [**Usage**](#usage)
 
