@@ -30,8 +30,6 @@ Include NanoBlocks.php
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
 ```
 
-<br/>
-
 ### __construct()
 > initialize NanoBlocks object
 <pre>
