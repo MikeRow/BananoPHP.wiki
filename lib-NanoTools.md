@@ -25,8 +25,8 @@
 - [private2public()](#private2public)
 - [keys()](#keys)
 - [BLAKE2_seed2keys()](#BLAKE2_seed2keys)
-- [BIP39_mnem2seed()](#BIP39_mnem2seed)
-- [BIP39_seed2mnem()](#BIP39_seed2mnem)
+- [BIP39_mnem2hex()](#BIP39_mnem2hex)
+- [BIP39_hex2mnem()](#BIP39_hex2mnem)
 - [BIP3944_mnem2seed()](#BIP3944_mnem2seed)
 - [BIP3944_seed2keys()](#BIP3944_mnem2keys)
 - [block_id()](#block_id)
@@ -326,7 +326,7 @@ Get `account_id`
 NanoTools::BLAKE2_seed2keys( 'seed', index, true );
 ```
 
-### BIP39_mnem2seed()
+### BIP39_mnem2hex()
 > get seed from mnemonic words using BIP39 derivation
 <pre>
 Arguments:
@@ -341,7 +341,7 @@ Return:
 NanoTools::BIP39_mnem2seed( [words] );
 ```
 
-### BIP39_seed2mnem()
+### BIP39_hex2mnem()
 > get mnemonic words from seed using BIP39 derivation
 <pre>
 Arguments:
