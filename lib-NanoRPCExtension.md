@@ -37,18 +37,19 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 
 ## Usage
 
-### __call()
-> default RPC call
-
-https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#usage
-
 ### Index
 
+- [__call()](#__call)
 - [wallet_wipe()](#wallet_wipe)
 - [wallet_send()](#wallet_send)
 - [wallet_weight()](#wallet_weight)
 
 <br/>
+
+### __call()
+> default RPC call
+
+https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#usage
 
 ### wallet_wipe()
 > send all funds from wallet_id to destination account_id
