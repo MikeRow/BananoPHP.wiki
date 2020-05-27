@@ -1,6 +1,6 @@
 ## Index
 
-**Flags**
+[**Flags**](#flags)
 
 - [raw_in](#raw_in)
 - [raw_out](#raw_out)
@@ -12,7 +12,7 @@
 - [no_confirm](#no_confirm)
 - [no_log](#no_log)
 
-[**Caller Identification**](#Caller-Identfication)
+[**Caller Identification**](#caller-identfication)
 
 <br/>
 
