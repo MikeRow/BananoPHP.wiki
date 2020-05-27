@@ -37,11 +37,16 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 
 ## Usage
 
-This is an extension class, native RPC calls are still available
+### __call()
+> default RPC call
 
-```php
-$nanorpc->account_balance( ['account'=>'account_id'] );
-```
+https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#usage
+
+### Index
+
+- [wallet_wipe()](#wallet_wipe)
+- [wallet_send()](#wallet_send)
+- [wallet_weight()](#wallet_weight)
 
 <br/>
 
