@@ -13,11 +13,13 @@ use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
 ## Usage
 
-#### Accepted denominations
+### Accepted denominations
 
 <pre>
 unano, mnano, nano, knano, Mnano, NANO, Gnano
 </pre>
+
+### Index
 
 - [raw4](#raw4)
 - [preamble](#preamble)
