@@ -2,6 +2,7 @@
 
 - **RPC 2.0** (lib,ncm) with Nano V22.0
 - **IPC** (lib,ncm) with Nano V22.0
+- CLI manager for [Pippin](https://github.com/appditto/pippin_nano_wallet)
 
 ## Discarded features
 
