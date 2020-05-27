@@ -26,7 +26,7 @@ require_once 'path/to/php4nano/lib/NanoCLI.php';
 > initialize NanoCLI object
 <pre>
 Arguments:
-(string) path to nano_node ,default '/home/nano/nano_node'
+(string) path to nano_node | default '/home/nano/nano_node'
 </pre>
 
 ```php
