@@ -51,13 +51,13 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 <pre>
 [
-    'type': 'state",
-    'account': account_id,
-    'previous': block_id,
-    'representative': account_id,
-    'balance': raw amount,
-    'link': block_id / account_id,
-    'signature': signature,
+    'type': 'state"
+    'account': account_id
+    'previous': block_id
+    'representative': account_id
+    'balance': raw amount
+    'link': block_id / account_id
+    'signature': signature
     'work': work
 ]
 </pre>
