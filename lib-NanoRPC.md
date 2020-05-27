@@ -27,9 +27,9 @@ require_once 'path/to/php4nano/lib/NanoRPC.php';
 > initialize NanoRPC object
 <pre>
 Arguments:
-(string) hostname
-(string) port
-(string) url
+(string)     hostname
+(dec_string) port
+(string)     url
 </pre>
 
 ```php
