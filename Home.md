@@ -13,7 +13,7 @@
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
 
-- NanoBlocks - class for building Nano blocks
+- NanoBlocks        class for building Nano blocks
 - NanoCLI - class for Nano CLI
 - NanoRPC - class for Nano RPC
 - NanoRPCExtension - class extension for Nano RPC
