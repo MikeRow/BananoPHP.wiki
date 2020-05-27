@@ -4,7 +4,7 @@
 
 [**Usage**](#usage)
 
-- [Data type: denomination](#data-type:-denomination)
+- [Data type: denomination](#data-type-denomination)
 - [raw4](#raw4)
 - [preamble](#preamble)
 - [empty32](#empty32)
