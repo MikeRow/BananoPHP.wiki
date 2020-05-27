@@ -112,7 +112,7 @@ NanoTools::hardened;
 <pre>
 Arguments:
 [
-    (int) 0-255,
+    (int) 0-255
     ...
 ]
 </pre>
@@ -133,7 +133,7 @@ Arguments:
 <pre>
 Return:
 [
-    (int) 0-255,
+    (int) 0-255
     ...
 ]
 </pre>
@@ -173,7 +173,7 @@ NanoTools::str_dec2hex( 'string' );
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-(float/string) amount,
+(float/string) amount
 (string)       denomination
 </pre>
 <pre>
@@ -189,7 +189,7 @@ NanoTools::den2raw( 'amount', 'denomination' );
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string) amount,
+(string) amount
 (string) denomination
 </pre>
 <pre>
@@ -205,8 +205,8 @@ NanoTools::raw2den( 'amount', 'denomination' );
 > convert amount from a denomination to another
 <pre>
 Arguments:
-(float/string) amount,
-(string)       denomination_from,
+(float/string) amount
+(string)       denomination_from
 (string)       denomination_to
 </pre>
 <pre>
@@ -310,8 +310,8 @@ Arguments:
 <pre>
 Return:
 [
-    (hex_string) private_key,
-    (hex_string) public_key,
+    (hex_string) private_key
+    (hex_string) public_key
     (string)     account_id
 ]
 </pre>
@@ -361,7 +361,7 @@ NanoTools::BIP39_seed2mnem( 'seed' );
 <pre>
 Arguments:
 (array)  24 mnemonic words
-(string) passphrase | default ''
+(string) passphrase        | default ''
 </pre>
 <pre>
 Return:
@@ -383,8 +383,8 @@ Arguments:
 <pre>
 Return:
 [
-    (hex_string) private_key,
-    (hex_string) public_key,
+    (hex_string) private_key
+    (hex_string) public_key
     (string)     account_id
 ]
 </pre>
@@ -404,11 +404,11 @@ NanoTools::BIP3944_seed2keys( 'seed', index, true );
 <pre>
 Arguments:
 [
-    (hex_string) preamble,
-    (hex_string) owner public_key,
-    (hex_string) previous block_id,
-    (hex_string) representative public_key,
-    (hex_string) balance,
+    (hex_string) preamble
+    (hex_string) owner public_key
+    (hex_string) previous block_id
+    (hex_string) representative public_key
+    (hex_string) balance
     (hex_string) link
 ]
 </pre>
