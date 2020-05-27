@@ -140,7 +140,7 @@ $this->block
 Arguments:
 (hex_string) pairing block_id
 (string)     received raw amount
-(string)     representative account_id (default null, prev_set() one used)
+(string)     representative account_id , default null: prev_set() one used
 </pre>
 <pre>
 Return:
@@ -168,7 +168,7 @@ $this->block
 Arguments:
 (string) destination account_id
 (string) sent raw amount
-(string) representative account_id (default null, prev_set() one used)
+(string) representative account_id , default null: prev_set() one used
 </pre>
 <pre>
 Return:
