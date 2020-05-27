@@ -29,10 +29,11 @@ require_once 'path/to/php4nano/lib/NanoRPC.php';
 Arguments:
 (string) hostname
 (string) port
+(string) url
 </pre>
 
 ```php
-$nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port' );
+$nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port', 'url' );
 ```
 
 ### SSL_set()
