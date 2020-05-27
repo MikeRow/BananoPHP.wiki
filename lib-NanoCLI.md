@@ -4,6 +4,8 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 [**Configuration**](#configuration)
 
+- [__construct()](#__construct)
+
 [**Usage**](#usage)
 
 - [__call()](#__call)
