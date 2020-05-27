@@ -63,6 +63,7 @@ ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
 - [wallet_weight](#wallet_weight)
 
 [**Node call**](#Node-call)
+
 [**Node extension call**](#Node-extension-call)
 
 <br/>
