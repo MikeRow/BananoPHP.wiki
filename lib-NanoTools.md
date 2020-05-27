@@ -316,7 +316,7 @@ NanoTools::BIP39_seed2mnem( 'seed' );
 <pre>
 Arguments:
 (array)  24 mnemonic words
-(string) passphrase
+(string) passphrase (default empty string)
 </pre>
 <pre>
 Return:
