@@ -13,7 +13,7 @@ use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
 ## Usage
 
-### Accepted denominations
+### Data type: denomination
 
 <pre>
 unano, mnano, nano, knano, Mnano, NANO, Gnano
