@@ -5,7 +5,16 @@
 
 [**First steps**](#first-steps)
 
-[**config.json**](#config.json)
+[**config.json**](#configjson)
+
+- [nano](#nano)
+- [log](#log)
+- [timezone](#timezone)
+- [format](#format)
+- [ticker](#ticker)
+- [tags](#tags)
+- [tags3](#tags3)
+
 
 ## First steps
 
