@@ -37,10 +37,10 @@ $nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port', 'url' );
 ```
 
 ### SSL_set()
-> setup a SSL connection 
+> set SSL connection 
 <pre>
 Arguments:
-(string) path to certificate (default null)
+(string) path to certificate | default null
 </pre>
 
 ```php
@@ -49,6 +49,21 @@ $nanorpc->SSL_set();
 Using optional CA certificate
 ```php
 $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
+```
+
+### auth_set()
+> set authentication
+<pre>
+Arguments:
+(string) username
+(string) password | default null
+</pre>
+
+```php
+$nanorpc->auth_set( 'username' );
+```
+```php
+$nanorpc->auth_set( 'username', 'password' );
 ```
 		
 <br/>
