@@ -72,7 +72,7 @@ $nanorpc->auth_set( 'username', 'password' );
 ## Usage
 
 ### __call()
-> method as action
+> method as action, [actions list](https://docs.nano.org/commands/rpc-protocol/)
 <pre>
 Arguments:
 (array)
