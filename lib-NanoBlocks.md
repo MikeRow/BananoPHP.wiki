@@ -1,3 +1,19 @@
+## Index
+
+[**Configuration**](#configuration)
+
+[**Usage**](#usage)
+
+- [prev_set()](#prev_set)
+- [prev_auto()](#prev_auto)
+- [work_set()](#work_set)
+- [open()](#open)
+- [receive()](#receive)
+- [send()](#send)
+- [change()](#change)
+
+<br/>
+
 ## Configuration
 
 Include NanoBlocks.php
@@ -37,16 +53,6 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
     'work': work
 ]
 </pre>
-
-### Index
-
-- [prev_set()](#prev_set)
-- [prev_auto()](#prev_auto)
-- [work_set()](#work_set)
-- [open()](#open)
-- [receive()](#receive)
-- [send()](#send)
-- [change()](#change)
 
 <br/>
 
