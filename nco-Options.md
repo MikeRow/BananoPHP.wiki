@@ -1,3 +1,12 @@
+## Index
+
+[**Flags**](#flags)
+
+- [json_out](#json_out)
+- [no_refresh](#no_refresh)
+
+<br/>
+
 ## Flags
 
 Multiple flags must be combined in the same argument
