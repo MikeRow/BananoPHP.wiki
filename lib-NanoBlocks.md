@@ -23,7 +23,7 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
 
-### block_content
+### Data type: block_content
 
 <pre>
 [
