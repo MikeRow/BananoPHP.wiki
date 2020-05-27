@@ -23,10 +23,9 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
 
-<br/>
+### Format for block_content
 
 <pre>
-Format for block_content:
 [
     'type': 'state",
     'account': account_id,
@@ -38,6 +37,18 @@ Format for block_content:
     'work': work
 ]
 </pre>
+
+### Index
+
+- [prev_set()](#prev_set)
+- [prev_auto()](#prev_auto)
+- [work_set()](#work_set)
+- [open()](#open)
+- [receive()](#receive)
+- [send()](#send)
+- [change()](#change)
+
+<br/>
 
 ### prev_set()
 > Set previous (head) block
