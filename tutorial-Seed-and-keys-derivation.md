@@ -42,9 +42,9 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
-$seed = 'seed'; // 32 byte hexadecimal
+$hex = 'seed'; // 32 byte hexadecimal
 
-$mnemonic = NanoTools::BIP39_hex2mnem( $seed ); // Get mnemonic seed
+$mnemonic = NanoTools::BIP39_hex2mnem( $hex ); // Get mnemonic seed
 ```
 
 ### Natrium: mnemonic to hexadecimal seed
@@ -54,7 +54,7 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
-$mnem = ['word1','word2',...]; // 24 mnemonic words
+$mnem = ['word1','word2',...]; // 24 words
 
 $seed = NanoTools::BIP39_mnem2hex( $mnem ); // Get hexadecimal seed
 ```
