@@ -56,7 +56,7 @@ use php4nano\lib\NanoTools\NanoTools as NanoTools;
 ### denomination
 
 <pre>
-unano, mnano, nano, knano, Mnano, NANO, Gnano
+unano / mnano / nano / knano / Mnano / NANO / Gnano
 </pre>
 
 <br/>
@@ -226,7 +226,7 @@ NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
 <pre>
 Arguments:
 (string) account_id
-(bool)   get_public_key | default true
+(bool)   get_public_key , default true
 </pre>
 <pre>
 Return:
@@ -278,13 +278,13 @@ NanoTools::private2public( 'private_key' );
 > get private_key, public_key, account_id / get seed (private_key)
 <pre>
 Arguments:
-(bool) get_account_id | default false
+(bool) get_account_id , default false
 </pre>
 <pre>
 Return:
 [
-    (hex_string) private_key,
-    (hex_string) public_key,
+    (hex_string) private_key
+    (hex_string) public_key
     (string)     account_id
 ]
 </pre>
@@ -304,8 +304,8 @@ NanoTools::keys( true );
 <pre>
 Arguments:
 (hex_string) seed
-(int)        index          | default 0
-(bool)       get_account_id | default false
+(int)        index          , default 0
+(bool)       get_account_id , default false
 </pre>
 <pre>
 Return:
@@ -361,7 +361,7 @@ NanoTools::BIP39_seed2mnem( 'seed' );
 <pre>
 Arguments:
 (array)  24 mnemonic words
-(string) passphrase        | default ''
+(string) passphrase        , default ''
 </pre>
 <pre>
 Return:
@@ -377,8 +377,8 @@ NanoTools::BIP3944_mnem2seed( 'seed', 'passphrase' );
 <pre>
 Arguments:
 (hex_string) seed
-(int)        index          | default 0
-(bool)       get_account_id | default false
+(int)        index          , default 0
+(bool)       get_account_id , default false
 </pre>
 <pre>
 Return:
