@@ -338,7 +338,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP39_mnem2seed( [words] );
+NanoTools::BIP39_mnem2hex( [words] );
 ```
 
 ### BIP39_hex2mnem()
@@ -353,7 +353,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::BIP39_seed2mnem( 'seed' );
+NanoTools::BIP39_hex2mnem( 'seed' );
 ```
 
 ### BIP3944_mnem2seed()
