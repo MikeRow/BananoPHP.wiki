@@ -28,7 +28,7 @@
 - [BIP39_mnem2hex()](#BIP39_mnem2hex)
 - [BIP39_hex2mnem()](#BIP39_hex2mnem)
 - [BIP3944_mnem2seed()](#BIP3944_mnem2seed)
-- [BIP3944_seed2keys()](#BIP3944_mnem2keys)
+- [BIP3944_seed2keys()](#BIP3944_seed2keys)
 - [block_id()](#block_id)
 - [sign()](#sign)
 - [sign_validate()](#sign_validate)
