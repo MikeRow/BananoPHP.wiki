@@ -1,9 +1,13 @@
 | ⚠️ ncm have to be installed on the same machine that hosts a node |
 |---|
 
-## First steps
+## Index
 
-<br/>
+[**First steps**](#first-steps)
+
+[**config.json**](#config.json)
+
+## First steps
 
 Initialize ncm
 
@@ -24,7 +28,7 @@ nano path/to/php4nano/../ncm/config.json
 
 <br/>
 
-## Details for config.json
+## config.json
 
 ### nano
 
