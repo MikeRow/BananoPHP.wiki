@@ -59,7 +59,7 @@ $mnem = ['word1','word2',...]; // 24 mnemonic words
 $seed = NanoTools::BIP39_mnem2hex( $mnem ); // Get hexadecimal seed
 ```
 
-### Ledger / Magnum: hexadecimal / mnemonic seed and keys
+### Ledger / Magnum: seed and keys
 
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
