@@ -1,3 +1,18 @@
+Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
+## Index
+
+[**Configuration**](#configuration)
+
+- [__construct()](#__construct)
+- [SSL_set()](#ssl_set)
+
+[**Usage**](#usage)
+
+- [__call()](#__call)
+
+<br/>
+
 ## Configuration
 
 Include NanoRPC.php
@@ -36,10 +51,6 @@ $nanorpc->SSL_set( 'path/to/mycertificate.cert' );
 <br/>
 	
 ## Usage
-
-Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
-
-<br/>
 
 ### __call()
 > method as action
