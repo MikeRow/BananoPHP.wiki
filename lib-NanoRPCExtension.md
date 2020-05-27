@@ -31,8 +31,8 @@ require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 <pre>
 Arguments:
 (string)     hostname (default 'localhost')
-(dec_string) port (default '7076')
-(string)     url (default null)
+(dec_string) port     (default '7076')
+(string)     url      (default null)
 </pre>
 
 ```php
