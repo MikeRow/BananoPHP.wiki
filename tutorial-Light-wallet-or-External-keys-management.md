@@ -25,6 +25,8 @@ Obviously Pippin does not support all the calls of the Nano node, therefore I in
 Read [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) documentation
 
 ```php
+require_once 'path/to/php4nano/lib/NanoRPC.php';
+
 $pippin = new php4nano\lib\NanoRPC\NanoRPC( 'pippin_hostname', 'pippin_port' );
 
 print_r( $pippin->account_balance( ['account'=>'account_id'] ) );
@@ -35,6 +37,8 @@ print_r( $pippin->account_balance( ['account'=>'account_id'] ) );
 Read [NanoRPCExtension](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension) documentation
 
 ```php
+require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
+
 $pippin = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'pippin_hostname', 'pippin_port' );
 
 print_r( $pippin->wallet_weight( ['wallet'=>'wallet_id'] ) );
