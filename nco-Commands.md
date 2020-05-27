@@ -1,3 +1,11 @@
+### Index
+
+- [node](#node)
+- [sync](#sync)
+- [wallets](#wallets)
+
+<br/>
+
 ### node
 > print nodes summary (version, uptime, blockchain size)
 
