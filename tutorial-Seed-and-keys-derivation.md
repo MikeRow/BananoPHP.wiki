@@ -70,7 +70,7 @@ $keys    = NanoTools::keys(); // Get random keypair
 $entropy = $keys[0]; // Get 32 byte entropy
 
 $mnem = NanoTools::BIP39_hex2mnem( $entropy ); // Get 24 words
-$seed = NanoTools::BIP3944_mnem2seed( $mnem ); // Get master seed using a blank passhprase
+$seed = NanoTools::BIP3944_mnem2seed( $mnem, '' ); // Get master seed using a blank passhprase
 
 $account0 = NanoTools::BIP3944_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
 ```
