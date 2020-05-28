@@ -58,12 +58,12 @@ nano path/to/php4nano/../nco/nodes.json
 
 ### nano
 
-##### denomination
+##### - denomination
 
 > (string) default Nano input/output denomination <br/>
 > accepted: unano, mnano, nano, knano, Mnano, NANO, Gnano
 
-##### decimals
+##### - decimals
 
 > (int) decimals to display for Nano amounts (-1 for no limit)
 
@@ -77,16 +77,16 @@ nano path/to/php4nano/../nco/nodes.json
 
 ### format
 
-##### timestamp
+##### - timestamp
 
 > (string) timestamp format for displaying dates <br/>
 > accepted: https://www.php.net/manual/en/function.date.php
 
-##### decimal
+##### - decimal
 
 > (string) character used to divide the decimal part of a number
 
-##### thousand
+##### - thousand
 
 > (string) character used to divide every thousand part of a number
 
@@ -97,22 +97,22 @@ nano path/to/php4nano/../nco/nodes.json
 | ℹ️ Authentication to the nodes occurs through SSH |
 |---|
 
-#### hostname
+#### - hostname
 > (string) target address
 
-#### username
+#### - username
 > (string) login username
 
-#### password
+#### - password
 > (string) login password
 
-#### key_path
+#### - key_path
 > (string) path to local private key file
 
-#### auth_type
+#### - auth_type
 > (string) accepted: password, key, protected-key
 
-#### ncm_path
+#### - ncm_path
 > (string) path to remote ncm.php script
 
 <br/>
