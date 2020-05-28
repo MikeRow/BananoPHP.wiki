@@ -97,22 +97,22 @@ nano path/to/php4nano/../nco/nodes.json
 | ℹ️ Authentication to the nodes occurs through SSH |
 |---|
 
-#### - hostname
+##### - hostname
 > (string) target address
 
-#### - username
+##### - username
 > (string) login username
 
-#### - password
+##### - password
 > (string) login password
 
-#### - key_path
+##### - key_path
 > (string) path to local private key file
 
-#### - auth_type
+##### - auth_type
 > (string) accepted: password, key, protected-key
 
-#### - ncm_path
+##### - ncm_path
 > (string) path to remote ncm.php script
 
 <br/>
