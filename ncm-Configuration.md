@@ -49,38 +49,38 @@ nano path/to/php4nano/../ncm/config.json
 > (string) default Nano input/output denomination <br/>
 > accepted: raw, unano, mnano, nano, knano, Mnano, NANO, Gnano
 
-##### decimals
+##### - decimals
 
 > (int) decimals to display for Nano amounts (-1 for no limit)
 
-##### node_file
+##### - node_file
 
 > (string) absolute path to nano_node
 
-##### data_dir
+##### - data_dir
 
 > (string) absolute path to Nano folder
 
-##### connection
+##### - connection
 
 > (string) type of connection used to call nano_node <br/>
 > accepted: rpc
 
-##### rpc
+##### - rpc
 
 > parameters used for RPC connection
 
 ### log
 
-##### save
+##### - save
 
 > (bool) enable/disable log saving
 
-##### privacy
+##### - privacy
 
 > (bool) enable/disable logging for sensitive information
 
-##### expiration
+##### - expiration
 
 > (int) days for which a daily log is kept (0 for no limit)
 
@@ -91,16 +91,16 @@ nano path/to/php4nano/../ncm/config.json
 
 ### format
 
-##### timestamp
+##### - timestamp
 
 > (string) timestamp format for displaying dates <br/>
 > accepted: https://www.php.net/manual/en/function.date.php
 
-##### decimal
+##### - decimal
 
 > (string) character used to divide the decimal part of a number
 
-##### thousand
+##### - thousand
 
 > (string) character used to divide every thousand part of a number
 
@@ -109,18 +109,18 @@ nano path/to/php4nano/../ncm/config.json
 |  ℹ️   Tickers and prices are taken from coingecko.com |
 |---------------------------------------------------|
 
-#### Operations prior to enabling
+#### - Operations prior to enabling
 
 Crontab (*/20 * * * *) and run
 ```
 php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 ```
 
-##### enable
+##### - enable
 
 > (bool) enable/disable ticker option
 
-##### fav_vs_currencies
+##### - fav_vs_currencies
 
 > (string) favourite versus currencies ticker comma separated
 
@@ -129,11 +129,11 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 | ℹ️ Tags set by you will always take precedence over those of third-party |
 |---|
 
-##### enable
+##### - enable
 
 > (bool) enable/disable displaying tags
 
-##### separator
+##### - separator
 
 > (string) character/s used for displaying a tag and its value
 
@@ -142,13 +142,13 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 | ℹ️ Third-party tags are taken from mynano.ninja |
 |---|
 
-#### Operations prior to enabling
+#### - Operations prior to enabling
 
 Crontab (5 */6 * * *) and run
 ```
 php path/to/php4nano/ncm/ncm.php tags3_update callerID=crontab
 ```
 
-##### enable
+##### - enable
 
 > (bool) enable/disable third-party tags
