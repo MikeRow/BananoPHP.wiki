@@ -6,11 +6,11 @@ But first let's do a brief summary of the 3 main Nano derivation methods...
 
 ### Nano node
 
-It generates a seed from a 32 byte entropy, accounts are derived using BLAKE2 derivation
+It generates a seed from a 32 byte entropy, accounts are obtained using BLAKE2 derivation
 
 ### Natrium
 
-It generates a seed from a 32 byte entropy, accounts are derived using BLAKE2 derivation
+It generates a seed from a 32 byte entropy, accounts are obtained using BLAKE2 derivation
 
 It is possible to save the seed in mnemonic form using BIP39 derivation or hexadecimal form, which also makes it usable in the Nano node
 
