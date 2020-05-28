@@ -44,10 +44,10 @@ nano path/to/php4nano/../ncm/config.json
 
 ### nano
 
-#####  denomination
+##### denomination
 
->  (string) default Nano input/output denomination <br/>
->  accepted: raw, unano, mnano, nano, knano, Mnano, NANO, Gnano
+> (string) default Nano input/output denomination <br/>
+> accepted: raw, unano, mnano, nano, knano, Mnano, NANO, Gnano
 
 ##### decimals
 
