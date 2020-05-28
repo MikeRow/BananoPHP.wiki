@@ -109,7 +109,7 @@ nano path/to/php4nano/../ncm/config.json
 |  ℹ️   Tickers and prices are taken from coingecko.com |
 |---------------------------------------------------|
 
-#### - Operations prior to enabling
+#### Operations prior to enabling
 
 Crontab (*/20 * * * *) and run
 ```
@@ -142,7 +142,7 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 | ℹ️ Third-party tags are taken from mynano.ninja |
 |---|
 
-#### - Operations prior to enabling
+#### Operations prior to enabling
 
 Crontab (5 */6 * * *) and run
 ```
