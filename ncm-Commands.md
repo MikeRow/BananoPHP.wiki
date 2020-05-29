@@ -248,7 +248,7 @@ ncm tags3_update
 ```
 
 ### version
-> print node version (override regular call)
+> print Nano node version (override regular call)
 <pre>
 Arguments:
 updates = bool , default false
