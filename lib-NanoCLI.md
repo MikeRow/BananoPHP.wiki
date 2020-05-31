@@ -1,3 +1,5 @@
+Class for Nano CLI
+
 Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
 
 <br/>
