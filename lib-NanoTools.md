@@ -1,4 +1,4 @@
-Class containing node-independent tools
+Class containing Nano node-independent tools
 
 <br/>
 
