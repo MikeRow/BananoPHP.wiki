@@ -36,13 +36,9 @@ require_once 'path/to/php4nano/lib/NanoBlocks.php';
 
 ### __construct()
 > initialize NanoBlocks object
-<pre>
-Arguments:
-(hex_string) owner private_key
-</pre>
 
 ```php
-$nanoblocks = new php4nano\NanoBlocks('private_key');
+$nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
 ```
 
 <br/>
@@ -77,18 +73,13 @@ $nanoblocks = new php4nano\NanoBlocks('private_key');
 $nanoblocks->prev_set ( hex_string $block_id, array $block ) : null
 ```
 
-### prev_auto()
-> Automatically set previous (head) block using the last built
+### autoPrev()
+> Automatically set previous block using the last built
 
-| ℹ️ This setting is false by default |
-| --- |
-<pre>
-Arguments:
-(bool) automatically set previous block
-</pre>
+> ℹ️ This setting is false by default
 
 ```php
-$nanoblocks->prev_auto( bool );
+$nanoblocks->autoPrev( bool $auto ) : null
 ```
 
 ### work_set()
