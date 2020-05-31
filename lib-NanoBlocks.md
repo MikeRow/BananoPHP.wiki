@@ -14,11 +14,11 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 - [block](#block)
 
-[**Usage**](#usage)
+[**Methods**](#methods)
 
 - [setPrev()](#setPrev)
-- [prev_auto()](#prev_auto)
-- [work_set()](#work_set)
+- [autoPrev()](#autoPrev)
+- [setWork()](#setWork)
 - [open()](#open)
 - [receive()](#receive)
 - [send()](#send)
@@ -62,7 +62,7 @@ $nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
 
 <br/>
 
-## Usage
+## Methods
 
 ### setPrev()
 > Set previous block
@@ -70,7 +70,7 @@ $nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
 > ⚠️ Previous block informations are required in order to build next block
 
 ```php
-$nanoblocks->prev_set ( hex_string $block_id, array $block ) : null
+prev_set ( hex_string $block_id, array $block ) : null
 ```
 
 ### autoPrev()
@@ -79,14 +79,14 @@ $nanoblocks->prev_set ( hex_string $block_id, array $block ) : null
 > ℹ️ This setting is false by default
 
 ```php
-$nanoblocks->autoPrev( bool $auto ) : null
+autoPrev( bool $auto ) : null
 ```
 
-### work_set()
+### setWork()
 > Set block work
 
-| ℹ️ Work can be also added later by editing the returned block_content |
-| --- |
+> ℹ️ Work can be also added later by editing the returned block_content
+
 <pre>
 Arguments:
 (hex_string) work
