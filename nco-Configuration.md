@@ -1,8 +1,6 @@
-| ⚠️ Before using nco you need to configure ncm on each node you want to monitor |
-|---|
+#### ⚠️ Before using nco you need to configure ncm on each node you want to monitor
 
-| ℹ️ nco doesn't need to be installed on a machine that runs a node |
-|---|
+#### ℹ️ nco doesn't need to be installed on a machine that runs a node
 
 <br/>
 
@@ -93,9 +91,7 @@ nano path/to/php4nano/../nco/nodes.json
 <br/>
 
 ## nodes.json
-
-| ℹ️ Authentication to the nodes occurs through SSH |
-|---|
+> ℹ️ Authentication to the nodes occurs through SSH
 
 ### hostname
 > (string) target address
