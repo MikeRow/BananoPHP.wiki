@@ -1,5 +1,4 @@
-| ⚠️ ncm have to be installed on the same machine that hosts a node |
-|---|
+### ⚠️ ncm have to be installed on the same machine that hosts a node
 
 <br/>
 
