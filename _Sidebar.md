@@ -9,11 +9,11 @@
 
 ## lib
 
-[NanoBlocks](lib-NanoBlocks)<br/>
-[NanoCLI](lib-NanoCLI)<br/>
-[NanoRPC](lib-NanoRPC)<br/>
-[NanoRPCExtension](lib-NanoRPCExtension)<br/>
-[NanoTools](lib-NanoTools)<br/>
+[Blocks](lib-Blocks)<br/>
+[CLI](lib-CLI)<br/>
+[RPC](lib-RPC)<br/>
+[RPCExt](lib-RPCExt)<br/>
+[Tools](lib-Tools)<br/>
 
 ## ncm
 
