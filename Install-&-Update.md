@@ -22,4 +22,4 @@ php update.php
 
 I don't like Composer and I'll problably never like it<br/>
 Feel free to create a Composer package if you wish<br/>
-But it's not necessary in order to make this repository work proprerly
+But it's not necessary in order to make this repository work properly
