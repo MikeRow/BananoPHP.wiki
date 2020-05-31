@@ -1,3 +1,7 @@
+Class containing node-independent tools
+
+<br/>
+
 ## Index
 
 [**Configuration**](#configuration)
