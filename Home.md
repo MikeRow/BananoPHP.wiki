@@ -16,16 +16,16 @@ It's a library that contains useful classes for interfacing with the Nano node o
 #### Blocks
 class for building Nano blocks
 
-#### CLI
+- NanoCLI
 class for Nano CLI
 
-#### RPC
+- NanoRPC
 class for Nano RPC
 
-#### RPCExt
+- NanoRPCExt
 class extension for Nano RPC
 
-#### Tools
+- NanoTools
 class containing node-independent tools
 
 ### What is ncm?
