@@ -12,7 +12,7 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 [**Data type**](#data-type)
 
-- [block_content](#block_content)
+- [block](#block)
 
 [**Usage**](#usage)
 
@@ -42,23 +42,23 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
+$nanoblocks = new php4nano\NanoBlocks('private_key');
 ```
 
 <br/>
 
 ## Data type
 
-### block_content
+### block
 
 <pre>
 [
     'type': 'state'
-    'account': account_id
-    'previous': block_id
-    'representative': account_id
+    'account': account
+    'previous': blockId
+    'representative': account
     'balance': raw amount
-    'link': block_id / account_id
+    'link': block_id / account
     'signature': signature
     'work': work
 ]
@@ -68,11 +68,12 @@ $nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( 'private_key' );
 
 ## Usage
 
-### prev_set()
-> Set previous (head) block
+### setPrev()
+> Set previous block
 
-| ⚠️ Previous block informations are required in order to build next block |
 | --- |
+| ⚠️ Previous block informations are required in order to build next block |
+
 <pre>
 Arguments:
 (hex_string) previous block_id
