@@ -1,4 +1,4 @@
-Class for Nano CLI
+Class for interfacing to Nano node command line interface
 
 Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
 
