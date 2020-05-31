@@ -13,7 +13,6 @@
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
 
-- NanoRPCExt: class extension for Nano RPC
 - NanoTools: class containing node-independent tools
 
 ### What is ncm?
