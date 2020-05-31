@@ -1,4 +1,4 @@
-Class extension for NanoRPC with more functions
+Class extension with more functions for interfacing to Nano node RPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
