@@ -13,11 +13,20 @@
 
 It's a library that contains useful classes for interfacing with the Nano node or for carrying out operations related to the Nano sphere without directly using the node
 
-- Blocks - class for building Nano blocks
-- CLI - class for Nano CLI
-- RPC - class for Nano RPC
-- RPCExt - class extension for Nano RPC
-- Tools - class containing node-independent tools
+#### Blocks
+class for building Nano blocks
+
+#### CLI
+class for Nano CLI
+
+#### RPC
+class for Nano RPC
+
+#### RPCExt
+class extension for Nano RPC
+
+#### Tools
+class containing node-independent tools
 
 ### What is ncm?
 
