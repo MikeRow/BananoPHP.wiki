@@ -1,3 +1,5 @@
+Class for Nano RPC
+
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 <br/>
