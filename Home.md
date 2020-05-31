@@ -8,7 +8,7 @@
 
 ### What is lib?
 
-It's a library containing useful classes for interfacing to the Nano node or for performing functions related to the Nano environment without directly using the node
+Library containing classes for interfacing to the Nano node or for performing functions related to the Nano environment without directly using the node
 
 ### What is ncm?
 
@@ -22,4 +22,4 @@ It simplifies multiple nodes monitoring by providing real-time information
 
 ### What is tutorial?
 
-It's a collection of guides to facilitate the integration of Nano in PHP
+Collection of guides to facilitate the integration of Nano in PHP
