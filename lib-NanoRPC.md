@@ -1,4 +1,4 @@
-Class for Nano RPC
+Class for interfacing to Nano node RPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
