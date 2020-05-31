@@ -1,4 +1,4 @@
-### ⚠️ ncm have to be installed on the same machine that hosts a node
+#### ⚠️ ncm must to be installed on the same machine that hosts a node
 
 <br/>
 
@@ -104,9 +104,7 @@ nano path/to/php4nano/../ncm/config.json
 > (string) character used to divide every thousand part of a number
 
 ### ticker
-
-|  ℹ️   Tickers and prices are taken from coingecko.com |
-|---------------------------------------------------|
+>  ℹ️   Tickers and prices are taken from coingecko.com
 
 #### Operations prior to enabling
 
@@ -124,9 +122,7 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 > (string) favourite versus currencies ticker comma separated
 
 ### tags
-
-| ℹ️ Tags set by you will always take precedence over those of third-party |
-|---|
+> ℹ️ Tags set by you will always take precedence over those of third-party
 
 ##### - enable
 
@@ -137,9 +133,7 @@ php path/to/php4nano/ncm/ncm.php ticker_update callerID=crontab
 > (string) character/s used for displaying a tag and its value
 
 ### tags3
-
-| ℹ️ Third-party tags are taken from mynano.ninja |
-|---|
+> ℹ️ Third-party tags are taken from mynano.ninja
 
 #### Operations prior to enabling
 
