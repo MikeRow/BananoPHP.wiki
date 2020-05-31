@@ -17,3 +17,7 @@ or
 ```
 php update.php
 ```
+
+## How install using Composer?
+
+I don't like composer and I'll problably never like it. Feel free to create a Composer package if you wish. But it's not necessary in order to make this repository work proprerly.
