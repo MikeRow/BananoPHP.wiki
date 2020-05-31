@@ -16,7 +16,7 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 [**Usage**](#usage)
 
-- [prev_set()](#prev_set)
+- [setPrev()](#setPrev)
 - [prev_auto()](#prev_auto)
 - [work_set()](#work_set)
 - [open()](#open)
@@ -55,7 +55,7 @@ $nanoblocks = new php4nano\NanoBlocks('private_key');
 [
     'type': 'state'
     'account': account
-    'previous': blockId
+    'previous': block_id
     'representative': account
     'balance': raw amount
     'link': block_id / account
@@ -71,17 +71,10 @@ $nanoblocks = new php4nano\NanoBlocks('private_key');
 ### setPrev()
 > Set previous block
 
-| --- |
-| ⚠️ Previous block informations are required in order to build next block |
-
-<pre>
-Arguments:
-(hex_string) previous block_id
-(array)      previous block_content
-</pre>
+> ⚠️ Previous block informations are required in order to build next block
 
 ```php
-$nanoblocks->prev_set( 'block_id', 'block_content' );
+$nanoblocks->prev_set ( hex_string $block_id, array $block ) : null
 ```
 
 ### prev_auto()
