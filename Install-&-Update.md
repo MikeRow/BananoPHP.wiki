@@ -18,7 +18,7 @@ or
 php update.php
 ```
 
-## How install using Composer?
+## How to install using Composer?
 
 I don't like Composer and I'll problably never like it<br/>
 Feel free to create a Composer package if you wish<br/>
