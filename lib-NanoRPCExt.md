@@ -1,3 +1,5 @@
+Class extension for NanoRPC with more actions
+
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 <br/>
