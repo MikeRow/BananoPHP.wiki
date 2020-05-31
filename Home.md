@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="ffkW1ML4I4zBb8ZxVnp4WgJ_3r36EwaQebnJF_vQ1FU" />
-
 <p align="center">
 	<img width="360" alt="php4nano logo" src="https://raw.githubusercontent.com/mikerow/php4nano/master/media/logo.png">
 </p>
