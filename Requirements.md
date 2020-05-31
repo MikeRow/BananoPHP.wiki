@@ -1,6 +1,6 @@
 ## PHP version
 
-PHP >= 7.2 (64bit)
+PHP-64bit >= 7.2
 
 ## PHP extensions
 
