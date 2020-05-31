@@ -12,11 +12,11 @@ It's a library that contains useful classes for interfacing with the Nano node o
 
 ### What is ncm?
 
-Nano node CLI manager, a tool developed to fully manage a node via CLI, it simplifies node maintenance and management operations with a specially designed interface
+Node CLI manager, a tool developed to fully manage a Nano node via CLI, it simplifies node maintenance and management operations with a specially designed interface
 
 ### What is nco?
 
-Nano nodes CLI observer, a tool developed to monitor multiple nodes via CLI, it simplifies maintenance and management of multiple nodes by providing real-time information from all nodes
+Nodes CLI observer, a tool developed to monitor multiple Nano nodes via CLI, it simplifies maintenance and management of multiple nodes by providing real-time information from all nodes
 
 ### What is tutorial?
 
