@@ -21,9 +21,9 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 require_once 'path/to/php4nano/lib/NanoBlocks.php';
 require_once 'path/to/php4nano/lib/NanoRPC.php';
 	
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 	
-$nanorpc = new php4nano\lib\NanoRPC\NanoRPC();
+$nanorpc = new php4nano\NanoRPC();
 
 $private_key = 'private_key'; // Owner account private key
 $public_key  = 'public_key';  // Owner account public key
@@ -35,62 +35,62 @@ $account     = 'account_id';  // Owner account id
 ```php
 $difficulty = 'ffffffc000000000'; // Current open difficulty
 
-$work = NanoTools::work( $public_key, $difficulty ); // Generate work
+$work = NanoTools::work($public_key, $difficulty); // Generate work
 	
-$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
-$nanoblocks->work_set( $work ); // Set work
-$nanoblocks->open( 'block_id', 'amount', 'account_id' ); // Build open block, arguments: pairing block_id, received raw amount, new representative account_id
+$nanoblocks = new php4nano\NanoBlocks($private_key); // Set owner
+$nanoblocks->work_set($work); // Set work
+$nanoblocks->open($block_id, $amount, $account); // Build open block, arguments: pairing block_id, received raw amount, new representative account
 	
-$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
+$nanorpc->process(['json_block' => 'true','block' => $nanoblocks->block]); // Process block
 ```
 
 ### Receive
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current receive difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
+$account_info = $nanorpc->account_info(['account' => $account]); // Get previous block_id
+$block_info   = $nanorpc->block_info(['json_block' => true,'hash' => $account_info['frontier']]); // Get previous block
 
-$work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
+$work = NanoTools::work($account_info['frontier'], $difficulty ); // Generate work
 	
-$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
-$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
-$nanoblocks->work_set( $work ); // Set work
-$nanoblocks->receive( 'block_id', 'amount', 'account_id' ); // Build receive block, arguments: pairing block_id, received raw amount, new representative account_id (optional)
+$nanoblocks = new php4nano\NanoBlocks($private_key); // Set owner
+$nanoblocks->prev_set($account_info['frontier'], $block_info['contents'] ); // Set head block_id and block
+$nanoblocks->work_set($work ); // Set work
+$nanoblocks->receive($block_id, $amount, $account_id); // Build receive block, arguments: pairing block_id, received raw amount, new representative account (optional)
 	
-$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
+$nanorpc->process(['json_block' => 'true','block' => $nanoblocks->block]); // Process block
 ```
 
 ### Send
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current send difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
+$account_info = $nanorpc->account_info(['account' => $account]); // Get previous block_id
+$block_info   = $nanorpc->block_info(['json_block' => true,'hash' => $account_info['frontier']]); // Get previous block
 
-$work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
+$work = NanoTools::work($account_info['frontier'], $difficulty); // Generate work
 	
-$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
-$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
-$nanoblocks->work_set( $work ); // Set work
-$nanoblocks->send( 'account_id', 'amount', 'account_id' ); // Build send block, arguments: destination account_id, sent raw amount, new representative account_id (optional)
+$nanoblocks = new php4nano\NanoBlocks($private_key); // Set owner
+$nanoblocks->prev_set($account_info['frontier'], $block_info['contents']); // Set head block_id and block
+$nanoblocks->work_set($work); // Set work
+$nanoblocks->send($destination_account, $sending_amount, $representative); // Build send block, arguments: destination account_id, sent raw amount, new representative account (optional)
 	
-$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
+$nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]); // Process block
 ```
 
 ### Change
 
 ```php
 $difficulty   = 'ffffffc000000000'; // Current change difficulty
-$account_info = $nanorpc->account_info( ['account'=>$account] ); // Get previous (head) block_id
-$block_info   = $nanorpc->block_info( ['json_block'=>true,'hash'=>$account_info['frontier']] ); // Get previous (head) block_content
+$account_info = $nanorpc->account_info(['account' => $account]); // Get previous block_id
+$block_info   = $nanorpc->block_info(['json_block' => true,'hash' => $account_info['frontier']]); // Get previous block
 
-$work = NanoTools::work( $account_info['frontier'], $difficulty ); // Generate work
+$work = NanoTools::work($account_info['frontier'], $difficulty); // Generate work
 	
-$nanoblocks = new php4nano\lib\NanoBlocks\NanoBlocks( $private_key ); // Set owner
-$nanoblocks->prev_set( $account_info['frontier'], $block_info['contents'] ); // Set head block_id and block_content
-$nanoblocks->work_set( $work ); // Set work
-$nanoblocks->change( 'account_id' ); // Build change block, arguments: representative account_id
+$nanoblocks = new php4nano\NanoBlocks($private_key); // Set owner
+$nanoblocks->prev_set($account_info['frontier'], $block_info['contents']); // Set head block_id and block
+$nanoblocks->work_set($work); // Set work
+$nanoblocks->change($representative_account); // Build change block, arguments: representative account
 	
-$nanorpc->process( ['json_block'=>'true','block'=>$nanoblocks->block] ); // Process block
+$nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]); // Process block
 ```
