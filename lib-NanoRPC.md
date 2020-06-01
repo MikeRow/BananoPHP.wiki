@@ -36,7 +36,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPC('hostname', 'port', 'url');
+$nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 ```
 
 ### setSSL()
@@ -51,7 +51,7 @@ $nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->setSSL('path/to/mycertificate.cert');
+$nanorpc->setSSL($path);
 ```
 
 ### setAuth()
@@ -63,10 +63,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setAuth('username');
+$nanorpc->setAuth($username);
 ```
 ```php
-$nanorpc->setAuth('username', 'password');
+$nanorpc->setAuth($username, $password);
 ```
 		
 <br/>
@@ -85,7 +85,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->account_balance(['account' => 'account']);
+$nanorpc->account_balance(['account' => $account]);
 ```
 
 The return response is an `array` and stored in 
