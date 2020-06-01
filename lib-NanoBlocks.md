@@ -205,7 +205,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change($account');
+$nanoblocks->change($account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
