@@ -105,10 +105,10 @@ Return:
 [
     'balances' =>
     [
-        (string) source_account =>
+        (string) source account =>
         [
-            'block'  => (hex_string) source_block_id
-            'amount' => (string)     sent_amount
+            'block'  => (hex_string) source block_id
+            'amount' => (string)     sent amount
         ]
         ...
     ]
@@ -135,10 +135,10 @@ Return:
 [
     'balances' =>
     [
-        (string) source_account =>
+        (string) source account =>
         [
-            'block'  => (hex_string) source_block_id
-            'amount' => (string)     sent_amount
+            'block'  => (hex_string) source block_id
+            'amount' => (string)     sent amount
         ]
         ...
     ]
@@ -161,10 +161,10 @@ Arguments:
 <pre>
 Return:
 [
-    'weight'  => (string) wallet_weight
+    'weight'  => (string) wallet weight
     'weights' =>
     [
-        (string) wallet_account => (string) wallet_account_weight
+        (string) wallet account => (string) wallet account weight
         ...
     ]
 ]
