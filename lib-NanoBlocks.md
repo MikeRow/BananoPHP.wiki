@@ -170,7 +170,7 @@ $this->block
 <pre>
 Arguments:
 (string) $destination_account
-(string) $sent_raws
+(string) $to_send_raws
 (string) $representative_account , default null: setPrev() one used
 </pre>
 <pre>
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($destination_account, $sent_raws);
+$nanoblocks->send($destination_account, $to_send_raws);
 ```
 ```php
-$nanoblocks->send($destination_account, $sent_raws, $representative_account);
+$nanoblocks->send($destination_account, $to_send_raws, $representative_account);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
