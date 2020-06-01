@@ -117,7 +117,7 @@ $nanoblocks->setWork($work);
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
-(string)     $received_raw
+(string)     $received_raws
 (string)     $representative_account
 </pre>
 <pre>
@@ -126,7 +126,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open($pairing_block_id, $received_raw, $representative_account);
+$nanoblocks->open($pairing_block_id, $received_raws, $representative_account);
 ```
 The return `block` ID is stored in 
 ```php
@@ -154,7 +154,7 @@ Return:
 $nanoblocks->receive($pairing_block_id, $received_raws);
 ```
 ```php
-$nanoblocks->receive($pairing_block_id, $received_raw, $representative_account);
+$nanoblocks->receive($pairing_block_id, $received_raws, $representative_account);
 ```
 The return `block` ID is stored in 
 ```php
