@@ -70,11 +70,19 @@ use php4nano\NanoTools as NanoTools;
 > Array containing raw value for each denomination
 <pre>
 Return:
-(string) raw
+[
+    'unano' =>                '1000000000000000000',
+    'mnano' =>             '1000000000000000000000',
+    'nano' =>          '1000000000000000000000000',
+    'knano' =>       '1000000000000000000000000000',
+    'Mnano' =>    '1000000000000000000000000000000',
+    'NANO' =>    '1000000000000000000000000000000',
+    'Gnano' => '1000000000000000000000000000000000'
+];
 </pre>
 
 ```php
-NanoTools::RAWS[$denomination];
+NanoTools::RAWS;
 ```
 
 ### PREAMBLE
