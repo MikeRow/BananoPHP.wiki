@@ -6,6 +6,9 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ## Index
 
+[**Data type**](#data-type)
+- [**sort**](#sort)
+
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
@@ -18,6 +21,15 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [wallet_wipe()](#wallet_wipe)
 - [wallet_send()](#wallet_send)
 - [wallet_weight()](#wallet_weight)
+
+<br/>
+
+## Data type
+
+### sort
+<pre>
+'desc' / 'asc' / 'list'
+</pre>
 
 <br/>
 
