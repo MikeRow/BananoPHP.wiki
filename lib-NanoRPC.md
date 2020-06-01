@@ -88,14 +88,14 @@ Return:
 $nanorpc->account_balance(['account' => $account]);
 ```
 
-The return response is an `array` and stored in 
+The return `response` is an `array` and stored in 
 ```php
 $this->response
 ```
 
-The raw JSON response is stored in
+The raw JSON `response` is stored in
 ```php
-$this->response_raw
+$this->responseRaw
 ```
 
 When cURL or node call fails for any reason, it will return `false` and put the error message in 
