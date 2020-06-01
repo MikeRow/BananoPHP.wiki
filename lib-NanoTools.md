@@ -118,7 +118,35 @@ Return:
 NanoTools::HARDENED;
 ```
 
-### bin_arr2str()
+### hex2dec()
+> convert hexadecimal string to decimal string, necessary for integers > PHP_INT_MAX
+<pre>
+Arguments:
+(hex_string) $hex_string
+</pre>
+<pre>
+Return:
+(dec_string) dec_string
+</pre>
+```php
+NanoTools::hex2dec($hex_string);
+```
+
+### dec2hex()
+> convert decimal string to hexadecimal string, necessary for integers > PHP_INT_MAX
+<pre>
+Arguments:
+(dec_string) $dec_string
+</pre>
+<pre>
+Return:
+(hex_string) hex_string
+</pre>
+```php
+NanoTools::dec2hex($dec_string);
+```
+
+### arr2bin()
 > convert binary array to binary string
 <pre>
 Arguments:
@@ -150,34 +178,6 @@ Return:
 </pre>
 ```php
 NanoTools::bin_str2arr( 'string' );
-```
-
-### str_hex2dec()
-> convert hexadecimal string to decimal string, necessary for integers > PHP_INT_MAX
-<pre>
-Arguments:
-(hex_string) string
-</pre>
-<pre>
-Return:
-(dec_string) string
-</pre>
-```php
-NanoTools::str_hex2dec( 'string' );
-```
-
-### str_dec2hex()
-> convert decimal string to hexadecimal string, necessary for integers > PHP_INT_MAX
-<pre>
-Arguments:
-(dec_string) string
-</pre>
-<pre>
-Return:
-(hex_string) string
-</pre>
-```php
-NanoTools::str_dec2hex( 'string' );
 ```
 
 ### den2raw()
