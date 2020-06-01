@@ -4,11 +4,11 @@ Class for performing node-independent Nano functions
 
 ## Index
 
-[**Configuration**](#configuration)
-
 [**Data type**](#data-type)
 
 - [denomination](#denomination)
+
+[**Configuration**](#configuration)
 
 [**Usage**](#usage)
 
@@ -42,6 +42,16 @@ Class for performing node-independent Nano functions
 
 <br/>
 
+## Data type
+
+### denomination
+
+<pre>
+unano / mnano / nano / knano / Mnano / NANO / Gnano
+</pre>
+
+<br/>
+
 ## Configuration
 
 Include NanoTools.php
@@ -52,16 +62,6 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 ```php
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 ```
-
-<br/>
-
-## Data type
-
-### denomination
-
-<pre>
-unano / mnano / nano / knano / Mnano / NANO / Gnano
-</pre>
 
 <br/>
 
