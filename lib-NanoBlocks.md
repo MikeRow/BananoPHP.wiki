@@ -117,7 +117,7 @@ $nanoblocks->setWork($work);
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
-(string)     $received_raws
+(string)     $received_amount
 (string)     $representative_account
 </pre>
 <pre>
@@ -126,7 +126,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open($pairing_block_id, $received_raws, $representative_account);
+$nanoblocks->open($pairing_block_id, $received_amount, $representative_account);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -142,7 +142,7 @@ $this->block
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
-(string)     $received_raws
+(string)     $received_amount
 (string)     $representative_account , default null: prev_set() one used
 </pre>
 <pre>
@@ -151,10 +151,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive($pairing_block_id, $received_raws);
+$nanoblocks->receive($pairing_block_id, $received_amount);
 ```
 ```php
-$nanoblocks->receive($pairing_block_id, $received_raws, $representative_account);
+$nanoblocks->receive($pairing_block_id, $received_amount, $representative_account);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -170,7 +170,7 @@ $this->block
 <pre>
 Arguments:
 (string) $destination_account
-(string) $to_send_raws
+(string) $sending_amount
 (string) $representative_account , default null: setPrev() one used
 </pre>
 <pre>
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($destination_account, $to_send_raws);
+$nanoblocks->send($destination_account, $sending_amount);
 ```
 ```php
-$nanoblocks->send($destination_account, $to_send_raws, $representative_account);
+$nanoblocks->send($destination_account, $sending_amount, $representative_account);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
