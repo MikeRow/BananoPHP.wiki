@@ -28,11 +28,11 @@ require_once 'path/to/php4nano/lib/NanoCLI.php';
 > initialize NanoCLI object
 <pre>
 Arguments:
-(string) path to nano_node , default '/home/nano/nano_node'
+(string) $path_to_nano_node , default '/home/nano/nano_node'
 </pre>
 
 ```php
-$nanocli = new php4nano\NanoCLI($path);
+$nanocli = new php4nano\NanoCLI($path_to_nano_node);
 ```
 
 <br/>
@@ -51,7 +51,7 @@ Return:
 </pre>
 	
 ```php
-$nanocli->account_key(['account' => $path]);
+$nanocli->account_key(['account' => $account]);
 ```
 
 The return response is an `array`, in which each element represents a row of the output, and stored in 
