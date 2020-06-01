@@ -241,34 +241,34 @@ Return:
 ```php
 NanoTools::account2public($account_id);
 ```
-Get `true` if valid `account_id`
+Get `true` if valid `account`
 ```php
 NanoTools::account2public($account_id, false);
 ```
 
 ### public2account()
-> get account_id from public_key
+> get account from public_key
 
 | ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
 |---|
 <pre>
 Arguments:
-(hex_string) public_key
+(hex_string) $public_key
 </pre>
 <pre>
 Return:
-(string) account_id
+(string) account
 </pre>
 
 ```php
-NanoTools::public2account( 'public_key' );
+NanoTools::public2account($public_key);
 ```
 
 ### private2public()
 > get public_key from private_key
 <pre>
 Arguments:
-(hex_string) private_key
+(hex_string) $private_key
 </pre>
 <pre>
 Return:
@@ -276,21 +276,21 @@ Return:
 </pre>
 
 ```php
-NanoTools::private2public( 'private_key' );
+NanoTools::private2public($private_key);
 ```
 
 ### keys()
-> get private_key, public_key, account_id / get seed (private_key)
+> get private_key, public_key, account / get seed (private_key)
 <pre>
 Arguments:
-(bool) get_account_id , default false
+(bool) $get_account , default false
 </pre>
 <pre>
 Return:
 [
     (hex_string) private_key
     (hex_string) public_key
-    (string)     account_id
+    (string)     account
 ]
 </pre>
 
@@ -298,19 +298,19 @@ Return:
 NanoTools::keys();
 ```
 
-Get `account_id`
+Get `account`
 
 ```php
-NanoTools::keys( true );
+NanoTools::keys(true);
 ```
 
-### BLAKE2_seed2keys()
-> get private_key, public_key, account_id from seed using BLAKE2 derivation (nano_node)
+### seed2keys()
+> get private_key, public_key, account from seed using BLAKE2 derivation (Nano one)
 <pre>
 Arguments:
-(hex_string) seed
-(int)        index          , default 0
-(bool)       get_account_id , default false
+(hex_string) $seed
+(int)        $index       , default 0
+(bool)       $get_account , default false
 </pre>
 <pre>
 Return:
@@ -322,100 +322,93 @@ Return:
 </pre>
 
 ```php
-NanoTools::BLAKE2_seed2keys( 'seed', index );
+NanoTools::seed2keys($seed, $index);
 ```
 
-Get `account_id`
+Get `account`
 
 ```php
-NanoTools::BLAKE2_seed2keys( 'seed', index, true );
+NanoTools::seed2keys($seed, $index, true);
 ```
 
-### BIP39_mnem2hex()
-> get hexadecimal from mnemonic words using BIP39 derivation
+### mnem2hex()
+> get hexadecimal from 24 mnemonic words using BIP39 derivation
 <pre>
 Arguments:
+(array) $words
+</pre>
+<pre>
+Return:
+(hex_string) hexadecimal
+</pre>
+
+```php
+NanoTools::mnem2hex($words);
+```
+
+### hex2mnem()
+> get 24 mnemonic words from hexadecimal using BIP39 derivation
+<pre>
+Arguments:
+(hex_string) $hexadecimal
+</pre>
+<pre>
+Return:
 (array) 24 mnemonic words
 </pre>
-<pre>
-Return:
-(hex_string) seed
-</pre>
 
 ```php
-NanoTools::BIP39_mnem2hex( [words] );
+NanoTools::hex2mnem($hexadecimal);
 ```
 
-### BIP39_hex2mnem()
-> get mnemonic words from hexadecimal using BIP39 derivation
+### mnem2mseed()
+> get master seed from 24 mnemonic words using BIP39/44 derivation
 <pre>
 Arguments:
-(hex_string) seed
+(array)  $words
+(string) $passphrase , default ''
 </pre>
 <pre>
 Return:
-(array) 24 mnemonic words
+(hex_string) master seed
 </pre>
 
 ```php
-NanoTools::BIP39_hex2mnem( 'seed' );
+NanoTools::mnem2mseed($words, $passphrase);
 ```
 
-### BIP3944_mnem2seed()
-> get master seed from mnemonic words using BIP39/44 derivation
+### mseed2keys()
+> get private_key, public_key, account from master seed using BIP39/44 derivation
 <pre>
 Arguments:
-(array)  24 mnemonic words
-(string) passphrase        , default ''
-</pre>
-<pre>
-Return:
-(hex_string) seed
-</pre>
-
-```php
-NanoTools::BIP3944_mnem2seed( 'seed', 'passphrase' );
-```
-
-### BIP3944_seed2keys()
-> get private_key, public_key, account_id from master seed using BIP39/44 derivation
-<pre>
-Arguments:
-(hex_string) seed
-(int)        index          , default 0
-(bool)       get_account_id , default false
+(hex_string) $seed
+(int)        $index       , default 0
+(bool)       $get_account , default false
 </pre>
 <pre>
 Return:
 [
     (hex_string) private_key
     (hex_string) public_key
-    (string)     account_id
+    (string)     account
 ]
 </pre>
 
 ```php
-NanoTools::BIP3944_seed2keys( 'seed', index );
+NanoTools::mseed2keys($seed, $index);
 ```
 
-Get `account_id`
+Get `account`
 
 ```php
-NanoTools::BIP3944_seed2keys( 'seed', index, true );
+NanoTools::mseed2keys($seed, $index, true);
 ```
 
-### block_id()
-> get block_id (hash)
+### getBlockId()
+> get block_id
 <pre>
 Arguments:
-[
-    (hex_string) preamble
-    (hex_string) owner public_key
-    (hex_string) previous block_id
-    (hex_string) representative public_key
-    (hex_string) balance
-    (hex_string) link
-]
+(array) $hex_array
 </pre>
 <pre>
 Return:
@@ -423,15 +416,15 @@ Return:
 </pre>
 
 ```php
-NanoTools::block_id( ['preamble','public_key','block_id','public_key','balance','link'] );
+NanoTools::getBlockId($hex_array);
 ```
 
-### sign()
-> sign block_id (hash)
+### signMsg()
+> sign message
 <pre>
 Arguments:
-(hex_string) private_key
-(hex_string) block_id
+(hex_string) $private_key
+(hex_string) $message
 </pre>
 <pre>
 Return:
@@ -439,32 +432,32 @@ Return:
 </pre>
 
 ```php
-NanoTools::sign( 'private_key', 'block_id' );
+NanoTools::signMsg($private_key, $message);
 ```
 
-### sign_validate()
+### validSign()
 > validate signature
 <pre>
 Arguments:
-(hex_string) block_id
-(hex_string) signature
-(string)     account_id
+(hex_string) $hash
+(hex_string) $signature
+(string)     $account
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature / proof if valid
+(bool/string) false if invalid signature / $hash if valid
 </pre>
 
 ```php
-NanoTools::sign_validate( 'block_id', 'signature', 'account_id' );
+NanoTools::validSign($hash, $signature, $account_id);
 ```
 
-### difficulty_multiply()
+### multDiff()
 > get difficulty multiplied by multiplier
 <pre>
 Arguments:
-(hex_string) difficulty
-(float)      multiplier
+(hex_string) $difficulty
+(float)      $multiplier
 </pre>
 <pre>
 Return:
@@ -472,21 +465,18 @@ Return:
 </pre>
 
 ```php
-NanoTools::difficulty_multiply( 'difficulty', multiplier );
+NanoTools::multDiff($difficulty, $multiplier);
 ```
 
-### work()
+### getWork()
 > generate work
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
-|---|
+> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
-| ⚠️ Use [nano-work-server](https://github.com/nanocurrency/nano-work-server) or [nano-pow-server](https://github.com/nanocurrency/nano-pow-server) for best performances |
-|---|
 <pre>
 Arguments:
-(hex_string) hash
-(hex_string) difficulty
+(hex_string) $hash
+(hex_string) $difficulty
 </pre>
 <pre>
 Return:
@@ -494,16 +484,16 @@ Return:
 </pre>
 
 ```php
-NanoTools::work( 'hash', 'difficulty' );
+NanoTools::getWork($hash, $difficulty);
 ```
 
-### work_validate()
+### validWork()
 > validate work
 <pre>
 Arguments:
-(hex_string) hash
-(hex_string) work
-(hex_string) difficulty
+(hex_string) $hash
+(hex_string) $work
+(hex_string) $difficulty
 </pre>
 <pre>
 Return:
@@ -511,5 +501,5 @@ Return:
 </pre>
 
 ```php
-NanoTools::work_validate( 'hash', 'work', 'difficulty' );
+NanoTools::validWork($hash, $work, $difficulty);
 ```
