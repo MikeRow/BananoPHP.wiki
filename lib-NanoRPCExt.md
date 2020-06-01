@@ -7,7 +7,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 ## Index
 
 [**Data type**](#data-type)
-- [**sort**](#sort)
+- [sort](#sort)
 
 [**Configuration**](#configuration)
 
