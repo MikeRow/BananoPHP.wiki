@@ -54,14 +54,14 @@ $nanoblocks = new php4nano\NanoBlocks($private_key);
 
 <pre>
 [
-    'type': 'state'
-    'account': account
-    'previous': block_id
-    'representative': account
-    'balance': raw amount
-    'link': link
-    'signature': signature
-    'work': work
+    'type'           => 'state'
+    'account'        => account
+    'previous'       => block_id
+    'representative' => account
+    'balance'        => raw amount
+    'link'           => link
+    'signature'      => signature
+    'work'           => work
 ]
 </pre>
 
@@ -81,7 +81,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->setPrev('block_id', [block]);
+$nanoblocks->setPrev($block_id, $block);
 ```
 
 ### autoPrev()
@@ -151,7 +151,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive($block_i', $amount);
+$nanoblocks->receive($block_id, $amount);
 ```
 ```php
 $nanoblocks->receive($block_id, $amount, $account);
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($account_id', $amount);
+$nanoblocks->send($account, $amount);
 ```
 ```php
-$nanoblocks->send($account_id', $amount', $account);
+$nanoblocks->send($account, $amount, $account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
