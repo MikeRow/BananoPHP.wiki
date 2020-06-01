@@ -138,7 +138,7 @@ Return:
         (string) source_account =>
         [
             'block'  => (hex_string) source_block_id
-            'amount' => (string)     sents_raws
+            'amount' => (string)     sent_amount
         ]
         ...
     ]
@@ -146,7 +146,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $to_send_raws, 'sort' => $sort]);
+$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $amount, 'sort' => $sort]);
 ```
 
 ### wallet_weight()
@@ -161,10 +161,10 @@ Arguments:
 <pre>
 Return:
 [
-    'weight'  => (string) overall wallet raw weight
+    'weight'  => (string) wallet_weight
     'weights' =>
     [
-        'account' => (string) in-wallet account raw weight
+        'account' => (string) wallet_account_weight
         ...
     ]
 ]
