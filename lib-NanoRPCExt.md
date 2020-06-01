@@ -83,20 +83,20 @@ $nanorpc->setAuth($username, $password);
 <pre>
 Arguments:
 [
-    wallet      => (hex_string) wallet
-    destination => (string)     account
-    sort        => (string)     asc/desc/list , default 'list'
+    'wallet'      => (hex_string) wallet
+    'destination' => (string)     account
+    'sort'        => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
 Return:
 [
-    balances =>
+    'balances' =>
     [
         (string) source account =>
         [
-            block  => (hex_string) source block
-            amount => (string)     sent raw amount
+            'block'  => (hex_string) source block
+            'amount' => (string)     sent raw amount
         ]
         ...
     ]
@@ -112,21 +112,21 @@ $nanorpc->wallet_wipe(['wallet' => $wallet, 'destination' => $account, 'sort' =>
 <pre>
 Arguments:
 [
-    wallet      => (hex_string) wallet
-    destination => (string)     account
-    amount      => (string)     raw amount
-    sort        => (string)     asc/desc/list , default 'list'
+    'wallet'      => (hex_string) wallet
+    'destination' => (string)     account
+    'amount'      => (string)     raw amount
+    'sort'        => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
 Return:
 [
-    balances =>
+    'balances' =>
     [
         (string) source account =>
         [
-            block  => (hex_string) source block
-            amount => (string)     sent raw amount
+            'block'  => (hex_string) source block
+            'amount' => (string)     sent raw amount
         ]
         ...
     ]
@@ -142,17 +142,17 @@ $nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' 
 <pre>
 Arguments:
 [
-    wallet => (hex_string) wallet
-    sort   => (string)     asc/desc/list , default 'list'
+    'wallet' => (hex_string) wallet
+    'sort'   => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
 Return:
 [
-    weight  => (string) overall wallet raw weight
-    weights =>
+    'weight'  => (string) overall wallet raw weight
+    'weights' =>
     [
-        account => (string) in-wallet account raw weight
+        'account' => (string) in-wallet account raw weight
         ...
     ]
 ]
