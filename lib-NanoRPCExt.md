@@ -9,8 +9,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [SSL_set()](#ssl_set)
-- [auth_set()](#auth_set)
+- [setSSL()](#setSSL)
+- [setAuth()](#setAuth)
 
 [**Usage**](#usage)
 
@@ -23,14 +23,14 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ## Configuration
 
-Include NanoRPCExtension.php
+Include NanoRPCExt.php
 
 ```php
-require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
+require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 ```
 
 ### __construct()
-> initialize NanoRPCExtension object
+> initialize NanoRPCExt object
 <pre>
 Arguments:
 (string)     hostname , default 'localhost'
@@ -39,10 +39,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\lib\NanoRPCExtension\NanoRPCExtension( 'hostname', 'port', 'url' );
+$nanorpc = new php4nano\NanoRPCExt('hostname', 'port', 'url');
 ```
 
-### SSL_set()
+### setSSL()
 > set SSL connection 
 <pre>
 Arguments:
@@ -50,14 +50,14 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->SSL_set();
+$nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->SSL_set( 'path/to/mycertificate.cert' );
+$nanorpc->setSSL('path/to/mycertificate.cert');
 ```
 
-### auth_set()
+### setAuth()
 > set authentication
 <pre>
 Arguments:
@@ -66,12 +66,11 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->auth_set( 'username' );
+$nanorpc->setAuth('username');
 ```
 ```php
-$nanorpc->auth_set( 'username', 'password' );
+$nanorpc->setAuth('username', 'password');
 ```
-
 <br/>
 
 ## Usage
@@ -80,21 +79,21 @@ $nanorpc->auth_set( 'username', 'password' );
 > https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#__call
 
 ### wallet_wipe()
-> send all funds from wallet_id to destination account_id
+> send all funds from wallet to destination account
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet_id
-    destination = (string)     account_id
+    wallet      = (hex_string) wallet
+    destination = (string)     account
     sort        = (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
 Return:
 [
-    balances =
+    balances =>
     [
-        account_id = (string) source account_id
+        (string) source account =>
         [
             block  = (hex_string) source block
             amount = (string)     sent raw amount
@@ -105,16 +104,16 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_wipe( ['wallet'=>'wallet_id','destination'=>'account_id','sort'=>'desc'] );
+$nanorpc->wallet_wipe(['wallet' => 'wallet', 'destination' => 'account', 'sort' => 'desc']);
 ```
 
 ### wallet_send()
-> send raw amount from wallet_id to destination account_id
+> send raw amount from wallet to destination account
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet_id
-    destination = (string)     account_id
+    wallet      = (hex_string) wallet
+    destination = (string)     account
     amount      = (string)     raw amount
     sort        = (string)     asc/desc/list , default 'list'
 ]
@@ -122,9 +121,9 @@ Arguments:
 <pre>
 Return:
 [
-    balances =
+    balances =>
     [
-        account_id = (string) source account
+        (string) source account =>
         [
             block  = (hex_string) source block
             amount = (string)     sent raw amount
@@ -135,15 +134,15 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send( ['wallet'=>'wallet_id','destination'=>'account_id','amount'=>'5000000000000000000000000','sort'=>'desc'] );
+$nanorpc->wallet_send(['wallet' => 'wallet', 'destination' => 'account', 'amount' => 'raw', 'sort' => 'desc']);
 ```
 
 ### wallet_weight()
-> return raw weight of wallet_id and of every its accounts
+> return raw weight of wallet and of every its accounts
 <pre>
 Arguments:
 [
-    wallet = (hex_string) wallet_id
+    wallet = (hex_string) wallet
     sort   = (string)     asc/desc/list , default 'list'
 ]
 </pre>
@@ -153,12 +152,12 @@ Return:
     weight = (string) overall wallet raw weight
     weights =
     [
-        account_id = (string) in-wallet account_id raw weight
+        account = (string) in-wallet account raw weight
         ...
     ]
 ]
 </pre>
 
 ```php
-$nanorpc->wallet_weight( ['wallet'=>'wallet_id','sort'=>'desc'] );
+$nanorpc->wallet_weight(['wallet' => 'wallet', 'sort' => 'desc']);
 ```
