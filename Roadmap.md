@@ -2,11 +2,11 @@
 
 - RPC 2.0
 
-  Support for lib and ncm (with Nano V22.0)
+  Support for lib and ncm
 
 - IPC
 
-  Support for lib and ncm (with Nano V22.0)
+  Support for lib and ncm
 
 - pipcm
 
