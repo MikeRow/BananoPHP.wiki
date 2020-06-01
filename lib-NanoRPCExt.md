@@ -33,9 +33,9 @@ require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 > initialize NanoRPCExt object
 <pre>
 Arguments:
-(string)     hostname , default 'localhost'
-(dec_string) port     , default '7076'
-(string)     url      , default null
+(string)     $hostname , default 'localhost'
+(dec_string) $port     , default '7076'
+(string)     $url      , default null
 </pre>
 
 ```php
@@ -46,7 +46,7 @@ $nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
 > set SSL connection 
 <pre>
 Arguments:
-(string) path to certificate , default null
+(string) $path_to_certificate , default null
 </pre>
 
 ```php
@@ -54,15 +54,15 @@ $nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->setSSL($path);
+$nanorpc->setSSL($path_to_certificate);
 ```
 
 ### setAuth()
 > set authentication
 <pre>
 Arguments:
-(string) username
-(string) password , default null
+(string) $username
+(string) $password , default null
 </pre>
 
 ```php
@@ -83,9 +83,9 @@ $nanorpc->setAuth($username, $password);
 <pre>
 Arguments:
 [
-    'wallet'      => (hex_string) wallet
-    'destination' => (string)     account
-    'sort'        => (string)     asc/desc/list , default 'list'
+    'wallet'      => (hex_string) $wallet
+    'destination' => (string)     $account
+    'sort'        => (string)     $sort: 'asc'/'desc' , default 'list'
 ]
 </pre>
 <pre>
