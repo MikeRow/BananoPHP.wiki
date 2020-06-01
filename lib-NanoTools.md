@@ -16,10 +16,10 @@ Class for performing node-independent Nano functions
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
-- [bin_arr2str()](#bin_arr2str)
-- [bin_str2arr()](#bin_str2arr)
-- [str_hex2dec()](#str_hex2dec)
-- [str_dec2hex()](#str_dec2hex)
+- [hex2dec()](#hex2dec)
+- [dec2hex()](#dec2hex)
+- [arr2bin()](#arr2bin)
+- [bin2arr()](#bin2arr)
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
@@ -27,17 +27,17 @@ Class for performing node-independent Nano functions
 - [public2account()](#public2account)
 - [private2public()](#private2public)
 - [keys()](#keys)
-- [BLAKE2_seed2keys()](#BLAKE2_seed2keys)
-- [BIP39_mnem2hex()](#BIP39_mnem2hex)
-- [BIP39_hex2mnem()](#BIP39_hex2mnem)
-- [BIP3944_mnem2seed()](#BIP3944_mnem2seed)
-- [BIP3944_seed2keys()](#BIP3944_seed2keys)
-- [block_id()](#block_id)
-- [sign()](#sign)
-- [sign_validate()](#sign_validate)
-- [difficulty_multiply()](#difficulty_multiply)
-- [work()](#work)
-- [work_validate()](#work_validate)
+- [seed2keys()](#seed2keys)
+- [mnem2hex()](#mnem2hex)
+- [hex2mnem()](#hex2mnem)
+- [mnem2mseed()](mnem2mseed)
+- [mseed2keys()](#mseed2keys)
+- [getBlockId()](#getBlockId)
+- [signMsg()](#signMsg)
+- [validSign()](#validSign)
+- [multDiff()](#multDiff)
+- [getWork()](#getWork)
+- [validWork()](#validWork)
 
 <br/>
 
@@ -59,25 +59,25 @@ Include NanoTools.php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 ```
 ```php
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 ```
 
 <br/>
 
 ## Usage
 
-### raw4
+### RAWS
 > Array containing raw value for each denomination
 <pre>
 Return:
-(string) raw value
+(string) raw
 </pre>
 
 ```php
-NanoTools::raw4['denomination'];
+NanoTools::RAWS[$denomination];
 ```
 
-### preamble
+### PREAMBLE
 > String representing 32 byte 0x06
 <pre>
 Return:
@@ -85,10 +85,10 @@ Return:
 </pre>
 
 ```php
-NanoTools::preamble;
+NanoTools::PREAMBLE;
 ```
 
-### empty32
+### EMPTY32
 > String representing 32 byte 0x00
 <pre>
 Return:
@@ -96,10 +96,10 @@ Return:
 </pre>
 
 ```php
-NanoTools::empty32;
+NanoTools::EMPTY32;
 ```
 
-### hardened
+### HARDENED
 > Integer representing 0x80000000
 <pre>
 Return:
@@ -107,7 +107,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hardened;
+NanoTools::HARDENED;
 ```
 
 ### bin_arr2str()
