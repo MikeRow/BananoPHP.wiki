@@ -6,13 +6,13 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 ## Index
 
-[**Configuration**](#configuration)
-
-- [__construct()](#__construct)
-
 [**Data type**](#data-type)
 
 - [block](#block)
+
+[**Configuration**](#configuration)
+
+- [__construct()](#__construct)
 
 [**Usage**](#usage)
 
@@ -23,6 +23,25 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 - [receive()](#receive)
 - [send()](#send)
 - [change()](#change)
+
+<br/>
+
+## Data type
+
+### block
+
+<pre>
+[
+    'type'           => 'state'
+    'account'        => $account
+    'previous'       => $block_id
+    'representative' => $account
+    'balance'        => $raw amount
+    'link'           => $link
+    'signature'      => $signature
+    'work'           => $work
+]
+</pre>
 
 <br/>
 
@@ -45,25 +64,6 @@ Arguments:
 ```php
 $nanoblocks = new php4nano\NanoBlocks($owner_private_key);
 ```
-
-<br/>
-
-## Data type
-
-### block
-
-<pre>
-[
-    'type'           => 'state'
-    'account'        => $account
-    'previous'       => $block_id
-    'representative' => $account
-    'balance'        => $raw amount
-    'link'           => $link
-    'signature'      => $signature
-    'work'           => $work
-]
-</pre>
 
 <br/>
 
