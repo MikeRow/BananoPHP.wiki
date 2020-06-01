@@ -32,7 +32,7 @@ Arguments:
 </pre>
 
 ```php
-$nanocli = new php4nano\NanoCLI('path/to/nano_node');
+$nanocli = new php4nano\NanoCLI($path);
 ```
 
 <br/>
@@ -51,7 +51,7 @@ Return:
 </pre>
 	
 ```php
-$nanocli->account_key(['account' => 'account']);
+$nanocli->account_key(['account' => $path]);
 ```
 
 The return response is an `array`, in which each element represents a row of the output, and stored in 
