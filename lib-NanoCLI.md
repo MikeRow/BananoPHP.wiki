@@ -63,3 +63,5 @@ The return raw `response` is a `string` and stored in
 ```php
 $this->responseRaw
 ```
+
+The return is `null` if there is no ouput or an error occurs
