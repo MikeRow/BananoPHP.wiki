@@ -8,18 +8,18 @@
 
 ### What is lib?
 
-Library containing classes for interfacing to the Nano node or for performing functions related to the Nano environment without directly using the node
+Library containing classes for interfacing to the Nano node or for performing functions related to the Nano environment without directly using the node.
 
 ### What is ncm?
 
-Node CLI manager, fully manage a Nano node via command line interface<br/>
-It simplifies node maintenance and management with a easy designed interface
+Node CLI manager, fully manage a Nano node via command line interface.<br/>
+It simplifies node maintenance and management with a easy designed interface.
 
 ### What is nco?
 
-Nodes CLI observer, monitor multiple Nano nodes via command line interface<br/>
-It simplifies multiple nodes monitoring by providing real-time information
+Nodes CLI observer, monitor multiple Nano nodes via command line interface.<br/>
+It simplifies multiple nodes monitoring by providing real-time information.
 
 ### What is tutorial?
 
-Collection of guides to facilitate the integration of Nano in PHP
+Collection of guides to facilitate the integration of Nano in PHP.
