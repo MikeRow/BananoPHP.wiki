@@ -126,7 +126,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(dec_string) dec_string
+(dec_string) dec string
 </pre>
 ```php
 NanoTools::hex2dec($hex_string);
@@ -140,7 +140,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) hex_string
+(hex_string) hex string
 </pre>
 ```php
 NanoTools::dec2hex($dec_string);
@@ -150,15 +150,11 @@ NanoTools::dec2hex($dec_string);
 > convert integer array to binary string
 <pre>
 Arguments:
-$int_array =
-[
-    0-255
-    ...
-]
+(int_array) $int_array
 </pre>
 <pre>
 Return:
-(bin_string) bin_string
+(bin_string) bin string
 </pre>
 ```php
 NanoTools::arr2bin($int_array);
@@ -172,10 +168,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-[
-    0-255
-    ...
-]
+(int_array) int array
 </pre>
 ```php
 NanoTools::bin2arr($bin_string);
@@ -190,7 +183,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) raw_amount
+(string) raw amount
 </pre>
 
 ```php
@@ -206,7 +199,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination_amount
+(string) denomination amount
 </pre>
 
 ```php
@@ -223,7 +216,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination_amount
+(string) denomination amount
 </pre>
 
 ```php
@@ -242,7 +235,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account_id / public_key or true if valid
+(bool/hex_string) false if invalid account / public_key or true if valid
 </pre>
 
 ```php
