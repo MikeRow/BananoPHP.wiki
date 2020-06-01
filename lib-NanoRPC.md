@@ -9,8 +9,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [SSL_set()](#ssl_set)
-- [auth_set()](#auth_set)
+- [setSSL()](#setSSL)
+- [setAuth()](#setAuth)
 
 [**Usage**](#usage)
 
@@ -36,10 +36,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\lib\NanoRPC\NanoRPC( 'hostname', 'port', 'url' );
+$nanorpc = new php4nano\NanoRPC('hostname', 'port', 'url');
 ```
 
-### SSL_set()
+### setSSL()
 > set SSL connection 
 <pre>
 Arguments:
@@ -47,14 +47,14 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->SSL_set();
+$nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->SSL_set( 'path/to/mycertificate.cert' );
+$nanorpc->setSSL('path/to/mycertificate.cert');
 ```
 
-### auth_set()
+### setAuth()
 > set authentication
 <pre>
 Arguments:
@@ -63,10 +63,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->auth_set( 'username' );
+$nanorpc->setAuth('username');
 ```
 ```php
-$nanorpc->auth_set( 'username', 'password' );
+$nanorpc->setAuth('username', 'password');
 ```
 		
 <br/>
@@ -85,7 +85,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->account_balance( ['account'=>'account_id'] );
+$nanorpc->account_balance( ['account'=>'account'] );
 ```
 
 The return response is an `array` and stored in 
