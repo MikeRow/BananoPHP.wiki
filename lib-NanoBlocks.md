@@ -71,6 +71,7 @@ $nanoblocks = new php4nano\NanoBlocks('private_key');
 
 ### setPrev()
 > Set previous block
+
 > ⚠️ Previous block informations are required in order to build next block
 
 <pre>
@@ -85,6 +86,7 @@ $nanoblocks->setPrev('block_id', [block]);
 
 ### autoPrev()
 > Automatically set previous block using the last built
+
 > ℹ️ This setting is false by default
 
 <pre>
@@ -116,15 +118,15 @@ $nanoblocks->work_set('work');
 Arguments:
 (hex_string) pairing block_id
 (string)     received raw amount
-(string)     representative account_id
+(string)     representative account
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block
 </pre>
 
 ```php
-$nanoblocks->open('block_id', 'amount', 'account_id');
+$nanoblocks->open('block_id', 'amount', 'account');
 ```
 The `block_id` (hash) is a `string` and stored in 
 ```php
@@ -141,18 +143,18 @@ $this->block
 Arguments:
 (hex_string) pairing block_id
 (string)     received raw amount
-(string)     representative account_id , default null: prev_set() one used
+(string)     representative account , default null: prev_set() one used
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block
 </pre>
 
 ```php
 $nanoblocks->receive('block_id', 'amount');
 ```
 ```php
-$nanoblocks->receive('block_id', 'amount', 'account_id');
+$nanoblocks->receive('block_id', 'amount', 'account');
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -167,20 +169,20 @@ $this->block
 > Build send block
 <pre>
 Arguments:
-(string) destination account_id
+(string) destination account
 (string) sent raw amount
-(string) representative account_id , default null: setPrev() one used
+(string) representative account , default null: setPrev() one used
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block
 </pre>
 
 ```php
 $nanoblocks->send('account_id', 'amount');
 ```
 ```php
-$nanoblocks->send('account_id', 'amount', 'account_id');
+$nanoblocks->send('account_id', 'amount', 'account');
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -195,15 +197,15 @@ $this->block
 > Build change block
 <pre>
 Arguments:
-(string) representative account_id
+(string) representative account
 </pre>
 <pre>
 Return:
-(array) block_content
+(array) block
 </pre>
 
 ```php
-$nanoblocks->change('account_id');
+$nanoblocks->change('account');
 ```
 The `block_id` is a `string` and stored in 
 ```php
