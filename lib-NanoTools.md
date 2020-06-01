@@ -147,97 +147,98 @@ NanoTools::dec2hex($dec_string);
 ```
 
 ### arr2bin()
-> convert binary array to binary string
+> convert integer array to binary string
 <pre>
 Arguments:
+$int_array =
 [
-    (int) 0-255
+    0-255
     ...
 ]
 </pre>
 <pre>
 Return:
-(bin_string) string
+(bin_string) bin_string
 </pre>
 ```php
-NanoTools::bin_arr2str( [0-255,...] );
+NanoTools::arr2bin($int_array);
 ```
 
-### bin_str2arr()
-> convert binary string to binary array
+### bin2arr()
+> convert binary string to integer array
 <pre>
 Arguments:
-(bin_string) string
+(bin_string) $bin_string
 </pre>
 <pre>
 Return:
 [
-    (int) 0-255
+    0-255
     ...
 ]
 </pre>
 ```php
-NanoTools::bin_str2arr( 'string' );
+NanoTools::bin2arr($bin_string);
 ```
 
 ### den2raw()
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-(float/string) amount
-(string)       denomination
+(float/string) $denomination_amount
+(string)       $denomination
 </pre>
 <pre>
 Return:
-(string) raw amount
+(string) raw_amount
 </pre>
 
 ```php
-NanoTools::den2raw( 'amount', 'denomination' );
+NanoTools::den2raw($denomination_amount, $denomination);
 ```
 
 ### raw2den()
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string) amount
-(string) denomination
+(string) $raw_amount
+(string) $denomination
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(string) denomination_amount
 </pre>
 
 ```php
-NanoTools::raw2den( 'amount', 'denomination' );
+NanoTools::raw2den($raw_amount, $denomination);
 ```
 
 ### den2den()
 > convert amount from a denomination to another
 <pre>
 Arguments:
-(float/string) amount
-(string)       denomination_from
-(string)       denomination_to
+(float/string) $denomination_amount
+(string)       $denomination_from
+(string)       $denomination_to
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(string) denomination_amount
 </pre>
 
 ```php
-NanoTools::den2den( 'amount', 'denomination_from', 'denomination_to' );
+NanoTools::den2den($denomination_amount, $denomination_from, $denomination_to);
 ```
 
 ### account2public()
-> get public_key from account_id / validate account_id
+> get public_key from account / validate account
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
-|---|
+> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+
 <pre>
 Arguments:
-(string) account_id
-(bool)   get_public_key , default true
+(string) $account
+(bool)   $get_public_key , default true
 </pre>
 <pre>
 Return:
@@ -245,11 +246,11 @@ Return:
 </pre>
 
 ```php
-NanoTools::account2public( 'account_id' );
+NanoTools::account2public($account_id);
 ```
 Get `true` if valid `account_id`
 ```php
-NanoTools::account2public( 'account_id', false );
+NanoTools::account2public($account_id, false);
 ```
 
 ### public2account()
