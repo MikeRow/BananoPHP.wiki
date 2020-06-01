@@ -97,7 +97,7 @@ Arguments:
 [
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $account
-    'sort'        => (string)     $sort: 'asc'/'desc' , default 'list'
+    'sort'        => (sort)       $sort    , default 'list'
 ]
 </pre>
 <pre>
@@ -105,10 +105,10 @@ Return:
 [
     'balances' =>
     [
-        (string) source account =>
+        (string) source_account =>
         [
-            'block'  => (hex_string) source block
-            'amount' => (string)     sent raw amount
+            'block'  => (hex_string) source_block_id
+            'amount' => (string)     sent_raws
         ]
         ...
     ]
@@ -124,10 +124,10 @@ $nanorpc->wallet_wipe(['wallet' => $wallet, 'destination' => $account, 'sort' =>
 <pre>
 Arguments:
 [
-    'wallet'      => (hex_string) wallet
-    'destination' => (string)     account
-    'amount'      => (string)     raw amount
-    'sort'        => (string)     asc/desc/list , default 'list'
+    'wallet'      => (hex_string) $wallet
+    'destination' => (string)     $account
+    'amount'      => (string)     $to_send_raws
+    'sort'        => (sort)       $sort         , default 'list'
 ]
 </pre>
 <pre>
@@ -135,10 +135,10 @@ Return:
 [
     'balances' =>
     [
-        (string) source account =>
+        (string) source_account =>
         [
-            'block'  => (hex_string) source block
-            'amount' => (string)     sent raw amount
+            'block'  => (hex_string) source_block_id
+            'amount' => (string)     sents_raws
         ]
         ...
     ]
@@ -146,7 +146,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $amount, 'sort' => $sort]);
+$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $to_send_raws, 'sort' => $sort]);
 ```
 
 ### wallet_weight()
@@ -154,8 +154,8 @@ $nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' 
 <pre>
 Arguments:
 [
-    'wallet' => (hex_string) wallet
-    'sort'   => (string)     asc/desc/list , default 'list'
+    'wallet' => (hex_string) $wallet
+    'sort'   => (sort)       $sort   , default 'list'
 ]
 </pre>
 <pre>
