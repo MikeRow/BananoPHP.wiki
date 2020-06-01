@@ -14,7 +14,7 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 - [block](#block)
 
-[**Methods**](#methods)
+[**Usage**](#usage)
 
 - [setPrev()](#setPrev)
 - [autoPrev()](#autoPrev)
@@ -37,8 +37,13 @@ require_once 'path/to/php4nano/lib/NanoBlocks.php';
 ### __construct()
 > initialize NanoBlocks object
 
+<pre>
+Arguments:
+(hex_string) owner private_key
+</pre>
+
 ```php
-$nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
+$nanoblocks = new php4nano\NanoBlocks('private_key');
 ```
 
 <br/>
@@ -54,7 +59,7 @@ $nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
     'previous': block_id
     'representative': account
     'balance': raw amount
-    'link': block_id / account
+    'link': link
     'signature': signature
     'work': work
 ]
@@ -62,24 +67,33 @@ $nanoblocks = new php4nano\NanoBlocks( hex_string $private_key ) : null
 
 <br/>
 
-## Methods
+## Usage
 
 ### setPrev()
 > Set previous block
-
 > ⚠️ Previous block informations are required in order to build next block
 
+<pre>
+Arguments:
+(hex_string) block_id
+(array)      block
+</pre>
+
 ```php
-prev_set ( hex_string $block_id, array $block ) : null
+$nanoblocks->setPrev('block_id', [block]);
 ```
 
 ### autoPrev()
 > Automatically set previous block using the last built
-
 > ℹ️ This setting is false by default
 
+<pre>
+Arguments:
+(bool) auto
+</pre>
+
 ```php
-autoPrev( bool $auto ) : null
+$nanoblocks->autoPrev( 'auto' );
 ```
 
 ### setWork()
@@ -93,7 +107,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->work_set( 'work' );
+$nanoblocks->work_set('work');
 ```
 
 ### open()
@@ -110,7 +124,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open( 'block_id', 'amount', 'account_id' );
+$nanoblocks->open('block_id', 'amount', 'account_id');
 ```
 The `block_id` (hash) is a `string` and stored in 
 ```php
@@ -135,16 +149,16 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive( 'block_id', 'amount' );
+$nanoblocks->receive('block_id', 'amount');
 ```
 ```php
-$nanoblocks->receive( 'block_id', 'amount', 'account_id' );
+$nanoblocks->receive('block_id', 'amount', 'account_id');
 ```
-The `block_id` (hash) is a `string` and stored in 
+The `block_id` is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an `array` and stored in 
+The return `block` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -155,7 +169,7 @@ $this->block
 Arguments:
 (string) destination account_id
 (string) sent raw amount
-(string) representative account_id , default null: prev_set() one used
+(string) representative account_id , default null: setPrev() one used
 </pre>
 <pre>
 Return:
@@ -163,16 +177,16 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send( 'account_id', 'amount' );
+$nanoblocks->send('account_id', 'amount');
 ```
 ```php
-$nanoblocks->send( 'account_id', 'amount', 'account_id' );
+$nanoblocks->send('account_id', 'amount', 'account_id');
 ```
-The `block_id` (hash) is a `string` and stored in 
+The `block_id` is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an `array` and stored in 
+The return `block` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -189,13 +203,13 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change( 'account_id' );
+$nanoblocks->change('account_id');
 ```
-The `block_id` (hash) is a `string` and stored in 
+The `block_id` is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an `array` and stored in 
+The return `block` is an `array` and stored in 
 ```php
 $this->block
 ```
