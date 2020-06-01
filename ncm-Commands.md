@@ -50,25 +50,25 @@ Amount, balance, weight, etc. input is given in 4 different ways
 - default Nano denomination in `config.json`
 
 ```
-ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5
+ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag id=uniqid amount=5
 ```
 
 - in-line Nano denomination
 
 ```
-ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-knano
+ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag id=uniqid amount=5-knano
 ```
 
 - raw Nano amount
 
 ```
-ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-raw
+ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag id=uniqid amount=5-raw
 ```
 
 - in ticker value, if ticker is enabled in config.json
 
 ```
-ncm send wallet=id/tag source=id/tag destination=id/tag id=uniqid amount=5-USD
+ncm send wallet=wallet_id/tag source=account_id/tag destination=account_id/tag id=uniqid amount=5-USD
 ```
 
 <br/>
