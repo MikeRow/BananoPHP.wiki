@@ -43,7 +43,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks = new php4nano\NanoBlocks('private_key');
+$nanoblocks = new php4nano\NanoBlocks($private_key);
 ```
 
 <br/>
@@ -95,7 +95,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->autoPrev( 'auto' );
+$nanoblocks->autoPrev($auto);
 ```
 
 ### setWork()
@@ -109,7 +109,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->work_set('work');
+$nanoblocks->work_set($work);
 ```
 
 ### open()
@@ -126,13 +126,13 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open('block_id', 'amount', 'account');
+$nanoblocks->open($block_id, $amount, $account);
 ```
 The `block_id` (hash) is a `string` and stored in 
 ```php
 $this->hash
 ```
-The return `block_content` is an `array` and stored in 
+The return `block` is an `array` and stored in 
 ```php
 $this->block
 ```
@@ -151,10 +151,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive('block_id', 'amount');
+$nanoblocks->receive($block_i', $amount);
 ```
 ```php
-$nanoblocks->receive('block_id', 'amount', 'account');
+$nanoblocks->receive($block_id, $amount, $account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send('account_id', 'amount');
+$nanoblocks->send($account_id', $amount);
 ```
 ```php
-$nanoblocks->send('account_id', 'amount', 'account');
+$nanoblocks->send($account_id', $amount', $account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -205,7 +205,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change('account');
+$nanoblocks->change($account');
 ```
 The `block_id` is a `string` and stored in 
 ```php
