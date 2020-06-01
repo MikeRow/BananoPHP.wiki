@@ -249,8 +249,8 @@ NanoTools::account2public($account_id, false);
 ### public2account()
 > get account from public_key
 
-| ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances |
-|---|
+> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+
 <pre>
 Arguments:
 (hex_string) $public_key
