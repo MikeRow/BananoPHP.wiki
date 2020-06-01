@@ -27,9 +27,9 @@ Read [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) documentati
 ```php
 require_once 'path/to/php4nano/lib/NanoRPC.php';
 
-$pippin = new php4nano\NanoRPC('pippin_hostname', 'pippin_port');
+$pippin = new php4nano\NanoRPC($pippin_hostname, $pippin_port);
 
-print_r($pippin->account_balance(['account' => 'account_id']));
+print_r($pippin->account_balance(['account' => $account_id]));
 ```
 
 ### NanoRPCExtension
@@ -39,7 +39,7 @@ Read [NanoRPCExtension](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExte
 ```php
 require_once 'path/to/php4nano/lib/NanoRPCExtension.php';
 
-$pippin = new php4nano\NanoRPCExt('pippin_hostname', 'pippin_port');
+$pippin = new php4nano\NanoRPCExt($pippin_hostname, $pippin_port);
 
-print_r($pippin->wallet_weight(['wallet' => 'wallet_id']));
+print_r($pippin->wallet_weight(['wallet' => $wallet_id]));
 ```
