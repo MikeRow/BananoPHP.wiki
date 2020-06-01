@@ -72,7 +72,7 @@ $nanoblocks = new php4nano\NanoBlocks($owner_private_key);
 ### setPrev()
 > Set previous block
 
-> ⚠️ Previous block informations are required in order to build all type of blocks, except open one
+> ⚠️ Previous block informations are required in order to build all block types, except for the open type
 
 <pre>
 Arguments:
