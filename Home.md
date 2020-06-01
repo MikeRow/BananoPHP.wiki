@@ -8,7 +8,7 @@
 
 ### What is lib?
 
-Library containing classes for interfacing to the Nano node or for performing functions related to the Nano environment without directly using the node.
+Library containing classes for interfacing to Nano node or for performing functions related to the Nano environment.
 
 ### What is ncm?
 
