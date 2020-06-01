@@ -85,7 +85,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->account_balance( ['account'=>'account'] );
+$nanorpc->account_balance(['account' => 'account' );
 ```
 
 The return response is an `array` and stored in 
