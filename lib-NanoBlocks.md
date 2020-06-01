@@ -33,13 +33,13 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 <pre>
 [
     'type'           => 'state'
-    'account'        => $account
-    'previous'       => $block_id
-    'representative' => $account
-    'balance'        => $raw amount
-    'link'           => $link
-    'signature'      => $signature
-    'work'           => $work
+    'account'        => (string)
+    'previous'       => (hex_string)
+    'representative' => (string)
+    'balance'        => (string)
+    'link'           => (string)
+    'signature'      => (hex_string)
+    'work'           => (hex_string)
 ]
 </pre>
 
