@@ -39,7 +39,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPCExt('hostname', 'port', 'url');
+$nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
 ```
 
 ### setSSL()
@@ -54,7 +54,7 @@ $nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc->setSSL('path/to/mycertificate.cert');
+$nanorpc->setSSL($path);
 ```
 
 ### setAuth()
@@ -66,10 +66,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setAuth('username');
+$nanorpc->setAuth($username);
 ```
 ```php
-$nanorpc->setAuth('username', 'password');
+$nanorpc->setAuth($username, $password);
 ```
 <br/>
 
@@ -83,9 +83,9 @@ $nanorpc->setAuth('username', 'password');
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet
-    destination = (string)     account
-    sort        = (string)     asc/desc/list , default 'list'
+    wallet      => (hex_string) wallet
+    destination => (string)     account
+    sort        => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
@@ -95,8 +95,8 @@ Return:
     [
         (string) source account =>
         [
-            block  = (hex_string) source block
-            amount = (string)     sent raw amount
+            block  => (hex_string) source block
+            amount => (string)     sent raw amount
         ]
         ...
     ]
@@ -104,7 +104,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_wipe(['wallet' => 'wallet', 'destination' => 'account', 'sort' => 'desc']);
+$nanorpc->wallet_wipe(['wallet' => $wallet, 'destination' => $account, 'sort' => $sort]);
 ```
 
 ### wallet_send()
@@ -112,10 +112,10 @@ $nanorpc->wallet_wipe(['wallet' => 'wallet', 'destination' => 'account', 'sort' 
 <pre>
 Arguments:
 [
-    wallet      = (hex_string) wallet
-    destination = (string)     account
-    amount      = (string)     raw amount
-    sort        = (string)     asc/desc/list , default 'list'
+    wallet      => (hex_string) wallet
+    destination => (string)     account
+    amount      => (string)     raw amount
+    sort        => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
@@ -125,8 +125,8 @@ Return:
     [
         (string) source account =>
         [
-            block  = (hex_string) source block
-            amount = (string)     sent raw amount
+            block  => (hex_string) source block
+            amount => (string)     sent raw amount
         ]
         ...
     ]
@@ -134,7 +134,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet' => 'wallet', 'destination' => 'account', 'amount' => 'raw', 'sort' => 'desc']);
+$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $amount, 'sort' => $sort]);
 ```
 
 ### wallet_weight()
@@ -142,22 +142,22 @@ $nanorpc->wallet_send(['wallet' => 'wallet', 'destination' => 'account', 'amount
 <pre>
 Arguments:
 [
-    wallet = (hex_string) wallet
-    sort   = (string)     asc/desc/list , default 'list'
+    wallet => (hex_string) wallet
+    sort   => (string)     asc/desc/list , default 'list'
 ]
 </pre>
 <pre>
 Return:
 [
-    weight = (string) overall wallet raw weight
-    weights =
+    weight  => (string) overall wallet raw weight
+    weights =>
     [
-        account = (string) in-wallet account raw weight
+        account => (string) in-wallet account raw weight
         ...
     ]
 ]
 </pre>
 
 ```php
-$nanorpc->wallet_weight(['wallet' => 'wallet', 'sort' => 'desc']);
+$nanorpc->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ```
