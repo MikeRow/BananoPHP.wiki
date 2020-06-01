@@ -39,11 +39,11 @@ require_once 'path/to/php4nano/lib/NanoBlocks.php';
 
 <pre>
 Arguments:
-(hex_string) owner private_key
+(hex_string) $owner_private_key
 </pre>
 
 ```php
-$nanoblocks = new php4nano\NanoBlocks($private_key);
+$nanoblocks = new php4nano\NanoBlocks($owner_private_key);
 ```
 
 <br/>
@@ -55,13 +55,13 @@ $nanoblocks = new php4nano\NanoBlocks($private_key);
 <pre>
 [
     'type'           => 'state'
-    'account'        => account
-    'previous'       => block_id
-    'representative' => account
-    'balance'        => raw amount
-    'link'           => link
-    'signature'      => signature
-    'work'           => work
+    'account'        => $account
+    'previous'       => $block_id
+    'representative' => $account
+    'balance'        => $raw amount
+    'link'           => $link
+    'signature'      => $signature
+    'work'           => $work
 ]
 </pre>
 
@@ -76,8 +76,8 @@ $nanoblocks = new php4nano\NanoBlocks($private_key);
 
 <pre>
 Arguments:
-(hex_string) block_id
-(array)      block
+(hex_string) $block_id
+(array)      $block
 </pre>
 
 ```php
@@ -91,7 +91,7 @@ $nanoblocks->setPrev($block_id, $block);
 
 <pre>
 Arguments:
-(bool) auto
+(bool) $auto
 </pre>
 
 ```php
@@ -105,7 +105,7 @@ $nanoblocks->autoPrev($auto);
 
 <pre>
 Arguments:
-(hex_string) work
+(hex_string) $work
 </pre>
 
 ```php
@@ -116,9 +116,9 @@ $nanoblocks->work_set($work);
 > Build open block
 <pre>
 Arguments:
-(hex_string) pairing block_id
-(string)     received raw amount
-(string)     representative account
+(hex_string) $pairing_block_id
+(string)     $received_raw
+(string)     $representative_account
 </pre>
 <pre>
 Return:
@@ -126,7 +126,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open($block_id, $amount, $account);
+$nanoblocks->open($pairing_block_id, $received_raw, $representative_account);
 ```
 The `block_id` (hash) is a `string` and stored in 
 ```php
@@ -141,9 +141,9 @@ $this->block
 > Build receive block
 <pre>
 Arguments:
-(hex_string) pairing block_id
-(string)     received raw amount
-(string)     representative account , default null: prev_set() one used
+(hex_string) $pairing_block_id
+(string)     $received_raw
+(string)     $representative_account , default null: prev_set() one used
 </pre>
 <pre>
 Return:
@@ -151,10 +151,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive($block_id, $amount);
+$nanoblocks->receive($pairing_block_id, $received_raw);
 ```
 ```php
-$nanoblocks->receive($block_id, $amount, $account);
+$nanoblocks->receive($pairing_block_id, $received_raw, $representative_account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -169,9 +169,9 @@ $this->block
 > Build send block
 <pre>
 Arguments:
-(string) destination account
-(string) sent raw amount
-(string) representative account , default null: setPrev() one used
+(string) $destination_account
+(string) $sent_raw
+(string) $representative_account , default null: setPrev() one used
 </pre>
 <pre>
 Return:
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($account, $amount);
+$nanoblocks->send($destination_account, $sent_raw);
 ```
 ```php
-$nanoblocks->send($account, $amount, $account);
+$nanoblocks->send($destination_account, $sent_raw, $representative_account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
@@ -197,7 +197,7 @@ $this->block
 > Build change block
 <pre>
 Arguments:
-(string) representative account
+(string) $representative_account
 </pre>
 <pre>
 Return:
@@ -205,7 +205,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change($account);
+$nanoblocks->change($representative_account);
 ```
 The `block_id` is a `string` and stored in 
 ```php
