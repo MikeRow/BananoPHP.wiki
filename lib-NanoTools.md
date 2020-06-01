@@ -89,7 +89,7 @@ NanoTools::RAWS;
 > String representing 32 byte 0x06
 <pre>
 Return:
-(hex_string) 63 zeros + 6
+'0000000000000000000000000000000000000000000000000000000000000006'
 </pre>
 
 ```php
@@ -100,7 +100,7 @@ NanoTools::PREAMBLE;
 > String representing 32 byte 0x00
 <pre>
 Return:
-(hex_string) 64 zeros
+'0000000000000000000000000000000000000000000000000000000000000000'
 </pre>
 
 ```php
@@ -111,7 +111,7 @@ NanoTools::EMPTY32;
 > Integer representing 0x80000000
 <pre>
 Return:
-(int) 0x80000000
+0x80000000
 </pre>
 
 ```php
