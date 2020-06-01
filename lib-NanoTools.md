@@ -12,11 +12,10 @@ Class for performing node-independent Nano functions
 
 [**Usage**](#usage)
 
-- [Data type: denomination](#data-type-denomination)
-- [raw4](#raw4)
-- [preamble](#preamble)
-- [empty32](#empty32)
-- [hardened](#hardened)
+- [RAWS](#RAWS)
+- [PREAMBLE](#PREAMBLE)
+- [EMPTY32](#EMPTY32)
+- [HARDENED](#HARDENED)
 - [bin_arr2str()](#bin_arr2str)
 - [bin_str2arr()](#bin_str2arr)
 - [str_hex2dec()](#str_hex2dec)
