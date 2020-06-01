@@ -76,12 +76,12 @@ $nanoblocks = new php4nano\NanoBlocks($owner_private_key);
 
 <pre>
 Arguments:
-(hex_string) $block_id
-(array)      $block
+(hex_string) $previous_block_id
+(block)      $previous_block
 </pre>
 
 ```php
-$nanoblocks->setPrev($block_id, $block);
+$nanoblocks->setPrev($previous_block_id, $previous_block);
 ```
 
 ### autoPrev()
@@ -101,7 +101,7 @@ $nanoblocks->autoPrev($auto);
 ### setWork()
 > Set block work
 
-> ℹ️ Work can be also added later by editing the returned block_content
+> ℹ️ Work can be also added later by editing the returned block
 
 <pre>
 Arguments:
@@ -109,7 +109,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->work_set($work);
+$nanoblocks->setWork($work);
 ```
 
 ### open()
@@ -122,17 +122,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(block) built block
 </pre>
 
 ```php
 $nanoblocks->open($pairing_block_id, $received_raw, $representative_account);
 ```
-The built `blockId` is a `string` and stored in 
+The return `block` ID is stored in 
 ```php
 $this->blockId
 ```
-The return `block` is an `array` and stored in 
+The return `block` is stored in 
 ```php
 $this->block
 ```
@@ -142,25 +142,25 @@ $this->block
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
-(string)     $received_raw
+(string)     $received_raws
 (string)     $representative_account , default null: prev_set() one used
 </pre>
 <pre>
 Return:
-(array) block
+(block) built block
 </pre>
 
 ```php
-$nanoblocks->receive($pairing_block_id, $received_raw);
+$nanoblocks->receive($pairing_block_id, $received_raws);
 ```
 ```php
 $nanoblocks->receive($pairing_block_id, $received_raw, $representative_account);
 ```
-The built `blockId` is a `string` and stored in 
+The return `block` ID is stored in 
 ```php
 $this->blockId
 ```
-The return `block` is an `array` and stored in 
+The return `block` is stored in 
 ```php
 $this->block
 ```
@@ -170,25 +170,25 @@ $this->block
 <pre>
 Arguments:
 (string) $destination_account
-(string) $sent_raw
+(string) $sent_raws
 (string) $representative_account , default null: setPrev() one used
 </pre>
 <pre>
 Return:
-(array) block
+(block) built block
 </pre>
 
 ```php
-$nanoblocks->send($destination_account, $sent_raw);
+$nanoblocks->send($destination_account, $sent_raws);
 ```
 ```php
-$nanoblocks->send($destination_account, $sent_raw, $representative_account);
+$nanoblocks->send($destination_account, $sent_raws, $representative_account);
 ```
-The built `blockId` is a `string` and stored in 
+The return `block` ID is stored in 
 ```php
 $this->blockId
 ```
-The return `block` is an `array` and stored in 
+The return `block` is stored in 
 ```php
 $this->block
 ```
@@ -201,17 +201,17 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) block
+(block) built block
 </pre>
 
 ```php
 $nanoblocks->change($representative_account);
 ```
-The built `blockId` is a `string` and stored in 
+The return `block` ID is stored in 
 ```php
 $this->blockId
 ```
-The return `block` is an `array` and stored in 
+The return `block` is stored in 
 ```php
 $this->block
 ```
