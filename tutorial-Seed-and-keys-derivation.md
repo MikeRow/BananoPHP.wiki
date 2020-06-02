@@ -30,9 +30,9 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 use php4nano\lib\NanoTools\NanoTools as NanoTools;
 
 $keys = NanoTools::keys(); // Get random keypair
-$seed = $keys[0]; // Get seed (private key is a seed)
+$seed = $keys[0]; // Get seed, private_key can be used as seed
 
-$account0 = NanoTools::BLAKE2_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
+$account0 = NanoTools::seed2keys($seed, 0, true); // Get first account private_key, public_key, account
 ```
 
 ### Natrium: hexadecimal to mnemonic seed
@@ -40,11 +40,11 @@ $account0 = NanoTools::BLAKE2_seed2keys( $seed, 0, true ); // Get first account 
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 
-$hex = 'seed'; // 32 byte hexadecimal
+$hex = ''; // 32 byte hexadecimal
 
-$mnemonic = NanoTools::BIP39_hex2mnem( $hex ); // Get mnemonic seed
+$mnemonic = NanoTools::hex2mnem($hex); // Get 24 mnemonic words
 ```
 
 ### Natrium: mnemonic to hexadecimal seed
@@ -52,11 +52,11 @@ $mnemonic = NanoTools::BIP39_hex2mnem( $hex ); // Get mnemonic seed
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 
-$mnem = ['word1','word2',...]; // 24 words
+$mnem = []; // 24 mnemonic words
 
-$seed = NanoTools::BIP39_mnem2hex( $mnem ); // Get hexadecimal seed
+$seed = NanoTools::mnem2hex($mnem); // Get hexadecimal seed
 ```
 
 ### Ledger / Magnum: seed and keys
@@ -64,13 +64,13 @@ $seed = NanoTools::BIP39_mnem2hex( $mnem ); // Get hexadecimal seed
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 
 $keys    = NanoTools::keys(); // Get random keypair
 $entropy = $keys[0]; // Get 32 byte entropy
 
-$mnem = NanoTools::BIP39_hex2mnem( $entropy ); // Get 24 words
-$seed = NanoTools::BIP3944_mnem2seed( $mnem, '' ); // Get master seed using a blank passhprase
+$mnem = NanoTools::hex2mnem($entropy); // Get 24 mnemonic words
+$seed = NanoTools::mnem2mseed($mnem, ''); // Get master seed using a blank passhprase
 
-$account0 = NanoTools::BIP3944_seed2keys( $seed, 0, true ); // Get first account private_key, public_key, account_id
+$account0 = NanoTools::mseed2keys( $seed, 0, true ); // Get first account private_key, public_key, account
 ```
