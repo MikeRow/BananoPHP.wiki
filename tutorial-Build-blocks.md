@@ -14,7 +14,7 @@ Detailed information about Nano blocks at https://docs.nano.org/integration-guid
 - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
-### Open
+### Shared header
 
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
@@ -27,7 +27,11 @@ use php4nano\NanoTools as NanoTools;
 $private_key      = ''; // Owner account secret key
 $public_key       = ''; // Owner account public key
 $account          = ''; // Owner account
+```
 
+### Open
+
+```php
 // Block data
 $difficulty       = 'ffffffc000000000'; // Open difficulty
 $pairing_block_id = ''; // Pairing block_id
