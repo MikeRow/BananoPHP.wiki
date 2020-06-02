@@ -16,7 +16,7 @@ It is possible to save the seed in mnemonic form using BIP39 derivation or hexad
 
 ### Ledger / Magnum
 
-It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP39 derivation, mnemonic form get converted to a 64 byte master seed using BIP39/44 derivation, accounts are obtained using BIP39/44 derivation
+It generates a 16-32 byte entropy, entropy get converted to mnemonic words using BIP39 derivation, mnemonic words get converted to a 64 byte master seed using BIP39/44 derivation, accounts are obtained using BIP39/44 derivation
 
 <br/>
 
@@ -45,10 +45,10 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-// 32 byte hexadecimal
+// Hexadecimal
 $hex = '';
 
-// Get 24 mnemonic words
+// Get mnemonic words
 $mnemonic = NanoTools::hex2mnem($hex); 
 ```
 
@@ -59,10 +59,10 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-// 24 mnemonic words
+// Mnemonic words
 $mnem = [];
 
-// Get 32 byte hexadecimal
+// Get hexadecimal
 $seed = NanoTools::mnem2hex($mnem); 
 ```
 
@@ -75,10 +75,11 @@ use php4nano\NanoTools as NanoTools;
 
 // Get random keypair
 $keys    = NanoTools::keys();
-// Get 32 byte entropy
+// Get 16-32 byte entropy
+// To get 16 byte version, substr() the first 32 hexadecimal characters
 $entropy = $keys[0];
 
-// Get 24 mnemonic words
+// Get mnemonic words
 $mnem = NanoTools::hex2mnem($entropy); 
 // Get master seed using a blank passhprase
 $seed = NanoTools::mnem2mseed($mnem, '');
