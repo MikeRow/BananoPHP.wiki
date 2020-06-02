@@ -46,13 +46,16 @@ $work         = NanoTools::getWork($public_key, $difficulty);
 $nanoblocks->setWork($work);
 $nanoblocks->open($pairing_block_id, $received_amount, $representative);
 
-$open = $nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]);
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblocks->block
+           ]);
 
 if ($nanorpc->error) {
     echo $nanorpc->error . PHP_EOL;
 }
 
-var_dump($open);
+var_dump($process);
 ```
 
 ### Receive
@@ -87,13 +90,16 @@ $nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblocks->setWork($work);
 $nanoblocks->receive($pairing_block_id, $received_amount, $representative);
 
-$open = $nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]);
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblocks->block
+           ]);
 
 if ($nanorpc->error) {
     echo $nanorpc->error . PHP_EOL;
 }
 
-var_dump($open);
+var_dump($process);
 ```
 
 ### Send
@@ -128,13 +134,16 @@ $nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblocks->setWork($work);
 $nanoblocks->send($destination, $sending_amount, $representative);
 
-$open = $nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]);
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblocks->block
+           ]);
 
 if ($nanorpc->error) {
     echo $nanorpc->error . PHP_EOL;
 }
 
-var_dump($open);
+var_dump($process);
 ```
 
 ### Change
@@ -167,11 +176,14 @@ $nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblocks->setWork($work);
 $nanoblocks->change($representative);
 
-$open = $nanorpc->process(['json_block' => 'true', 'block' => $nanoblocks->block]);
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblocks->block
+           ]);
 
 if ($nanorpc->error) {
     echo $nanorpc->error . PHP_EOL;
 }
 
-var_dump($open);
+var_dump($process);
 ```
