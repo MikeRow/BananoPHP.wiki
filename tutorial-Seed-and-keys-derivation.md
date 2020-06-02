@@ -45,7 +45,8 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$hex = ''; // 32 byte hexadecimal
+// 32 byte hexadecimal
+$hex = '';
 
 // Get 24 mnemonic words
 $mnemonic = NanoTools::hex2mnem($hex); 
@@ -58,7 +59,8 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$mnem = []; // 24 mnemonic words
+// 24 mnemonic words
+$mnem = [];
 
 // Get hexadecimal seed
 $seed = NanoTools::mnem2hex($mnem); 
@@ -71,8 +73,10 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$keys    = NanoTools::keys(); // Get random keypair
-$entropy = $keys[0]; // Get 32 byte entropy
+// Get random keypair
+$keys    = NanoTools::keys();
+// Get 32 byte entropy
+$entropy = $keys[0];
 
 // Get 24 mnemonic words
 $mnem = NanoTools::hex2mnem($entropy); 
