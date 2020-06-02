@@ -21,7 +21,8 @@ $raw3 = '2000000000000000000000000000000000000'; // 2 NANO
 ### Sum
 
 ```php
-echo gmp_strval(gmp_add($raw1, $raw2)); // '3000000000000000000000000000000000000' 3 NANO
+// Return '3000000000000000000000000000000000000' 3 NANO
+echo gmp_strval(gmp_add($raw1, $raw2));
 ```
 
 ### Subtraction
