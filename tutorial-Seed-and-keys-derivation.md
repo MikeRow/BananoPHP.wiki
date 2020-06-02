@@ -27,7 +27,7 @@ It generates a 32 byte entropy, entropy get converted to mnemonic form using BIP
 ```php
 require_once 'path/to/php4nano/lib/NanoTools.php';
 
-use php4nano\lib\NanoTools\NanoTools as NanoTools;
+use php4nano\NanoTools as NanoTools;
 
 $keys = NanoTools::keys(); // Get random keypair
 $seed = $keys[0]; // Get seed, private_key can be used as seed
