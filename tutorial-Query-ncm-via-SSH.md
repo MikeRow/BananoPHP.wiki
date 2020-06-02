@@ -45,7 +45,14 @@ $arguments = [
     'account' => 'nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3'
 ];
 
-$ncmCall = ncmCall($ssh, $ncm_path, 'account_info', $arguments, 'raw_in,raw_out', 'remote-script');
+$ncmCall = ncmCall(
+    $ssh,
+    $ncm_path,
+    'account_info',
+    $arguments,
+    'raw_in,raw_out',
+    'remote-script'
+);
 
 print_r($ncmCall);
 ```
@@ -53,7 +60,15 @@ print_r($ncmCall);
 ### Get general node informations
 
 ```php
-$ncmCall = ncmCall($ssh, $ncm_path, 'status', [], 'raw_in,raw_out', 'remote-script');
+$ncmCall = ncmCall(
+    $ssh,
+    $ncm_path,
+    'status',
+    [],
+    'raw_in,
+    raw_out',
+    'remote-script'
+);
 
 print_r($ncmCall);
 ```
