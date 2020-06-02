@@ -27,25 +27,31 @@ echo gmp_strval(gmp_add($raw1, $raw2)); // '300000000000000000000000000000000000
 ### Subtraction
 
 ```php
-echo gmp_strval(gmp_sub($raw1, $raw2)); // '1000000000000000000000000000000000000' 1 NANO
+// Return '1000000000000000000000000000000000000' 1 NANO
+echo gmp_strval(gmp_sub($raw1, $raw2)); 
 ```
 
 ### Multiplication
 
 ```php
-echo gmp_strval(gmp_mul($raw1, '5')); // '10000000000000000000000000000000000000' 10 NANO
+// Return '10000000000000000000000000000000000000' 10 NANO
+echo gmp_strval(gmp_mul($raw1, '5')); 
 ```
 
 ### Division
 
 ```php
-echo gmp_strval(gmp_div($raw1, '2')); // '1000000000000000000000000000000000000' 1 NANO
+// Return '1000000000000000000000000000000000000' 1 NANO
+echo gmp_strval(gmp_div($raw1, '2')); 
 ```
 
 ### Comparision
 
 ```php
-echo gmp_cmp($raw1, $raw2); // 1
-echo gmp_cmp($raw2, $raw1); // -1
-echo gmp_cmp($raw1, $raw3); // 0
+// Return 1
+echo gmp_cmp($raw1, $raw2);
+// Return -1
+echo gmp_cmp($raw2, $raw1);
+// Return 0
+echo gmp_cmp($raw1, $raw3);
 ```
