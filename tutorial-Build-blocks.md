@@ -17,9 +17,9 @@ Detailed information about Nano blocks at https://docs.nano.org/integration-guid
 ### Open
 
 ```php
-require_once __DIR__ . '/../../lib/NanoTools.php';
-require_once __DIR__ . '/../../lib/NanoBlocks.php';
-require_once __DIR__ . '/../../lib/NanoRPCExt.php';
+require_once 'path/to/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -58,9 +58,9 @@ var_dump($open);
 ### Receive
 
 ```php
-require_once __DIR__ . '/../../lib/NanoTools.php';
-require_once __DIR__ . '/../../lib/NanoBlocks.php';
-require_once __DIR__ . '/../../lib/NanoRPCExt.php';
+require_once 'path/to/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -99,9 +99,9 @@ var_dump($open);
 ### Send
 
 ```php
-require_once __DIR__ . '/../../lib/NanoTools.php';
-require_once __DIR__ . '/../../lib/NanoBlocks.php';
-require_once __DIR__ . '/../../lib/NanoRPCExt.php';
+require_once 'path/to/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -140,9 +140,9 @@ var_dump($open);
 ### Change
 
 ```php
-require_once __DIR__ . '/../../lib/NanoTools.php';
-require_once __DIR__ . '/../../lib/NanoBlocks.php';
-require_once __DIR__ . '/../../lib/NanoRPCExt.php';
+require_once 'path/to/php4nano/lib/NanoTools.php';
+require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
