@@ -20,6 +20,6 @@ php update.php
 
 ## How to install using Composer?
 
-I don't like Composer and I'll problably never like it<br/>
+There isn't a package for Composer<br/>
 Feel free to create a Composer package if you wish<br/>
 But it's not necessary in order to make this repository work properly
