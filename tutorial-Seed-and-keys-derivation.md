@@ -62,7 +62,7 @@ use php4nano\NanoTools as NanoTools;
 // 24 mnemonic words
 $mnem = [];
 
-// Get hexadecimal seed
+// Get 32 byte hexadecimal
 $seed = NanoTools::mnem2hex($mnem); 
 ```
 
