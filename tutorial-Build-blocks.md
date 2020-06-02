@@ -23,11 +23,11 @@ require_once __DIR__ . '/../../lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$difficulty       = 'ffffffc000000000'; // Open difficulty
 $private_key      = ''; // Owner account secret key
 $public_key       = ''; // Owner account public key
 $account          = ''; // Owner account
 
+$difficulty       = 'ffffffc000000000'; // Open difficulty
 $pairing_block_id = ''; // Pairing block_id
 $received_amount  = ''; // Received amount
 $representative   = ''; // Opening representative
@@ -64,11 +64,11 @@ require_once __DIR__ . '/../../lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$difficulty       = 'ffffffc000000000'; // Receive difficulty
 $private_key      = ''; // Owner account secret key
 $public_key       = ''; // Owner account public key
 $account          = ''; // Owner account
 
+$difficulty       = 'ffffffc000000000'; // Receive difficulty
 $pairing_block_id = ''; // Pairing block_id
 $received_amount  = ''; // Received amount
 $representative   = ''; // New representative (optional)
@@ -105,11 +105,11 @@ require_once __DIR__ . '/../../lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$difficulty     = 'ffffffc000000000'; // Send difficulty
 $private_key    = ''; // Owner account secret key
 $public_key     = ''; // Owner account public key
 $account        = ''; // Owner account
 
+$difficulty     = 'ffffffc000000000'; // Send difficulty
 $destination    = ''; // Destination account
 $sending_amount = ''; // Sending amount
 $representative = ''; // New representative (optional)
@@ -146,11 +146,11 @@ require_once __DIR__ . '/../../lib/NanoRPCExt.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$difficulty     = 'ffffffc000000000'; // Receive difficulty
 $private_key    = ''; // Owner account secret key
 $public_key     = ''; // Owner account public key
 $account        = ''; // Owner account
 
+$difficulty     = 'ffffffc000000000'; // Receive difficulty
 $representative = ''; // New representative
 
 $nanorpc    = new php4nano\NanoRPCExt();
