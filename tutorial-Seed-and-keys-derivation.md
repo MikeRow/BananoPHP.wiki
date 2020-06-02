@@ -34,7 +34,7 @@ $keys = NanoTools::keys();
 // Get seed, private_key can be used as seed
 $seed = $keys[0]; 
 
-// Get first account private_key, public_key, account
+// Get the first private_key, public_key, account
 $account0 = NanoTools::seed2keys($seed, 0, true); 
 ```
 
@@ -84,6 +84,6 @@ $mnem = NanoTools::hex2mnem($entropy);
 // Get master seed using a blank passhprase
 $seed = NanoTools::mnem2mseed($mnem, '');
 
-// Get first account private_key, public_key, account
+// Get the first private_key, public_key, account
 $account0 = NanoTools::mseed2keys( $seed, 0, true );
 ```
