@@ -29,10 +29,13 @@ require_once 'path/to/php4nano/lib/NanoTools.php';
 
 use php4nano\NanoTools as NanoTools;
 
-$keys = NanoTools::keys(); // Get random keypair
-$seed = $keys[0]; // Get seed, private_key can be used as seed
+// Get random keypair
+$keys = NanoTools::keys();
+// Get seed, private_key can be used as seed
+$seed = $keys[0]; 
 
-$account0 = NanoTools::seed2keys($seed, 0, true); // Get first account private_key, public_key, account
+// Get first account private_key, public_key, account
+$account0 = NanoTools::seed2keys($seed, 0, true); 
 ```
 
 ### Natrium: hexadecimal to mnemonic seed
@@ -44,7 +47,8 @@ use php4nano\NanoTools as NanoTools;
 
 $hex = ''; // 32 byte hexadecimal
 
-$mnemonic = NanoTools::hex2mnem($hex); // Get 24 mnemonic words
+// Get 24 mnemonic words
+$mnemonic = NanoTools::hex2mnem($hex); 
 ```
 
 ### Natrium: mnemonic to hexadecimal seed
@@ -56,7 +60,8 @@ use php4nano\NanoTools as NanoTools;
 
 $mnem = []; // 24 mnemonic words
 
-$seed = NanoTools::mnem2hex($mnem); // Get hexadecimal seed
+// Get hexadecimal seed
+$seed = NanoTools::mnem2hex($mnem); 
 ```
 
 ### Ledger / Magnum: seed and keys
@@ -69,8 +74,11 @@ use php4nano\NanoTools as NanoTools;
 $keys    = NanoTools::keys(); // Get random keypair
 $entropy = $keys[0]; // Get 32 byte entropy
 
-$mnem = NanoTools::hex2mnem($entropy); // Get 24 mnemonic words
-$seed = NanoTools::mnem2mseed($mnem, ''); // Get master seed using a blank passhprase
+// Get 24 mnemonic words
+$mnem = NanoTools::hex2mnem($entropy); 
+// Get master seed using a blank passhprase
+$seed = NanoTools::mnem2mseed($mnem, '');
 
-$account0 = NanoTools::mseed2keys( $seed, 0, true ); // Get first account private_key, public_key, account
+// Get first account private_key, public_key, account
+$account0 = NanoTools::mseed2keys( $seed, 0, true );
 ```
