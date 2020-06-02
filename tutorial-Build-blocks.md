@@ -24,9 +24,9 @@ require_once 'path/to/php4nano/lib/NanoRPCExt.php';
 use php4nano\NanoTools as NanoTools;
 
 // Owner data
-$private_key      = ''; // Owner account secret key
-$public_key       = ''; // Owner account public key
-$account          = ''; // Owner account
+$private_key = ''; // Owner account secret key
+$public_key  = ''; // Owner account public key
+$account     = ''; // Owner account
 ```
 
 ### Open
@@ -71,17 +71,6 @@ var_dump($process);
 ### Receive
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
-require_once 'path/to/php4nano/lib/NanoBlocks.php';
-require_once 'path/to/php4nano/lib/NanoRPCExt.php';
-
-use php4nano\NanoTools as NanoTools;
-
-// Owner data
-$private_key      = ''; // Owner account secret key
-$public_key       = ''; // Owner account public key
-$account          = ''; // Owner account
-
 // Block data
 $difficulty       = 'ffffffc000000000'; // Receive difficulty
 $pairing_block_id = ''; // Pairing block_id
@@ -122,17 +111,6 @@ var_dump($process);
 ### Send
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
-require_once 'path/to/php4nano/lib/NanoBlocks.php';
-require_once 'path/to/php4nano/lib/NanoRPCExt.php';
-
-use php4nano\NanoTools as NanoTools;
-
-// Owner data
-$private_key    = ''; // Owner account secret key
-$public_key     = ''; // Owner account public key
-$account        = ''; // Owner account
-
 // Block data
 $difficulty     = 'ffffffc000000000'; // Send difficulty
 $destination    = ''; // Destination account
@@ -173,17 +151,6 @@ var_dump($process);
 ### Change
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
-require_once 'path/to/php4nano/lib/NanoBlocks.php';
-require_once 'path/to/php4nano/lib/NanoRPCExt.php';
-
-use php4nano\NanoTools as NanoTools;
-
-// Owner data
-$private_key    = ''; // Owner account secret key
-$public_key     = ''; // Owner account public key
-$account        = ''; // Owner account
-
 // Block data
 $difficulty     = 'ffffffc000000000'; // Receive difficulty
 $representative = ''; // New representative
