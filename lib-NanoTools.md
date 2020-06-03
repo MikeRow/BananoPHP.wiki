@@ -12,17 +12,14 @@ Class for performing node-independent Nano functions
 
 [**Usage**](#usage)
 
-- Constants
 - [RAWS](#RAWS)
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
-- Utilities
 - [hex2dec()](#hex2dec)
 - [dec2hex()](#dec2hex)
 - [arr2bin()](#arr2bin)
 - [bin2arr()](#bin2arr)
-- Nano
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
@@ -197,16 +194,16 @@ NanoTools::den2raw($denomination_amount, $denomination);
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string)       $denomination_amount
+(string)       $raw_amount
 (denomination) $denomination
 </pre>
 <pre>
 Return:
-(string) denomination amount to
+(string) denomination amount
 </pre>
 
 ```php
-NanoTools::raw2den($denomination_amount, $denomination);
+NanoTools::raw2den($raw_amount, $denomination);
 ```
 
 ### den2den()
@@ -219,11 +216,11 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination amount to
+(string) denomination amount
 </pre>
 
 ```php
-NanoTools::den2den($denomination_amount, $denomination_from, $denomination_to);
+NanoTools::den2den($amount, $denomination_from, $denomination_to);
 ```
 
 ### account2public()
