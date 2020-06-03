@@ -49,7 +49,7 @@ use php4nano\NanoTools as NanoTools;
 $hex = '';
 
 // Get mnemonic words
-$mnemo = NanoTools::hex2mnem($hex); 
+$mnem = NanoTools::hex2mnem($hex); 
 ```
 
 ### Natrium: mnemonic to hexadecimal seed
