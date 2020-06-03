@@ -408,7 +408,7 @@ NanoTools::mseed2keys($seed, $index, true);
 > get block_id
 <pre>
 Arguments:
-(array) $hex_array
+(hex_array) $hex_array
 </pre>
 <pre>
 Return:
