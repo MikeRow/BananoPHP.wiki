@@ -12,7 +12,7 @@ Class for performing node-independent Nano functions
 
 [**Usage**](#usage)
 
-  Costants
+  Constants
 
 - [RAWS](#RAWS)
 - [PREAMBLE](#PREAMBLE)
