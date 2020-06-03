@@ -179,7 +179,7 @@ NanoTools::bin2arr($bin_string);
 <pre>
 Arguments:
 (float/string) $denomination_amount
-(string)       $denomination
+(denomination) $denomination
 </pre>
 <pre>
 Return:
@@ -194,29 +194,29 @@ NanoTools::den2raw($denomination_amount, $denomination);
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string) $raw_amount
-(string) $denomination
+(string)       $denomination_amount
+(denomination) $denomination
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(string) denomination amount to
 </pre>
 
 ```php
-NanoTools::raw2den($raw_amount, $denomination);
+NanoTools::raw2den($denomination_amount, $denomination);
 ```
 
 ### den2den()
 > convert amount from a denomination to another
 <pre>
 Arguments:
-(float/string) $denomination_amount
-(string)       $denomination_from
-(string)       $denomination_to
+(float/string) $amount
+(denomination) $denomination_from
+(denomination) $denomination_to
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(string) denomination amount to
 </pre>
 
 ```php
