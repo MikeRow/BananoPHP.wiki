@@ -12,21 +12,21 @@ Class for performing node-independent Nano functions
 
 [**Usage**](#usage)
 
-Costants
+  Costants
 
 - [RAWS](#RAWS)
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
 
-Utilities
+  Utilities
 
 - [hex2dec()](#hex2dec)
 - [dec2hex()](#dec2hex)
 - [arr2bin()](#arr2bin)
 - [bin2arr()](#bin2arr)
 
-Nano
+  Nano
 
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
