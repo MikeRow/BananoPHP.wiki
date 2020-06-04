@@ -82,8 +82,8 @@ $entropy = $keys[0];
 // Get mnemonic words
 $mnem = NanoTools::hex2mnem($entropy); 
 // Get master seed using a blank passhprase
-$seed = NanoTools::mnem2mseed($mnem, '');
+$mseed = NanoTools::mnem2mseed($mnem, '');
 
 // Get the first private_key, public_key, account
-$account0 = NanoTools::mseed2keys( $seed, 0, true );
+$account0 = NanoTools::mseed2keys( $mseed, 0, true );
 ```
