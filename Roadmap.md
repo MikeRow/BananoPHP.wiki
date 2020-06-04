@@ -8,11 +8,6 @@
 
   Support for lib and ncm
 
-- pipcm
-
-  CLI manager for [Pippin](https://github.com/appditto/pippin_nano_wallet)
-
-
 ## Discarded features
 
 - Light Wallet
