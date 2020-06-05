@@ -193,20 +193,20 @@ NanoTools::raw2den($raw_amount, $denomination);
 ```
 
 ### den2den()
-> convert amount from denomination to another
+> convert denomination amount from source to target
 <pre>
 Arguments:
-(float/string) $denomination_from_amount
-(denomination) $denomination_from
-(denomination) $denomination_to
+(float/string) $denomination_source_amount
+(denomination) $denomination_source
+(denomination) $denomination_target
 </pre>
 <pre>
 Return:
-(string) denomination_to amount
+(string) denomination_target amount
 </pre>
 
 ```php
-NanoTools::den2den($denomination_from_amount, $denomination_from, $denomination_to);
+NanoTools::den2den($denomination_source_amount, $denomination_source, $denomination_taget);
 ```
 
 ### account2public()
