@@ -12,8 +12,6 @@ Class for performing node-independent Nano functions
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
-- [hex2dec()](#hex2dec)
-- [dec2hex()](#dec2hex)
 - [arr2bin()](#arr2bin)
 - [bin2arr()](#bin2arr)
 - [den2raw()](#den2raw)
