@@ -4,10 +4,6 @@ Class for performing node-independent Nano functions
 
 ## Index
 
-[**Data type**](#data-type)
-
-- [denomination](#denomination)
-
 [**Configuration**](#configuration)
 
 [**Usage**](#usage)
@@ -38,16 +34,6 @@ Class for performing node-independent Nano functions
 - [multDiff()](#multDiff)
 - [getWork()](#getWork)
 - [validWork()](#validWork)
-
-<br/>
-
-## Data type
-
-### denomination
-
-<pre>
-'unano'/'mnano'/'nano'/'knano'/'Mnano'/'NANO'/'Gnano'
-</pre>
 
 <br/>
 
