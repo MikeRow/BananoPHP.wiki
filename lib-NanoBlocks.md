@@ -171,7 +171,7 @@ $this->block
 Arguments:
 (string) $destination
 (string) $sending_amount
-(string) $representative      , default null: setPrev() one used
+(string) $representative , default null: setPrev() one used
 </pre>
 <pre>
 Return:
