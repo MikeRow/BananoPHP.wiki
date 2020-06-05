@@ -335,7 +335,7 @@ NanoTools::seed2keys($seed, $index, true);
 > get 16-32 byte hexadecimal string from 12-24 mnemonic words using BIP39 derivation
 <pre>
 Arguments:
-(array) $mnemonic_words
+(array) $mnemonic
 </pre>
 <pre>
 Return:
@@ -343,7 +343,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::mnem2hex($mnemonic_words);
+NanoTools::mnem2hex($mnemonic);
 ```
 
 ### hex2mnem()
@@ -365,7 +365,7 @@ NanoTools::hex2mnem($hexadecimal);
 > get master seed from mnemonic words using BIP39/44 derivation
 <pre>
 Arguments:
-(array)  $mnemonic_words
+(array)  $mnemonic
 (string) $passphrase , default ''
 </pre>
 <pre>
@@ -374,7 +374,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::mnem2mseed($words, $passphrase);
+NanoTools::mnem2mseed($mnemonic, $passphrase);
 ```
 
 ### mseed2keys()
