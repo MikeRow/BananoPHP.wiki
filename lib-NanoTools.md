@@ -332,7 +332,7 @@ NanoTools::seed2keys($seed, $index, true);
 ```
 
 ### mnem2hex()
-> get 16-32 byte hexadecimal string from 12-24 mnemonic words using BIP39 derivation
+> get 16-32 byte hexadecimal string from 12-24 mnemonic words
 <pre>
 Arguments:
 (array) $mnemonic
