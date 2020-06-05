@@ -30,7 +30,7 @@ Class for performing node-independent Nano functions
 - [seed2keys()](#seed2keys)
 - [mnem2hex()](#mnem2hex)
 - [hex2mnem()](#hex2mnem)
-- [mnem2mseed()](mnem2mseed)
+- [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
 - [getBlockId()](#getBlockId)
 - [signMsg()](#signMsg)
