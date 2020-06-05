@@ -46,7 +46,7 @@ Class for performing node-independent Nano functions
 ### denomination
 
 <pre>
-'unano' / 'mnano' / 'nano' / 'knano' / 'Mnano' / 'NANO' / 'Gnano'
+'unano'/'mnano'/'nano'/'knano'/'Mnano'/'NANO'/'Gnano'
 </pre>
 
 <br/>
