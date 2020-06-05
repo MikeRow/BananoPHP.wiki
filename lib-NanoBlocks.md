@@ -118,7 +118,7 @@ $nanoblocks->setWork($work);
 Arguments:
 (hex_string) $pairing_block_id
 (string)     $received_amount
-(string)     $representative_account
+(string)     $representative
 </pre>
 <pre>
 Return:
@@ -126,7 +126,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open($pairing_block_id, $received_amount, $representative_account);
+$nanoblocks->open($pairing_block_id, $received_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -143,7 +143,7 @@ $this->block
 Arguments:
 (hex_string) $pairing_block_id
 (string)     $received_amount
-(string)     $representative_account , default null: prev_set() one used
+(string)     $representative   , default null: prev_set() one used
 </pre>
 <pre>
 Return:
@@ -154,7 +154,7 @@ Return:
 $nanoblocks->receive($pairing_block_id, $received_amount);
 ```
 ```php
-$nanoblocks->receive($pairing_block_id, $received_amount, $representative_account);
+$nanoblocks->receive($pairing_block_id, $received_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -169,9 +169,9 @@ $this->block
 > Build send block
 <pre>
 Arguments:
-(string) $destination_account
+(string) $destination
 (string) $sending_amount
-(string) $representative_account , default null: setPrev() one used
+(string) $representative      , default null: setPrev() one used
 </pre>
 <pre>
 Return:
@@ -179,10 +179,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($destination_account, $sending_amount);
+$nanoblocks->send($destination, $sending_amount);
 ```
 ```php
-$nanoblocks->send($destination_account, $sending_amount, $representative_account);
+$nanoblocks->send($destination, $sending_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -197,7 +197,7 @@ $this->block
 > Build change block
 <pre>
 Arguments:
-(string) $representative_account
+(string) $representative
 </pre>
 <pre>
 Return:
@@ -205,7 +205,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change($representative_account);
+$nanoblocks->change($representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
