@@ -6,7 +6,7 @@ Get [Composer](https://getcomposer.org/)
 
 Then run
 <pre>
-composer require mikerow/app4nano
+composer require mikerow/php4nano
 </pre>
 
 ## Update
