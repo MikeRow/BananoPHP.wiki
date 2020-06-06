@@ -210,7 +210,7 @@ NanoTools::den2den($denomination_source_amount, $denomination_source, $denominat
 ### account2public()
 > get public_key from account / validate account
 
-> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+> ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
 <pre>
 Arguments:
@@ -233,7 +233,7 @@ NanoTools::account2public($account_id, false);
 ### public2account()
 > get account from public_key
 
-> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+> ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
 <pre>
 Arguments:
@@ -455,7 +455,7 @@ NanoTools::multDiff($difficulty, $multiplier);
 ### getWork()
 > generate work
 
-> ℹ️ Install [php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+> ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
 <pre>
 Arguments:
