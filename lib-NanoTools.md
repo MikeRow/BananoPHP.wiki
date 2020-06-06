@@ -40,7 +40,7 @@ Class for performing node-independent Nano functions
 Include NanoTools.php
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 ```php
 use php4nano\NanoTools as NanoTools;
