@@ -20,8 +20,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ## Configuration
 
-Include NanoRPC.php
-
 ```php
 require __DIR__ . 'path/to/vendor/autoload.php';
 ```
