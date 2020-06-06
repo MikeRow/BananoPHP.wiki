@@ -25,7 +25,7 @@ It generates a 16-32 byte entropy, entropy get converted to mnemonic words, mnem
 ### Nano node / Natrium: hexadecimal seed and keys
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -42,7 +42,7 @@ $account0 = NanoTools::seed2keys($seed, 0, true);
 ### Natrium: hexadecimal to mnemonic seed
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -56,7 +56,7 @@ $mnem = NanoTools::hex2mnem($hex);
 ### Natrium: mnemonic to hexadecimal seed
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
@@ -70,7 +70,7 @@ $hex = NanoTools::mnem2hex($mnem);
 ### Ledger / Magnum: seed and keys
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
