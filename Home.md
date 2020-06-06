@@ -1,5 +1,3 @@
-<br/>
-
 # Getting started
 
 ## Install
