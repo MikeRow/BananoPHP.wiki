@@ -1,21 +1,23 @@
-# Welcome to php4nano Wiki!
+# Getting started
 
-<br/>
+## Install
 
-### What is lib?
+Get [Composer](https://getcomposer.org/)
 
-Library containing classes for interfacing to Nano node or its environment.
+Then run
+<pre>
+composer require mikerow/app4nano
+</pre>
 
-### What is ncm?
+## Update
 
-Node CLI manager, fully manage a Nano node via command line interface.<br/>
-It simplifies node maintenance and management with a easy designed interface.
+Run
 
-### What is nco?
+<pre>
+composer update
+</pre>
 
-Nodes CLI observer, monitor multiple Nano nodes via command line interface.<br/>
-It simplifies multiple nodes monitoring by providing real-time information.
+## Roadmap
 
-### What is tutorial?
-
-Collection of guides to facilitate the integration of Nano in PHP.
+- lib: NanoRPC2
+- lib: NanoIPC
