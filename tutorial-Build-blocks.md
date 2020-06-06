@@ -10,7 +10,7 @@ Detailed information about Nano blocks at https://docs.nano.org/integration-guid
 
 ## Examples
 
-`NanoTools::work()` is used to generate work, but one of these tools is highly recommended instead
+`NanoTools::getWork()` is used to generate work, but one of these tools is highly recommended instead
 - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
