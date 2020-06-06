@@ -18,8 +18,6 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 ## Configuration
 
-Include NanoCLI.php
-	
 ```php
 require __DIR__ . 'path/to/vendor/autoload.php';
 ```
