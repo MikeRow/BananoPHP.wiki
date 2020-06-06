@@ -2,9 +2,7 @@
 
 # Index
 
-[Home](home)<br/>
-[Install & Update](Install-&-Update)<br/>
-[Roadmap](roadmap)<br/>
+[Getting started](home)<br/>
 
 ## lib
 
