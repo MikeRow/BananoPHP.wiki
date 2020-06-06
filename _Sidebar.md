@@ -15,18 +15,6 @@
 [NanoRPCExt](lib-NanoRPCExt)<br/>
 [NanoTools](lib-NanoTools)<br/>
 
-## ncm
-
-[Configuration](ncm-Configuration)<br/>
-[Commands](ncm-Commands)<br/>
-[Options](ncm-Options)<br/>
-
-## nco
-
-[Configuration](nco-Configuration)<br/>
-[Commands](nco-Commands)<br/>
-[Options](nco-Options)<br/>
-
 ## tutorial
 
 [Math with Nano raws](tutorial-Math-with-Nano-raws)<br/>
