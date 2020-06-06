@@ -1,7 +1,7 @@
 ## Thinked features
 
-- RPC 2.0
-- IPC
+- NanoRPC2
+- NanoIPC
 
 ## Discarded features
 
