@@ -21,7 +21,7 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 Include NanoCLI.php
 	
 ```php
-require_once 'path/to/php4nano/lib/NanoCLI.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
