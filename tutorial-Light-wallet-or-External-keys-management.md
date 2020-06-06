@@ -34,7 +34,7 @@ print_r($pippin->account_balance(['account' => $account_id]));
 
 ### NanoRPCExtension
 
-Read [NanoRPCExtension](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExtension) documentation
+Read [NanoRPCExt](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExt) documentation
 
 ```php
 require __DIR__ . 'path/to/vendor/autoload.php';
