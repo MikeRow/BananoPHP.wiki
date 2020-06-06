@@ -47,8 +47,6 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 
 ## Configuration
 
-Include NanoBlocks.php
-
 ```php
 require __DIR__ . 'path/to/vendor/autoload.php';
 ```
