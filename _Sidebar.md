@@ -1,5 +1,3 @@
-<br/>
-
 # Index
 
 [Getting started](home)<br/>
@@ -19,5 +17,3 @@
 [Light wallet<br/>External keys management](tutorial-Light-Wallet-or-External-Keys-Management)<br/>
 [Build blocks](tutorial-Build-blocks)<br/>
 [Seed and keys derivation](tutorial-Seed-and-keys-derivation)<br/>
-
-<br/>
