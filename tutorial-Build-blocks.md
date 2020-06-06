@@ -17,9 +17,7 @@ Detailed information about Nano blocks at https://docs.nano.org/integration-guid
 ### Shared header
 
 ```php
-require_once 'path/to/php4nano/lib/NanoTools.php';
-require_once 'path/to/php4nano/lib/NanoBlocks.php';
-require_once 'path/to/php4nano/lib/NanoRPCExt.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
