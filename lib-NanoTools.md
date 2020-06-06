@@ -80,7 +80,7 @@ Return:
 NanoTools::PREAMBLE;
 ```
 
-### EMPTY32
+### EMPTY_32
 > String representing 32 byte 0x00
 <pre>
 Return:
@@ -88,7 +88,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::EMPTY32;
+NanoTools::EMPTY_32;
 ```
 
 ### HARDENED
