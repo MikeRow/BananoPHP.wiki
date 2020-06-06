@@ -51,8 +51,10 @@ echo gmp_strval(gmp_div($raw1, '2'));
 ```php
 // Return 1
 echo gmp_cmp($raw1, $raw2);
+
 // Return -1
 echo gmp_cmp($raw2, $raw1);
+
 // Return 0
 echo gmp_cmp($raw1, $raw3);
 ```
