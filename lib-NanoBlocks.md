@@ -50,7 +50,7 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 Include NanoBlocks.php
 
 ```php
-require_once 'path/to/php4nano/lib/NanoBlocks.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
