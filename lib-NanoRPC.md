@@ -23,7 +23,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 Include NanoRPC.php
 
 ```php
-require_once 'path/to/php4nano/lib/NanoRPC.php';
+require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
