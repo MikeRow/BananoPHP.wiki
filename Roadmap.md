@@ -1,18 +1,9 @@
 ## Thinked features
 
 - RPC 2.0
-
-  Support for lib and ncm
-
 - IPC
 
-  Support for lib and ncm
-
 ## Discarded features
-
-- Light Wallet
-
-  [Pippin](https://github.com/appditto/pippin_nano_wallet) is already a working solution and has been developed to be very fast and light
 
 - HTTP Callback
 
