@@ -25,7 +25,7 @@ Obviously Pippin does not support all the calls of the Nano node, therefore I in
 Read [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) documentation
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 
 $pippin = new php4nano\NanoRPC($pippin_hostname, $pippin_port);
 
@@ -37,7 +37,7 @@ print_r($pippin->account_balance(['account' => $account_id]));
 Read [NanoRPCExt](https://github.com/mikerow/php4nano/wiki/lib-NanoRPCExt) documentation
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 
 $pippin = new php4nano\NanoRPCExt($pippin_hostname, $pippin_port);
 
