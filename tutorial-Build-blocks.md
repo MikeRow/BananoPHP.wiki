@@ -38,7 +38,7 @@ $representative   = ''; // Opening representative
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc    = new php4nano\NanoRPCExt();
-$nanoblocks = new php4nano\NanoBlocks($private_key);
+$nanoblock  = new php4nano\NanoBlock($private_key);
 
 // Get external block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -46,16 +46,16 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']       
                 ]);
-$work         = NanoTools::getWork($public_key, $difficulty);
+$work = NanoTool::getWork($public_key, $difficulty);
 
 // Build block
-$nanoblocks->setWork($work);
-$nanoblocks->open($pairing_block_id, $received_amount, $representative);
+$nanoblock->setWork($work);
+$nanoblock->open($pairing_block_id, $received_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
                'json_block' => 'true',
-               'block' => $nanoblocks->block
+               'block' => $nanoblock->block
            ]);
 
 // Results and debug
@@ -76,8 +76,8 @@ $received_amount  = ''; // Received amount
 $representative   = ''; // New representative (optional)
 
 // Initialize NanoRPC and NanoBlocks
-$nanorpc    = new php4nano\NanoRPCExt();
-$nanoblocks = new php4nano\NanoBlocks($private_key);
+$nanorpc   = new php4nano\NanoRPCExt();
+$nanoblock = new php4nano\NanoBlock($private_key);
 
 // Get external block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -85,17 +85,17 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']
                 ]);
-$work         = NanoTools::getWork($account_info['frontier'], $difficulty);
+$work         = NanoTool::getWork($account_info['frontier'], $difficulty);
 
 // Build block
-$nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblocks->setWork($work);
-$nanoblocks->receive($pairing_block_id, $received_amount, $representative);
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->receive($pairing_block_id, $received_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
                'json_block' => 'true',
-               'block' => $nanoblocks->block
+               'block' => $nanoblock->block
            ]);
 
 // Results and debug
@@ -117,7 +117,7 @@ $representative = ''; // New representative (optional)
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc    = new php4nano\NanoRPCExt();
-$nanoblocks = new php4nano\NanoBlocks($private_key);
+$nanoblock  = new php4nano\NanoBlock($private_key);
 
 // Get external block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -128,14 +128,14 @@ $block_info   = $nanorpc->block_info([
 $work         = NanoTools::getWork($account_info['frontier'], $difficulty);
 
 // Build block
-$nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblocks->setWork($work);
-$nanoblocks->send($destination, $sending_amount, $representative);
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->send($destination, $sending_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
                'json_block' => 'true',
-               'block' => $nanoblocks->block
+               'block' => $nanoblock->block
            ]);
 
 // Results and debug
@@ -154,8 +154,8 @@ $difficulty     = 'ffffffc000000000'; // Change difficulty
 $representative = ''; // New representative
 
 // Initialize NanoRPC and NanoBlocks
-$nanorpc    = new php4nano\NanoRPCExt();
-$nanoblocks = new php4nano\NanoBlocks($private_key);
+$nanorpc   = new php4nano\NanoRPCExt();
+$nanoblock = new php4nano\NanoBlock($private_key);
 
 // Get external block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -163,17 +163,17 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']
                 ]);
-$work         = NanoTools::getWork($account_info['frontier'], $difficulty);
+$work         = NanoTool::getWork($account_info['frontier'], $difficulty);
 
 // Build block
-$nanoblocks->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblocks->setWork($work);
-$nanoblocks->change($representative);
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->change($representative);
 
 // Publish block
 $process = $nanorpc->process([
                'json_block' => 'true',
-               'block' => $nanoblocks->block
+               'block' => $nanoblock->block
            ]);
 
 // Results and debug
