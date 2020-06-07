@@ -85,7 +85,7 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']
                 ]);
-$work         = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -125,7 +125,7 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']
                 ]);
-$work         = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -163,7 +163,7 @@ $block_info   = $nanorpc->block_info([
                     'json_block' => true,
                     'hash'       => $account_info['frontier']
                 ]);
-$work         = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
