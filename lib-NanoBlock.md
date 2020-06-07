@@ -52,7 +52,7 @@ require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoBlocks object
+> initialize NanoBlock object
 
 <pre>
 Arguments:
