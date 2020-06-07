@@ -94,7 +94,7 @@ $nanorpc->setAuth($username, $password);
 Arguments:
 [
     'wallet'      => (hex_string) $wallet
-    'destination' => (string)     $account
+    'destination' => (string)     $destination
     'sort'        => (sort)       $sort    , default 'list'
 ]
 </pre>
@@ -114,7 +114,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_sweep(['wallet' => $wallet, 'destination' => $account, 'sort' => $sort]);
+$nanorpc->wallet_sweep(['wallet' => $wallet, 'destination' => $destination, 'sort' => $sort]);
 ```
 
 ### wallet_send()
@@ -123,7 +123,7 @@ $nanorpc->wallet_sweep(['wallet' => $wallet, 'destination' => $account, 'sort' =
 Arguments:
 [
     'wallet'      => (hex_string) $wallet
-    'destination' => (string)     $account
+    'destination' => (string)     $destination
     'amount'      => (string)     $sending_amount
     'sort'        => (sort)       $sort         , default 'list'
 ]
@@ -144,7 +144,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $account, 'amount' => $sending_amount, 'sort' => $sort]);
+$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amount' => $sending_amount, 'sort' => $sort]);
 ```
 
 ### wallet_weight()
