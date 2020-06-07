@@ -48,7 +48,7 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 ## Configuration
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
