@@ -5,11 +5,11 @@
 
 ## lib
 
-[NanoBlocks](lib-NanoBlocks)<br/>
+[NanoBlock](lib-NanoBlock)<br/>
 [NanoCLI](lib-NanoCLI)<br/>
 [NanoRPC](lib-NanoRPC)<br/>
 [NanoRPCExt](lib-NanoRPCExt)<br/>
-[NanoTools](lib-NanoTools)<br/>
+[NanoTool](lib-NanoTool)<br/>
 
 ## tutorial
 
