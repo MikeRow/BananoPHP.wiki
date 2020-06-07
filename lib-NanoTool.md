@@ -41,7 +41,7 @@ Class for performing node-independent Nano functions
 require __DIR__ . 'path/to/vendor/autoload.php';
 ```
 ```php
-use php4nano\NanoTools as NanoTools;
+use php4nano\NanoTool as NanoTool;
 ```
 
 <br/>
@@ -64,7 +64,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::RAWS;
+NanoTool::RAWS;
 ```
 
 ### PREAMBLE
@@ -75,7 +75,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::PREAMBLE;
+NanoTool::PREAMBLE;
 ```
 
 ### EMPTY32
@@ -86,7 +86,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::EMPTY32;
+NanoTool::EMPTY32;
 ```
 
 ### HARDENED
@@ -97,7 +97,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::HARDENED;
+NanoTool::HARDENED;
 ```
 
 ### hex2dec()
@@ -111,7 +111,7 @@ Return:
 (dec_string) dec string
 </pre>
 ```php
-NanoTools::hex2dec($hex_string);
+NanoTool::hex2dec($hex_string);
 ```
 
 ### dec2hex()
@@ -125,7 +125,7 @@ Return:
 (hex_string) hex string
 </pre>
 ```php
-NanoTools::dec2hex($dec_string);
+NanoTool::dec2hex($dec_string);
 ```
 
 ### arr2bin()
@@ -139,7 +139,7 @@ Return:
 (bin_string) bin string
 </pre>
 ```php
-NanoTools::arr2bin($int_array);
+NanoTool::arr2bin($int_array);
 ```
 
 ### bin2arr()
@@ -153,7 +153,7 @@ Return:
 (int_array) int array
 </pre>
 ```php
-NanoTools::bin2arr($bin_string);
+NanoTool::bin2arr($bin_string);
 ```
 
 ### den2raw()
@@ -169,7 +169,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::den2raw($denomination_amount, $denomination);
+NanoTool::den2raw($denomination_amount, $denomination);
 ```
 
 ### raw2den()
@@ -185,7 +185,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::raw2den($raw_amount, $denomination);
+NanoTool::raw2den($raw_amount, $denomination);
 ```
 
 ### den2den()
@@ -202,7 +202,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::den2den($denomination_source_amount, $denomination_source, $denomination_taget);
+NanoTool::den2den($denomination_source_amount, $denomination_source, $denomination_taget);
 ```
 
 ### account2public()
@@ -221,11 +221,11 @@ Return:
 </pre>
 
 ```php
-NanoTools::account2public($account_id);
+NanoTool::account2public($account_id);
 ```
 Get `true` if valid `account`
 ```php
-NanoTools::account2public($account_id, false);
+NanoTool::account2public($account_id, false);
 ```
 
 ### public2account()
@@ -243,7 +243,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::public2account($public_key);
+NanoTool::public2account($public_key);
 ```
 
 ### private2public()
@@ -258,7 +258,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::private2public($private_key);
+NanoTool::private2public($private_key);
 ```
 
 ### keys()
@@ -277,13 +277,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::keys();
+NanoTool::keys();
 ```
 
 Get `account`
 
 ```php
-NanoTools::keys(true);
+NanoTool::keys(true);
 ```
 
 ### seed2keys()
@@ -304,13 +304,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::seed2keys($seed, $index);
+NanoTool::seed2keys($seed, $index);
 ```
 
 Get `account`
 
 ```php
-NanoTools::seed2keys($seed, $index, true);
+NanoTool::seed2keys($seed, $index, true);
 ```
 
 ### mnem2hex()
@@ -325,7 +325,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::mnem2hex($mnemonic);
+NanoTool::mnem2hex($mnemonic);
 ```
 
 ### hex2mnem()
@@ -340,7 +340,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::hex2mnem($hexadecimal);
+NanoTool::hex2mnem($hexadecimal);
 ```
 
 ### mnem2mseed()
@@ -356,7 +356,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::mnem2mseed($mnemonic, $passphrase);
+NanoTool::mnem2mseed($mnemonic, $passphrase);
 ```
 
 ### mseed2keys()
@@ -377,13 +377,13 @@ Return:
 </pre>
 
 ```php
-NanoTools::mseed2keys($master_seed, $index);
+NanoTool::mseed2keys($master_seed, $index);
 ```
 
 Get `account`
 
 ```php
-NanoTools::mseed2keys($seed, $index, true);
+NanoTool::mseed2keys($seed, $index, true);
 ```
 
 ### getBlockId()
@@ -398,7 +398,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::getBlockId($hex_array);
+NanoTool::getBlockId($hex_array);
 ```
 
 ### signMsg()
@@ -414,7 +414,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::signMsg($private_key, $message);
+NanoTool::signMsg($private_key, $message);
 ```
 
 ### validSign()
@@ -431,7 +431,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::validSign($hash, $signature, $account_id);
+NanoTool::validSign($hash, $signature, $account_id);
 ```
 
 ### multDiff()
@@ -447,7 +447,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::multDiff($difficulty, $multiplier);
+NanoTool::multDiff($difficulty, $multiplier);
 ```
 
 ### getWork()
@@ -466,7 +466,7 @@ Return:
 </pre>
 
 ```php
-NanoTools::getWork($hash, $difficulty);
+NanoTool::getWork($hash, $difficulty);
 ```
 
 ### validWork()
@@ -483,5 +483,5 @@ Return:
 </pre>
 
 ```php
-NanoTools::validWork($hash, $work, $difficulty);
+NanoTool::validWork($hash, $work, $difficulty);
 ```
