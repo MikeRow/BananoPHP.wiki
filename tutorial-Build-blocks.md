@@ -2,7 +2,7 @@
 
 For some reasons, may arise the need of build a block to propagate it on the network at the right time, or to manage a custom wallet
 
-Using [NanoTools](https://github.com/mikerow/php4nano/wiki/lib-NanoTools) and [NanoBlocks](https://github.com/mikerow/php4nano/wiki/lib-NanoBlocks) classes is possible to build easily and quickly Nano blocks
+Using [NanoTool](https://github.com/mikerow/php4nano/wiki/lib-NanoTool) and [NanoBlock](https://github.com/mikerow/php4nano/wiki/lib-NanoBlock) classes is possible to build easily and quickly Nano blocks
 
 Detailed information about Nano blocks at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
 
@@ -10,16 +10,16 @@ Detailed information about Nano blocks at https://docs.nano.org/integration-guid
 
 ## Examples
 
-`NanoTools::getWork()` is used to generate work, but one of these tools is highly recommended instead
+`NanoTool::getWork()` is used to generate work, but one of these tools is highly recommended instead
 - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
 ### Shared header
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 
-use php4nano\NanoTools as NanoTools;
+use php4nano\NanoTool as NanoTool;
 
 // Owner data
 $private_key = ''; // Owner account secret key
