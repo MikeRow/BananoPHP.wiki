@@ -21,6 +21,7 @@ require __DIR__ . 'path/to/vendor/autoload.php';
 
 use php4nano\NanoTools as NanoTools;
 
+// Owner data
 $private_key = ''; // Owner account secret key
 $public_key  = ''; // Owner account public key
 $account     = ''; // Owner account
