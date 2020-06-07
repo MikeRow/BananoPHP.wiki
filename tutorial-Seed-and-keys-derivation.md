@@ -2,7 +2,7 @@
 
 It is possible to generate keypairs using different derivation methods with [NanoTool](https://github.com/mikerow/php4nano/wiki/lib-NanoTool)
 
-But first let's do a brief summary of the 3 main Nano derivation methods...
+But first let's do a brief summary of the 3 main Nano derivation methods ...
 
 ### Nano node
 
