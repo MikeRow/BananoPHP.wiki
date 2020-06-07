@@ -89,7 +89,7 @@ $nanorpc->setAuth($username, $password);
 > https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#__call
 
 ### wallet_sweep()
-> send all funds from wallet to destination account
+> send all funds from wallet to destination
 <pre>
 Arguments:
 [
@@ -118,7 +118,7 @@ $nanorpc->wallet_sweep(['wallet' => $wallet, 'destination' => $account, 'sort' =
 ```
 
 ### wallet_send()
-> send amount from wallet to destination account
+> send amount from wallet to destination
 <pre>
 Arguments:
 [
