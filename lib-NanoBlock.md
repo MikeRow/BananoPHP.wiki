@@ -60,7 +60,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks = new php4nano\NanoBlocks($owner_private_key);
+$nanoblock = new php4nano\NanoBlock($owner_private_key);
 ```
 
 <br/>
@@ -79,7 +79,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->setPrev($previous_block_id, $previous_block);
+$nanoblock->setPrev($previous_block_id, $previous_block);
 ```
 
 ### autoPrev()
@@ -93,7 +93,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->autoPrev($auto);
+$nanoblock->autoPrev($auto);
 ```
 
 ### setWork()
@@ -107,7 +107,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblocks->setWork($work);
+$nanoblock->setWork($work);
 ```
 
 ### open()
@@ -124,7 +124,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->open($pairing_block_id, $received_amount, $representative);
+$nanoblock->open($pairing_block_id, $received_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -149,10 +149,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->receive($pairing_block_id, $received_amount);
+$nanoblock->receive($pairing_block_id, $received_amount);
 ```
 ```php
-$nanoblocks->receive($pairing_block_id, $received_amount, $representative);
+$nanoblock->receive($pairing_block_id, $received_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -177,10 +177,10 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->send($destination, $sending_amount);
+$nanoblock->send($destination, $sending_amount);
 ```
 ```php
-$nanoblocks->send($destination, $sending_amount, $representative);
+$nanoblock->send($destination, $sending_amount, $representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
@@ -203,7 +203,7 @@ Return:
 </pre>
 
 ```php
-$nanoblocks->change($representative);
+$nanoblock->change($representative);
 ```
 The return `block` ID is a `string` and stored in 
 ```php
