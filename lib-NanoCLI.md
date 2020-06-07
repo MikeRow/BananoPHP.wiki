@@ -19,7 +19,7 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 ## Configuration
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
