@@ -18,7 +18,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Usage**](#usage)
 
 - [__call()](#__call)
-- [wallet_wipe()](#wallet_wipe)
+- [wallet_sweep()](#wallet_sweep)
 - [wallet_send()](#wallet_send)
 - [wallet_weight()](#wallet_weight)
 
