@@ -36,7 +36,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 ## Configuration
 
 ```php
-require __DIR__ . 'path/to/vendor/autoload.php';
+require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
