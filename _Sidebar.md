@@ -1,8 +1,8 @@
 # Index
 
 [Getting started](home)<br/>
-[FAQ](FAQ)<br/>
 [Roadmap](Roadmap)<br/>
+[FAQ](FAQ)<br/>
 
 ## lib
 
