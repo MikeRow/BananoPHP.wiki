@@ -100,34 +100,6 @@ Return:
 NanoTool::HARDENED;
 ```
 
-### hex2dec()
-> convert hexadecimal string to decimal string, necessary for integers > PHP_INT_MAX
-<pre>
-Arguments:
-(hex_string) $hex_string
-</pre>
-<pre>
-Return:
-(dec_string) dec string
-</pre>
-```php
-NanoTool::hex2dec($hex_string);
-```
-
-### dec2hex()
-> convert decimal string to hexadecimal string, necessary for integers > PHP_INT_MAX
-<pre>
-Arguments:
-(dec_string) $dec_string
-</pre>
-<pre>
-Return:
-(hex_string) hex string
-</pre>
-```php
-NanoTool::dec2hex($dec_string);
-```
-
 ### arr2bin()
 > convert integer array to binary string
 <pre>
