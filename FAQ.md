@@ -1,4 +1,4 @@
-### Why not use sodium extension?
+### Why not use libsodium extension?
 
 There are two problems that prevent the use of this extension
 - `sodium_crypto_sign_*` use SHA-2 instead Blake2
