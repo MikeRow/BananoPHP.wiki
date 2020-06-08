@@ -1,4 +1,4 @@
-### Why not use php-libsodium extension?
+### Why not use sodium extension?
 
 There are two problems that prevent the use of this extension
 - `sodium_crypto_sign_*` use SHA-2 instead Blake2
