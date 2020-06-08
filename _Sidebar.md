@@ -16,5 +16,4 @@
 
 [Math with Nano raws](tutorial-Math-with-Nano-raws)<br/>
 [Seed and keys derivation](tutorial-Seed-and-keys-derivation)<br/>
-[Use with Pippin](tutorial-Use-with-Pippin)<br/>
 [Build blocks](tutorial-Build-blocks)<br/>
