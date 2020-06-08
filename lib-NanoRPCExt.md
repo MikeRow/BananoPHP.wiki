@@ -28,7 +28,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ### sort
 <pre>
-'desc' / 'asc' / 'list'
+'desc'/'asc'/'list'
 </pre>
 
 <br/>
