@@ -18,8 +18,7 @@ But how to use it? It's easy, because the developers have integrated the exact s
 
 Call Pippin like you would call Nano node RPC
 
-Obviously Pippin does not support all the calls of the Nano node, therefore I invite you to read the [documentation](https://github.com/appditto/pippin_nano_wallet) in detail before proceeding
-
+Obviously Pippin does not support all actions of Nano RPC, therefore I invite you to read the [documentation](https://github.com/appditto/pippin_nano_wallet) in detail before go ahead
 ### NanoRPC
 
 Read [NanoRPC](https://github.com/mikerow/php4nano/wiki/lib-NanoRPC) documentation
