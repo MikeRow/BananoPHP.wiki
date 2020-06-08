@@ -95,7 +95,7 @@ Arguments:
 [
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
-    'sort'        => (sort)       $sort    , default 'list'
+    'sort'        => (sort)       $sort        , default 'list'
 ]
 </pre>
 <pre>
@@ -125,7 +125,7 @@ Arguments:
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
     'amount'      => (string)     $sending_amount
-    'sort'        => (sort)       $sort         , default 'list'
+    'sort'        => (sort)       $sort           , default 'list'
 ]
 </pre>
 <pre>
