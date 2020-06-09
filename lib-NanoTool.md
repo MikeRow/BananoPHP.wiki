@@ -37,6 +37,7 @@ Class for performing node-independent Nano functions
 
 - [Nano/Natrium seed: hexadecimal to mnemonic](#natrium-hexadecimal-to-mnemonic-seed)
 - [Nano/Natrium seed: mnemonic to hexadecimal](#natrium-mnemoini-to-mnemonic-seed)
+- [Ledger/Magnum: mnemonic seed to accounts](#ledgermagnum-mnemonic-seed-to-accounts)
 
 <br/>
 
