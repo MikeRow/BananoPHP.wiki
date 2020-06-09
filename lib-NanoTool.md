@@ -33,6 +33,10 @@ Class for performing node-independent Nano functions
 - [getWork()](#getWork)
 - [validWork()](#validWork)
 
+[**Examples**](#examples)
+
+- [Natrium: hexadecimal to mnemonic seed](#)
+
 <br/>
 
 ## Configuration
@@ -456,4 +460,44 @@ Return:
 
 ```php
 NanoTool::validWork($hash, $work, $difficulty);
+```
+
+<br/>
+
+## Examples
+
+### Natrium: hexadecimal to mnemonic seed
+
+```php
+// Hexadecimal seed
+$hex = '';
+
+// Get mnemonic seed
+$mnem = NanoTool::hex2mnem($hex); 
+```
+
+### Natrium: mnemonic to hexadecimal seed
+
+```php
+// Mnemonic seed
+$mnem = [];
+
+// Get hexadecimal seed
+$hex = NanoTool::mnem2hex($mnem); 
+```
+
+### Ledger / Magnum: mnemonic seed to accounts
+
+```php
+// Mnemonic seed
+$mnem = []; 
+
+// Get master seed using a blank passhprase
+$mseed = NanoTool::mnem2mseed($mnem, '');
+
+// Get the first private_key, public_key, account
+$account_0 = NanoTool::mseed2keys( $mseed, 0, true );
+
+// Get the second private_key, public_key, account
+$account_1 = NanoTool::mseed2keys( $mseed, 1, true );
 ```
