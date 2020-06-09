@@ -473,7 +473,7 @@ NanoTool::validWork($hash, $work, $difficulty);
 
 ```php
 // Hexadecimal seed
-$hex = '';
+$hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
 // Get the first private_key, public_key, account
 $account_0 = NanoTool::seed2keys($hex, 0, true);
@@ -486,7 +486,7 @@ $account_1 = NanoTool::seed2keys($hex, 1, true);
 
 ```php
 // Hexadecimal seed
-$hex = '';
+$hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
 // Get mnemonic seed
 $mnem = NanoTool::hex2mnem($hex); 
@@ -496,7 +496,32 @@ $mnem = NanoTool::hex2mnem($hex);
 
 ```php
 // Mnemonic seed
-$mnem = [];
+$mnem = [
+    'fluid',
+    'monitor',
+    'tragic',
+    'gym',
+    'ask',
+    'soccer',
+    'know',
+    'phone',
+    'change',
+    'upset',
+    'minimum',
+    'math',
+    'insect',
+    'trick',
+    'cliff',
+    'camp',
+    'grass',
+    'crowd',
+    'father',
+    'grunt',
+    'brother',
+    'approve',
+    'candy',
+    'glass'
+];
 
 // Get hexadecimal seed
 $hex = NanoTool::mnem2hex($mnem); 
@@ -506,7 +531,32 @@ $hex = NanoTool::mnem2hex($mnem);
 
 ```php
 // Mnemonic seed
-$mnem = []; 
+$mnem = [
+    'fluid',
+    'monitor',
+    'tragic',
+    'gym',
+    'ask',
+    'soccer',
+    'know',
+    'phone',
+    'change',
+    'upset',
+    'minimum',
+    'math',
+    'insect',
+    'trick',
+    'cliff',
+    'camp',
+    'grass',
+    'crowd',
+    'father',
+    'grunt',
+    'brother',
+    'approve',
+    'candy',
+    'glass'
+];
 
 // Get master seed using a blank passhprase
 $mseed = NanoTool::mnem2mseed($mnem, '');
