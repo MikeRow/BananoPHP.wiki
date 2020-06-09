@@ -498,8 +498,8 @@ $mnem = [];
 $mseed = NanoTool::mnem2mseed($mnem, '');
 
 // Get the first private_key, public_key, account
-$account_0 = NanoTool::mseed2keys( $mseed, 0, true );
+$account_0 = NanoTool::mseed2keys($mseed, 0, true);
 
 // Get the second private_key, public_key, account
-$account_1 = NanoTool::mseed2keys( $mseed, 1, true );
+$account_1 = NanoTool::mseed2keys($mseed, 1, true);
 ```
