@@ -468,6 +468,19 @@ NanoTool::validWork($hash, $work, $difficulty);
 
 ## Examples
 
+### Nano/Natrium: hexadecimal seed to accounts
+
+```php
+// Hexadecimal seed
+$hex = '';
+
+// Get the first private_key, public_key, account
+$account_0 = NanoTool::seed2keys($hex, 0, true);
+
+// Get the second private_key, public_key, account
+$account_1 = NanoTool::seed2keys($hex, 1, true); 
+```
+
 ### Nano/Natrium seed: hexadecimal to mnemonic
 
 ```php
