@@ -35,7 +35,8 @@ Class for performing node-independent Nano functions
 
 [**Examples**](#examples)
 
-- [Natrium: hexadecimal to mnemonic seed](#)
+- [Nano/Natrium seed: hexadecimal to mnemonic](#natrium-hexadecimal-to-mnemonic-seed)
+- [Nano/Natrium seed: mnemonic to hexadecimal](#natrium-mnemoini-to-mnemonic-seed)
 
 <br/>
 
@@ -466,7 +467,7 @@ NanoTool::validWork($hash, $work, $difficulty);
 
 ## Examples
 
-### Natrium: hexadecimal to mnemonic seed
+### Nano/Natrium seed: hexadecimal to mnemonic
 
 ```php
 // Hexadecimal seed
@@ -476,7 +477,7 @@ $hex = '';
 $mnem = NanoTool::hex2mnem($hex); 
 ```
 
-### Natrium: mnemonic to hexadecimal seed
+### Nano/Natrium seed: mnemonic to hexadecimal
 
 ```php
 // Mnemonic seed
@@ -486,7 +487,7 @@ $mnem = [];
 $hex = NanoTool::mnem2hex($mnem); 
 ```
 
-### Ledger / Magnum: mnemonic seed to accounts
+### Ledger/Magnum: mnemonic seed to accounts
 
 ```php
 // Mnemonic seed
