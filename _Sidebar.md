@@ -14,5 +14,4 @@
 
 ## tutorial
 
-[Math with Nano raws](tutorial-Math-with-Nano-raws)<br/>
 [Build blocks](tutorial-Build-blocks)<br/>
