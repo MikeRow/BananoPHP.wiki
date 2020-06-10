@@ -254,9 +254,9 @@ $nanoblock->open($pairing_block_id, $received_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
-               'json_block' => 'true',
-               'block' => $nanoblock->block
-           ]);
+    'json_block' => 'true',
+    'block' => $nanoblock->block
+]);
 ```
 
 ### Build and publish receive block
@@ -280,9 +280,9 @@ $nanoblock = new php4nano\NanoBlock($private_key);
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
 $block_info   = $nanorpc->block_info([
-                    'json_block' => true,
-                    'hash'       => $account_info['frontier']
-                ]);
+    'json_block' => true,
+    'hash'       => $account_info['frontier']
+]);
 
 // Generate work
 $work = NanoTool::getWork($account_info['frontier'], $receive_difficulty);
@@ -294,9 +294,9 @@ $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
-               'json_block' => 'true',
-               'block' => $nanoblock->block
-           ]);
+    'json_block' => 'true',
+    'block' => $nanoblock->block
+]);
 ```
 
 ### Build and publish send block
@@ -320,9 +320,9 @@ $nanoblock  = new php4nano\NanoBlock($private_key);
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
 $block_info   = $nanorpc->block_info([
-                    'json_block' => true,
-                    'hash'       => $account_info['frontier']
-                ]);
+    'json_block' => true,
+    'hash'       => $account_info['frontier']
+]);
 
 // Generate work
 $work = NanoTool::getWork($account_info['frontier'], $send_difficulty);
@@ -334,9 +334,9 @@ $nanoblock->send($destination, $sending_amount, $representative);
 
 // Publish block
 $process = $nanorpc->process([
-               'json_block' => 'true',
-               'block' => $nanoblock->block
-           ]);
+    'json_block' => 'true',
+    'block' => $nanoblock->block
+]);
 ```
 
 ### Build and publish change block
@@ -358,9 +358,9 @@ $nanoblock = new php4nano\NanoBlock($private_key);
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
 $block_info   = $nanorpc->block_info([
-                    'json_block' => true,
-                    'hash'       => $account_info['frontier']
-                ]);
+    'json_block' => true,
+    'hash'       => $account_info['frontier']
+]);
 
 // Generate work
 $work = NanoTool::getWork($account_info['frontier'], $change_difficulty);
@@ -372,7 +372,7 @@ $nanoblock->change($representative);
 
 // Publish block
 $process = $nanorpc->process([
-               'json_block' => 'true',
-               'block' => $nanoblock->block
-           ]);
+    'json_block' => 'true',
+    'block' => $nanoblock->block
+ ]);
 ```
