@@ -24,6 +24,8 @@ Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutoria
 - [send()](#send)
 - [change()](#change)
 
+[**Examples**](#examples)
+
 <br/>
 
 ## Data type
@@ -213,3 +215,7 @@ The return `block` is an `array` and stored in
 ```php
 $this->block
 ```
+
+<br/>
+
+## Examples
