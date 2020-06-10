@@ -245,8 +245,8 @@ $pairing_block_id = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D5
 $received_amount  = '1000000000000000000000000000000';
 $representative   = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
-// Initialize NanoRPC and NanoBlocks
-$nanorpc    = new php4nano\NanoRPCExt();
+// Initialize NanoRPC and NanoBlock
+$nanorpc    = new php4nano\NanoRPC();
 $nanoblock  = new php4nano\NanoBlock($private_key);
 
 // Generate work
@@ -272,8 +272,8 @@ $pairing_block_id   = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1
 $received_amount    = '1000000000000000000000000000000';
 $representative     = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
-// Initialize NanoRPC and NanoBlocks
-$nanorpc   = new php4nano\NanoRPCExt();
+// Initialize NanoRPC and NanoBlock
+$nanorpc   = new php4nano\NanoRPC();
 $nanoblock = new php4nano\NanoBlock($private_key);
 
 // Get previous block data
@@ -307,8 +307,8 @@ $destination     = 'nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77
 $sending_amount  = '1000000000000000000000000000000';
 $representative  = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
-// Initialize NanoRPC and NanoBlocks
-$nanorpc    = new php4nano\NanoRPCExt();
+// Initialize NanoRPC and NanoBlock
+$nanorpc    = new php4nano\NanoRPC();
 $nanoblock  = new php4nano\NanoBlock($private_key);
 
 // Get previous block data
@@ -340,8 +340,8 @@ $process = $nanorpc->process([
 $change_difficulty = 'ffffffc000000000';
 $representative    = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
-// Initialize NanoRPC and NanoBlocks
-$nanorpc   = new php4nano\NanoRPCExt();
+// Initialize NanoRPC and NanoBlock
+$nanorpc   = new php4nano\NanoRPC();
 $nanoblock = new php4nano\NanoBlock($private_key);
 
 // Get previous block data
