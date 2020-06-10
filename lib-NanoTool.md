@@ -435,8 +435,8 @@ NanoTool::multDiff($difficulty, $multiplier);
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
 > ℹ️ Use one of these tools for best performances (suggested)
-- [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
-- [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
+> - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
+> - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
 <pre>
 Arguments:
