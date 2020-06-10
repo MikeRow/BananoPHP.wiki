@@ -2,7 +2,6 @@
 
 - [How perform math operations with Nano raws?](#how-perform-math-operations-with-nano-raws)
 - [Why not use libsodium extension?](#why-not-use-libsodium-extension)
-- [Why not use ed25519 php extension?](#why-not-use-ed25519-php-extension)
 
 <br/>
 
@@ -21,9 +20,3 @@ Since PHP doesn't support mathematical operations with such huge integers, you n
 There are two problems that prevent the use of this extension
 - `sodium_crypto_sign_*` use SHA-2 instead Blake2
 - `sodium_crypto_generichash_*` don't allow output smaller than 16 bytes
-
-### Why not use ed25519 php extension?
-
-Of course extensions like [encedo/php-ed25519-ext](https://github.com/encedo/php-ed25519-ext) would speed up signing operations
-
-The point is that these operations represent a criticality in terms of performances mostly in a node which have to process a lot of them per second
