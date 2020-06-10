@@ -13,7 +13,7 @@ Nano uses huge integers to represent even tiny value, for example
 </pre>
 Since PHP doesn't support mathematical operations with such huge integers, you need an alternative
 
-GNU Multiple Precision (GMP) is a default PHP extension that fits the job
+[GNU Multiple Precision](https://www.php.net/manual/en/book.gmp.php) (GMP) is a default PHP extension that fits the job
 
 ### Why not use libsodium extension?
 
