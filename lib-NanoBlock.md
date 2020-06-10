@@ -226,26 +226,26 @@ $this->block
 
 ```php
 // Owner data
-$private_key = '';
-$public_key  = '';
-$account     = '';
+$private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
+$public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
+$account     = 'nano_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc';
 ```
 
 ### Build and publish open block
 
 ```php
 // Block data
-$difficulty       = 'ffffffc000000000';
-$pairing_block_id = '';
-$received_amount  = '';
-$representative   = '';
+$open_difficulty  = 'ffffffc000000000';
+$pairing_block_id = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890';
+$received_amount  = '1000000000000000000000000000000';
+$representative   = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc    = new php4nano\NanoRPCExt();
 $nanoblock  = new php4nano\NanoBlock($private_key);
 
 // Generate work
-$work = NanoTool::getWork($public_key, $difficulty);
+$work = NanoTool::getWork($public_key, $open_difficulty);
 
 // Build block
 $nanoblock->setWork($work);
@@ -262,10 +262,10 @@ $process = $nanorpc->process([
 
 ```php
 // Block data
-$difficulty       = 'ffffffc000000000';
-$pairing_block_id = ''; // Pairing block_id
-$received_amount  = ''; // Received amount
-$representative   = ''; // New representative (optional)
+$receive_difficulty = 'ffffffc000000000';
+$pairing_block_id   = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890';
+$received_amount    = '1000000000000000000000000000000';
+$representative     = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc   = new php4nano\NanoRPCExt();
@@ -279,7 +279,7 @@ $block_info   = $nanorpc->block_info([
                 ]);
 
 // Generate work
-$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $receive_difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -297,10 +297,10 @@ $process = $nanorpc->process([
 
 ```php
 // Block data
-$difficulty     = 'ffffffc000000000';
-$destination    = '';
-$sending_amount = '';
-$representative = '';
+$send_difficulty = 'ffffffc000000000';
+$destination     = 'nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg';
+$sending_amount  = '1000000000000000000000000000000';
+$representative  = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc    = new php4nano\NanoRPCExt();
@@ -314,7 +314,7 @@ $block_info   = $nanorpc->block_info([
                 ]);
 
 // Generate work
-$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $send_difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -332,8 +332,8 @@ $process = $nanorpc->process([
 
 ```php
 // Block data
-$difficulty     = 'ffffffc000000000';
-$representative = '';
+$change_difficulty = 'ffffffc000000000';
+$representative    = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC and NanoBlocks
 $nanorpc   = new php4nano\NanoRPCExt();
@@ -347,7 +347,7 @@ $block_info   = $nanorpc->block_info([
                 ]);
 
 // Generate work
-$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+$work = NanoTool::getWork($account_info['frontier'], $change_difficulty);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
