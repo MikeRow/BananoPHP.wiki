@@ -217,3 +217,146 @@ $this->block
 <br/>
 
 ## Examples
+
+`NanoTool::getWork()` is used to generate work, but one of these tools is highly recommended instead
+- [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
+- [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
+
+### Shared header
+
+```php
+// Owner data
+$private_key = '';
+$public_key  = '';
+$account     = '';
+```
+
+### Build and publish open block
+
+```php
+// Block data
+$difficulty       = 'ffffffc000000000';
+$pairing_block_id = '';
+$received_amount  = '';
+$representative   = '';
+
+// Initialize NanoRPC and NanoBlocks
+$nanorpc    = new php4nano\NanoRPCExt();
+$nanoblock  = new php4nano\NanoBlock($private_key);
+
+// Generate work
+$work = NanoTool::getWork($public_key, $difficulty);
+
+// Build block
+$nanoblock->setWork($work);
+$nanoblock->open($pairing_block_id, $received_amount, $representative);
+
+// Publish block
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblock->block
+           ]);
+```
+
+### Build and publish receive block
+
+```php
+// Block data
+$difficulty       = 'ffffffc000000000';
+$pairing_block_id = ''; // Pairing block_id
+$received_amount  = ''; // Received amount
+$representative   = ''; // New representative (optional)
+
+// Initialize NanoRPC and NanoBlocks
+$nanorpc   = new php4nano\NanoRPCExt();
+$nanoblock = new php4nano\NanoBlock($private_key);
+
+// Get previous block data
+$account_info = $nanorpc->account_info(['account' => $account]);
+$block_info   = $nanorpc->block_info([
+                    'json_block' => true,
+                    'hash'       => $account_info['frontier']
+                ]);
+
+// Generate work
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+
+// Build block
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->receive($pairing_block_id, $received_amount, $representative);
+
+// Publish block
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblock->block
+           ]);
+```
+
+### Build and publish send block
+
+```php
+// Block data
+$difficulty     = 'ffffffc000000000';
+$destination    = '';
+$sending_amount = '';
+$representative = '';
+
+// Initialize NanoRPC and NanoBlocks
+$nanorpc    = new php4nano\NanoRPCExt();
+$nanoblock  = new php4nano\NanoBlock($private_key);
+
+// Get previous block data
+$account_info = $nanorpc->account_info(['account' => $account]);
+$block_info   = $nanorpc->block_info([
+                    'json_block' => true,
+                    'hash'       => $account_info['frontier']
+                ]);
+
+// Generate work
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+
+// Build block
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->send($destination, $sending_amount, $representative);
+
+// Publish block
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblock->block
+           ]);
+```
+
+### Build and publish change block
+
+```php
+// Block data
+$difficulty     = 'ffffffc000000000';
+$representative = '';
+
+// Initialize NanoRPC and NanoBlocks
+$nanorpc   = new php4nano\NanoRPCExt();
+$nanoblock = new php4nano\NanoBlock($private_key);
+
+// Get previous block data
+$account_info = $nanorpc->account_info(['account' => $account]);
+$block_info   = $nanorpc->block_info([
+                    'json_block' => true,
+                    'hash'       => $account_info['frontier']
+                ]);
+
+// Generate work
+$work = NanoTool::getWork($account_info['frontier'], $difficulty);
+
+// Build block
+$nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$nanoblock->setWork($work);
+$nanoblock->change($representative);
+
+// Publish block
+$process = $nanorpc->process([
+               'json_block' => 'true',
+               'block' => $nanoblock->block
+           ]);
+```
