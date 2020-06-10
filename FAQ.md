@@ -1,3 +1,9 @@
+## Index
+
+[**Why not use libsodium extension?**](#why-not-use-libsodium-extension)
+
+<br/>
+
 ### Why not use libsodium extension?
 
 There are two problems that prevent the use of this extension
