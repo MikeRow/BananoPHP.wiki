@@ -230,6 +230,8 @@ $this->block
 ### Build and publish open block
 
 ```php
+use php4nano\NanoTool as NanoTool;
+
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -262,6 +264,8 @@ $process = $nanorpc->process([
 ### Build and publish receive block
 
 ```php
+use php4nano\NanoTool as NanoTool;
+
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -302,6 +306,8 @@ $process = $nanorpc->process([
 ### Build and publish send block
 
 ```php
+use php4nano\NanoTool as NanoTool;
+
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -342,6 +348,8 @@ $process = $nanorpc->process([
 ### Build and publish change block
 
 ```php
+use php4nano\NanoTool as NanoTool;
+
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
