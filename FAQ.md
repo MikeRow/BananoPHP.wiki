@@ -24,6 +24,6 @@ There are two problems that prevent the use of this extension
 
 ### Why not use ed25519 php extension?
 
-Of course extensions like [encedo/php-ed25519-ext](https://github.com/encedo/php-ed25519-ext) would speed up signing operations.
+Of course extensions like [encedo/php-ed25519-ext](https://github.com/encedo/php-ed25519-ext) would speed up signing operations
 
-The point is that these operations represent a criticality in terms of performances mostly in a node that have to process hundreds of checks or signing each second.
+The point is that these operations represent a criticality in terms of performances mostly in a node that have to process hundreds of checks or signing each second
