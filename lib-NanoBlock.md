@@ -24,6 +24,11 @@ Class for building Nano blocks
 
 [**Examples**](#examples)
 
+- [Build and publish open block](#build-and-publish-open-block)
+- [Build and publish receive block](#build-and-publish-receive-block)
+- [Build and publish send block](#build-and-publish-send-block)
+- [Build and publish change block](#build-and-publish-change-block)
+
 <br/>
 
 ## Data type
