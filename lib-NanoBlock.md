@@ -24,10 +24,10 @@ Class for building Nano blocks
 
 [**Examples**](#examples)
 
-- [Build and publish open block](#build-and-publish-open-block)
-- [Build and publish receive block](#build-and-publish-receive-block)
-- [Build and publish send block](#build-and-publish-send-block)
-- [Build and publish change block](#build-and-publish-change-block)
+- [Build open block](#build-open-block)
+- [Build receive block](#build-receive-block)
+- [Build send block](#build-send-block)
+- [Build change block](#build-change-block)
 
 <br/>
 
@@ -227,7 +227,7 @@ $this->block
 - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
-### Build and publish open block
+### Build open block
 
 ```php
 use php4nano\NanoTool as NanoTool;
@@ -253,15 +253,9 @@ $work = NanoTool::getWork($public_key, $open_difficulty);
 // Build block
 $nanoblock->setWork($work);
 $nanoblock->open($pairing_block_id, $received_amount, $representative);
-
-// Publish block
-$process = $nanorpc->process([
-    'json_block' => 'true',
-    'block' => $nanoblock->block
-]);
 ```
 
-### Build and publish receive block
+### Build receive block
 
 ```php
 use php4nano\NanoTool as NanoTool;
@@ -295,15 +289,9 @@ $work = NanoTool::getWork($account_info['frontier'], $receive_difficulty);
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblock->setWork($work);
 $nanoblock->receive($pairing_block_id, $received_amount, $representative);
-
-// Publish block
-$process = $nanorpc->process([
-    'json_block' => 'true',
-    'block' => $nanoblock->block
-]);
 ```
 
-### Build and publish send block
+### Build send block
 
 ```php
 use php4nano\NanoTool as NanoTool;
@@ -337,15 +325,9 @@ $work = NanoTool::getWork($account_info['frontier'], $send_difficulty);
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblock->setWork($work);
 $nanoblock->send($destination, $sending_amount, $representative);
-
-// Publish block
-$process = $nanorpc->process([
-    'json_block' => 'true',
-    'block' => $nanoblock->block
-]);
 ```
 
-### Build and publish change block
+### Build change block
 
 ```php
 use php4nano\NanoTool as NanoTool;
@@ -377,10 +359,4 @@ $work = NanoTool::getWork($account_info['frontier'], $change_difficulty);
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
 $nanoblock->setWork($work);
 $nanoblock->change($representative);
-
-// Publish block
-$process = $nanorpc->process([
-    'json_block' => 'true',
-    'block' => $nanoblock->block
- ]);
 ```
