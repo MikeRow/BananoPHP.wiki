@@ -223,10 +223,6 @@ $this->block
 
 ## Examples
 
-To generate work [getWork()](https://github.com/mikerow/php4nano/wiki/lib-NanoTool#getwork) is used, but one of these tools is highly recommended instead
-- [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
-- [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
-
 ### Build open block
 
 ```php
