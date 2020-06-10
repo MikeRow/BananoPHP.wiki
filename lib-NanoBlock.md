@@ -223,7 +223,7 @@ $this->block
 
 ## Examples
 
-`NanoTool::getWork()` is used to generate work, but one of these tools is highly recommended instead
+[NanoTool::getWork()](https://github.com/mikerow/php4nano/wiki/lib-NanoTool#getwork) is used to generate work, but one of these tools is highly recommended instead
 - [nanocurrency/nano-work-server](https://github.com/nanocurrency/nano-work-server)
 - [nanocurrency/nano-pow-server](https://github.com/nanocurrency/nano-pow-server)
 
