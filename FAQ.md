@@ -1,7 +1,7 @@
 ## Index
 
-- [**How perform math operations with Nano raws?**](#how-perform-math-operations-with-nano-raws)
-- [**Why not use libsodium extension?**](#why-not-use-libsodium-extension)
+- [How perform math operations with Nano raws?](#how-perform-math-operations-with-nano-raws)
+- [Why not use libsodium extension?](#why-not-use-libsodium-extension)
 
 <br/>
 
