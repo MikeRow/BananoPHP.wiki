@@ -1,7 +1,5 @@
 Class for building Nano blocks
 
-Read detailed usage examples at https://github.com/mikerow/php4nano/wiki/tutorial-Build-blocks
-
 <br/>
 
 ## Index
