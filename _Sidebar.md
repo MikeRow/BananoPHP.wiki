@@ -11,7 +11,3 @@
 [NanoRPC](lib-NanoRPC)<br/>
 [NanoRPCExt](lib-NanoRPCExt)<br/>
 [NanoTool](lib-NanoTool)<br/>
-
-## tutorial
-
-[Build blocks](tutorial-Build-blocks)<br/>
