@@ -246,7 +246,7 @@ $nanoblock = new php4nano\NanoBlock($private_key);
 
 // Generate work
 $work = $nanowork->work_generate([
-    'hash' => $account_info['frontier'],
+    'hash' => $public_key,
     'difficulty' => $change_difficulty
 ]);
 
