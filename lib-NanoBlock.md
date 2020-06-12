@@ -245,7 +245,10 @@ $nanowork  = new php4nano\NanoRPC('localhost', '7080');
 $nanoblock = new php4nano\NanoBlock($private_key);
 
 // Generate work
-$work = $nanowork->work_generate(['hash' => $public_key, 'difficulty' => $change_difficulty]);
+$work = $nanowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $change_difficulty
+]);
 
 // Build block
 $nanoblock->setWork($work['work']);
@@ -281,7 +284,10 @@ $block_info   = $nanorpc->block_info([
 ]);
 
 // Generate work
-$work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficulty' => $change_difficulty]);
+$work = $nanowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $change_difficulty
+]);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -318,7 +324,10 @@ $block_info   = $nanorpc->block_info([
 ]);
 
 // Generate work
-$work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficulty' => $change_difficulty]);
+$work = $nanowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $change_difficulty
+]);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
@@ -353,7 +362,10 @@ $block_info   = $nanorpc->block_info([
 ]);
 
 // Generate work
-$work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficulty' => $change_difficulty]);
+$work = $nanowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $change_difficulty
+]);
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
