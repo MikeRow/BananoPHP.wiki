@@ -480,10 +480,10 @@ NanoTool::validWork($hash, $work, $difficulty);
 $hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
 // Get the first private_key, public_key, account
-$account_0 = NanoTool::seed2keys($hex, 0, true);
+$account0 = NanoTool::seed2keys($hex, 0, true);
 
 // Get the second private_key, public_key, account
-$account_1 = NanoTool::seed2keys($hex, 1, true); 
+$account1 = NanoTool::seed2keys($hex, 1, true); 
 ```
 
 ### Nano/Natrium seed: hexadecimal to mnemonic
@@ -566,8 +566,8 @@ $mnem = [
 $mseed = NanoTool::mnem2mseed($mnem, '');
 
 // Get the first private_key, public_key, account
-$account_0 = NanoTool::mseed2keys($mseed, 0, true);
+$account0 = NanoTool::mseed2keys($mseed, 0, true);
 
 // Get the second private_key, public_key, account
-$account_1 = NanoTool::mseed2keys($mseed, 1, true);
+$account1 = NanoTool::mseed2keys($mseed, 1, true);
 ```
