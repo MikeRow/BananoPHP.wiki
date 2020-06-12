@@ -248,7 +248,7 @@ $nanoblock = new php4nano\NanoBlock($private_key);
 $work = $nanowork->work_generate(['hash' => $public_key, 'difficulty' => $change_difficulty]);
 
 // Build block
-$nanoblock->setWork($work);
+$nanoblock->setWork($work['work']);
 $nanoblock->open($pairing_block_id, $received_amount, $representative);
 ```
 
@@ -285,7 +285,7 @@ $work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficul
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblock->setWork($work);
+$nanoblock->setWork($work['work']);
 $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 ```
 
@@ -322,7 +322,7 @@ $work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficul
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblock->setWork($work);
+$nanoblock->setWork($work['work']);
 $nanoblock->send($destination, $sending_amount, $representative);
 ```
 
@@ -357,6 +357,6 @@ $work = $nanowork->work_generate(['hash' => $account_info['frontier'], 'difficul
 
 // Build block
 $nanoblock->setPrev($account_info['frontier'], $block_info['contents']);
-$nanoblock->setWork($work);
+$nanoblock->setWork($work['work']);
 $nanoblock->change($representative);
 ```
