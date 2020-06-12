@@ -247,7 +247,7 @@ $nanoblock = new php4nano\NanoBlock($private_key);
 // Generate work
 $work = $nanowork->work_generate([
     'hash' => $public_key,
-    'difficulty' => $change_difficulty
+    'difficulty' => $open_difficulty
 ]);
 
 // Build block
@@ -286,7 +286,7 @@ $block_info   = $nanorpc->block_info([
 // Generate work
 $work = $nanowork->work_generate([
     'hash' => $account_info['frontier'],
-    'difficulty' => $change_difficulty
+    'difficulty' => $receive_difficulty
 ]);
 
 // Build block
@@ -326,7 +326,7 @@ $block_info   = $nanorpc->block_info([
 // Generate work
 $work = $nanowork->work_generate([
     'hash' => $account_info['frontier'],
-    'difficulty' => $change_difficulty
+    'difficulty' => $send_difficulty
 ]);
 
 // Build block
