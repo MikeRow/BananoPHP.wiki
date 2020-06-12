@@ -55,47 +55,16 @@ $nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
 ```
 
 ### setSSL()
-> set SSL connection 
-<pre>
-Arguments:
-(string) $path_to_certificate , default null
-</pre>
-
-```php
-$nanorpc->setSSL();
-```
-Using optional CA certificate
-```php
-$nanorpc->setSSL($path_to_certificate);
-```
+> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#setssl
 
 ### unsetSSL()
-> unset SSL connection 
-
-```php
-$nanorpc->unsetSSL();
-```
+> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#unsetssl
 
 ### setBasicAuth()
-> set basic authentication
-<pre>
-Arguments:
-(string) $username
-(string) $password , default null
-</pre>
-
-```php
-$nanorpc->setBasicAuth($username);
-```
-```php
-$nanorpc->setBasicAuth($username, $password);
-```
+> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#setbasicauth
 
 ### unsetBasicAuth()
-> unset basic authentication
-```php
-$nanorpc->unsetBasicAuth();
-```
+> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#unsetbasicauth
 
 <br/>
 
