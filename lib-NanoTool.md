@@ -393,7 +393,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) new difficulty
+(hex_string) multiplied difficulty
 </pre>
 
 ```php
@@ -402,7 +402,7 @@ NanoTool::mult2diff($difficulty, $multiplier);
 
 
 ### diff2mult()
-> get multiplier from difficulty
+> get multiplier from difficulties
 <pre>
 Arguments:
 (hex_string) $base_difficulty
