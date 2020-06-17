@@ -12,8 +12,6 @@ Class for performing node-independent Nano functions
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
-- [arr2bin()](#arr2bin)
-- [bin2arr()](#bin2arr)
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
@@ -26,11 +24,12 @@ Class for performing node-independent Nano functions
 - [hex2mnem()](#hex2mnem)
 - [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
-- [getBlockId()](#getBlockId)
-- [signMsg()](#signMsg)
+- [hashHexs()](#hashHexs)
+- [sign()](#sign)
 - [validSign()](#validSign)
-- [multDiff()](#multDiff)
-- [getWork()](#getWork)
+- [mult2diff()](#mult2diff)
+- [diff2mult()](#diff2mult)
+- [work()](#work)
 - [validWork()](#validWork)
 
 [**Examples**](#examples)
@@ -105,34 +104,6 @@ Return:
 
 ```php
 NanoTool::HARDENED;
-```
-
-### arr2bin()
-> convert integer array to binary string
-<pre>
-Arguments:
-(int_array) $int_array
-</pre>
-<pre>
-Return:
-(bin_string) bin string
-</pre>
-```php
-NanoTool::arr2bin($int_array);
-```
-
-### bin2arr()
-> convert binary string to integer array
-<pre>
-Arguments:
-(bin_string) $bin_string
-</pre>
-<pre>
-Return:
-(int_array) int array
-</pre>
-```php
-NanoTool::bin2arr($bin_string);
 ```
 
 ### den2raw()
@@ -365,22 +336,22 @@ Get `account`
 NanoTool::mseed2keys($seed, $index, true);
 ```
 
-### getBlockId()
-> get block ID
+### hashHexs()
+> hash array of hexadecimals
 <pre>
 Arguments:
 (hex_array) $hex_array
 </pre>
 <pre>
 Return:
-(hex_string) block ID
+(hex_string) hash
 </pre>
 
 ```php
-NanoTool::getBlockId($hex_array);
+NanoTool::hashHexs($hex_array);
 ```
 
-### signMsg()
+### sign()
 > sign message
 <pre>
 Arguments:
@@ -393,7 +364,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::signMsg($private_key, $message);
+NanoTool::sign($private_key, $message);
 ```
 
 ### validSign()
@@ -413,8 +384,8 @@ Return:
 NanoTool::validSign($hash, $signature, $account_id);
 ```
 
-### multDiff()
-> get difficulty multiplied by multiplier
+### mult2diff()
+> get difficulty from multiplier
 <pre>
 Arguments:
 (hex_string) $difficulty
@@ -422,14 +393,31 @@ Arguments:
 </pre>
 <pre>
 Return:
-(hex_string) multiplied difficulty
+(hex_string) new difficulty
 </pre>
 
 ```php
-NanoTool::multDiff($difficulty, $multiplier);
+NanoTool::mult2diff($difficulty, $multiplier);
 ```
 
-### getWork()
+
+### diff2mult()
+> get multiplier from difficulty
+<pre>
+Arguments:
+(hex_string) $base_difficulty
+(hex_string) $difficulty
+</pre>
+<pre>
+Return:
+(float) multiplier
+</pre>
+
+```php
+NanoTool::diff2mult($base_difficulty, $difficulty);
+```
+
+### work()
 > generate work
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
@@ -449,7 +437,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::getWork($hash, $difficulty);
+NanoTool::work($hash, $difficulty);
 ```
 
 ### validWork()
