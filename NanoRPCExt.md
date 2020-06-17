@@ -55,23 +55,23 @@ $nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
 ```
 
 ### setSSL()
-> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#setssl
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#setssl
 
 ### unsetSSL()
-> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#unsetssl
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#unsetssl
 
 ### setBasicAuth()
-> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#setbasicauth
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#setbasicauth
 
 ### unsetBasicAuth()
-> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#unsetbasicauth
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#unsetbasicauth
 
 <br/>
 
 ## Usage
 
 ### __call()
-> https://github.com/mikerow/php4nano/wiki/lib-NanoRPC#__call
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#__call
 
 ### wallet_sweep()
 > send all funds from wallet to destination
