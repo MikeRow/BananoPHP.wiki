@@ -355,8 +355,8 @@ NanoTool::hashHexs($hex_array);
 > sign message
 <pre>
 Arguments:
-(hex_string) $private_key
 (hex_string) $message
+(hex_string) $private_key
 </pre>
 <pre>
 Return:
@@ -364,24 +364,24 @@ Return:
 </pre>
 
 ```php
-NanoTool::sign($private_key, $message);
+NanoTool::sign($message, $private_key);
 ```
 
 ### validSign()
 > validate signature
 <pre>
 Arguments:
-(hex_string) $hash
+(hex_string) $message
 (hex_string) $signature
 (string)     $account
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature / $hash if valid
+(bool/string) false if invalid signature / $message if valid
 </pre>
 
 ```php
-NanoTool::validSign($hash, $signature, $account_id);
+NanoTool::validSign($message, $signature, $account_id);
 ```
 
 ### mult2diff()
@@ -445,8 +445,8 @@ NanoTool::work($hash, $difficulty);
 <pre>
 Arguments:
 (hex_string) $hash
-(hex_string) $work
 (hex_string) $difficulty
+(hex_string) $work
 </pre>
 <pre>
 Return:
@@ -454,7 +454,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::validWork($hash, $work, $difficulty);
+NanoTool::validWork($hash, $difficulty, $work);
 ```
 
 <br/>
