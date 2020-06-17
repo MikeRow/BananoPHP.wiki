@@ -2,7 +2,7 @@
 
 [Getting started](home)<br/>
 
-## lib
+## src
 
 [NanoBlock](lib-NanoBlock)<br/>
 [NanoCLI](lib-NanoCLI)<br/>
