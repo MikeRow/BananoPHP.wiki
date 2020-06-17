@@ -1,5 +1,7 @@
 Class for building Nano blocks
 
+Read detailed blocks documentation at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
+
 <br/>
 
 ## Index
