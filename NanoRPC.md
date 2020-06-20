@@ -44,6 +44,7 @@ $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 <pre>
 Arguments:
 (string) $path_to_certificate , default null
+(bool)   $insecure            , default true
 </pre>
 
 ```php
@@ -52,6 +53,10 @@ $nanorpc->setSSL();
 Using optional CA certificate
 ```php
 $nanorpc->setSSL($path_to_certificate);
+```
+Disalbing cURL `--insecure`
+```php
+$nanorpc->setSSL($path_to_certificate, false);
 ```
 
 ### unsetSSL()
