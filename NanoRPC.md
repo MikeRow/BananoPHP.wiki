@@ -54,7 +54,7 @@ Using optional CA certificate
 ```php
 $nanorpc->setSSL($path_to_certificate);
 ```
-Disalbing cURL `--insecure`
+Disabling cURL `--insecure`
 ```php
 $nanorpc->setSSL($path_to_certificate, false);
 ```
