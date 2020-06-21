@@ -40,7 +40,7 @@ $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 ```
 
 ### setSSL()
-> set SSL connection 
+> set secure connection 
 <pre>
 Arguments:
 (string) $path_to_CACertificate , default null
@@ -55,7 +55,7 @@ $nanorpc->setSSL($path_to_CACertificate);
 ```
 
 ### unsetSSL()
-> unset SSL connection 
+> unset secure connection 
 
 ```php
 $nanorpc->unsetSSL();
