@@ -101,12 +101,12 @@ Return:
 $nanorpc->account_balance(['account' => $account]);
 ```
 
-The return `response` is an `array` and stored in 
+The return response is an `array` and stored in 
 ```php
 $this->response
 ```
 
-The raw JSON `response` is stored in
+The raw JSON response is stored in
 ```php
 $this->responseRaw
 ```
@@ -116,7 +116,7 @@ When cURL or node call fails for any reason, it will return `false` and put the 
 $this->error
 ```
 
-The HTTP `status` code can be found in
+The HTTP status code can be found in
 ```php
 $this->status
 ```
