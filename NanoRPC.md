@@ -116,7 +116,7 @@ When cURL or node call fails for any reason, it will return `false` and put the 
 $this->error
 ```
 
-The HTTP status code can be found in
+The HTTP status code is an `integer` and can be found in
 ```php
 $this->status
 ```
