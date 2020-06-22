@@ -123,6 +123,16 @@ The raw JSON `response` is stored in
 $this->responseRaw
 ```
 
+The `response` timestamp (millisecond) is stored in
+```php
+$this->responseTime
+```
+
+The `response` code is stored in
+```php
+$this->responseCode
+```
+
 When cURL or node call fails for any reason, it will return `false` and put the error message in 
 ```php
 $this->error
