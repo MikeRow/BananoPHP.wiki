@@ -63,7 +63,7 @@ $nanorpc2->unsetSSL();
 ```
 
 ### setBasicAuth()
-> set basic authentication
+> set Basic authentication
 <pre>
 Arguments:
 (string) $username
