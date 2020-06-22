@@ -134,6 +134,7 @@ $this->responseCode
 ```
 
 When cURL or node call fails for any reason, it will return `false` and put an error message
+The error message is a `string'
 ```php
 $this->error
 ```
