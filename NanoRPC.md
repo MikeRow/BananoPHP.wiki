@@ -111,13 +111,14 @@ The raw JSON response is a `string` and stored in
 $this->responseRaw
 ```
 
-When cURL or node call fails for any reason, it will return `false` and put the error message in 
+When cURL or node call fails for any reason, it will return `false` and put the error message
+The error message is a `string'
 ```php
 $this->error
 ```
 
-The HTTP status code is an `integer` and can be found in
+The HTTP status code is an `integer`<br/>
+It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
 ```php
 $this->status
 ```
-It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
