@@ -128,7 +128,7 @@ The response timestamp (ms) is an `integer`
 $this->responseTime
 ```
 
-The response code is a `string`
+The response code is an `integer`
 ```php
 $this->responseCode
 ```
