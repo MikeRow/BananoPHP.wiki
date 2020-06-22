@@ -113,33 +113,33 @@ Return:
 $nanorpc2->AccountWeight(['account' => $account]);
 ```
 
-The return response is an `array` and stored in 
+The return response is an `array`
 ```php
 $this->response
 ```
 
-The raw JSON response is a `string` and stored in
+The raw JSON response is a `string`
 ```php
 $this->responseRaw
 ```
 
-The response timestamp (ms) is a `string` and is stored in
+The response timestamp (ms) is an `integer`
 ```php
 $this->responseTime
 ```
 
-The response code is a `string` and stored in
+The response code is a `string`
 ```php
 $this->responseCode
 ```
 
-When cURL or node call fails for any reason, it will return `false` and put the error message in 
+When cURL or node call fails for any reason, it will return `false` and put an error message
 ```php
 $this->error
 ```
 
-The HTTP status code is an `integer` and can be found in
+The HTTP status code is an `integer`<br/>
+It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
 ```php
 $this->status
 ```
-It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
