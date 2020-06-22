@@ -106,7 +106,7 @@ The return response is an `array` and stored in
 $this->response
 ```
 
-The raw JSON response is stored in
+The raw JSON response is a `string` and stored in
 ```php
 $this->responseRaw
 ```
