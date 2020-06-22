@@ -173,7 +173,7 @@ Return:
 ```php
 NanoTool::account2public($account_id);
 ```
-Get `true` if valid account
+Returns `true` if valid account
 ```php
 NanoTool::account2public($account_id, false);
 ```
@@ -230,7 +230,7 @@ Return:
 NanoTool::keys();
 ```
 
-Get `account`
+Returns account
 
 ```php
 NanoTool::keys(true);
@@ -330,7 +330,7 @@ Return:
 NanoTool::mseed2keys($master_seed, $index);
 ```
 
-Get `account`
+Returns account
 
 ```php
 NanoTool::mseed2keys($seed, $index, true);
