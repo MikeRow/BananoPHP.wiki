@@ -57,8 +57,9 @@ The return response is an `array`, in which each element represents a row of the
 $this->response
 ```
 
-The raw response is a `string`<br/>
-The return is `null` if there is no ouput or an error occurs
+The raw response is a `string`
 ```php
 $this->responseRaw
 ```
+
+The return response is `null` if there is no ouput or an error occurs
