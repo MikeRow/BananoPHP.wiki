@@ -123,12 +123,12 @@ The raw JSON response is a `string` and stored in
 $this->responseRaw
 ```
 
-The response timestamp (ms) is stored in
+The response timestamp (ms) is a `string` and is stored in
 ```php
 $this->responseTime
 ```
 
-The `response` code is stored in
+The response code is a `string` and stored in
 ```php
 $this->responseCode
 ```
@@ -138,7 +138,7 @@ When cURL or node call fails for any reason, it will return `false` and put the 
 $this->error
 ```
 
-The HTTP status code can be found in
+The HTTP status code is a `integer` and can be found in
 ```php
 $this->status
 ```
