@@ -12,7 +12,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
 - [setBasicAuth()](#setBasicAuth)
-- [unsetBasicAuth()](#unsetBasicAuth)
+- [unsetAuth()](#unsetAuth)
 
 [**Usage**](#usage)
 
@@ -76,10 +76,10 @@ $nanorpc->setBasicAuth($username);
 $nanorpc->setBasicAuth($username, $password);
 ```
 
-### unsetBasicAuth()
-> unset basic authentication
+### unsetAuth()
+> unset authentication
 ```php
-$nanorpc->unsetBasicAuth();
+$nanorpc->unsetAuth();
 ```
 		
 <br/>
