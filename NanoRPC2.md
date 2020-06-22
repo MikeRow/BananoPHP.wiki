@@ -28,7 +28,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoRPC object
+> initialize NanoRPC2 object
 <pre>
 Arguments:
 (string)     $hostname , default 'localhost'
