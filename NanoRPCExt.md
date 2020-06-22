@@ -15,7 +15,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
 - [setBasicAuth()](#setBasicAuth)
-- [unsetBasicAuth()](#unsetBasicAuth)
+- [unsetAuth()](#unsetAuth)
 
 [**Usage**](#usage)
 
@@ -63,8 +63,8 @@ $nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
 ### setBasicAuth()
 > https://github.com/mikerow/php4nano/wiki/NanoRPC#setbasicauth
 
-### unsetBasicAuth()
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#unsetbasicauth
+### unsetAuth()
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#unsetauth
 
 <br/>
 
