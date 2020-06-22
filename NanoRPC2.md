@@ -123,7 +123,7 @@ The raw JSON `response` is stored in
 $this->responseRaw
 ```
 
-The `response` timestamp (millisecond) is stored in
+The `response` timestamp (ms) is stored in
 ```php
 $this->responseTime
 ```
