@@ -133,7 +133,7 @@ The response code is an `integer`
 $this->responseCode
 ```
 
-When cURL or node call fails for any reason, it will return `false` and put an error message
+When cURL or node call fails for any reason, it will return `false` and put an error message<br/>
 The error message is a `string'
 ```php
 $this->error
