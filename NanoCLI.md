@@ -57,7 +57,7 @@ The return response is an `array`, in which each element represents a row of the
 $this->response
 ```
 
-The return raw response is a `string` and stored in
+The raw response is a `string` and stored in
 ```php
 $this->responseRaw
 ```
