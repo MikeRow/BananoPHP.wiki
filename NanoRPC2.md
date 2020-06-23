@@ -142,5 +142,5 @@ $this->error
 
 The error code is an `integer`
 ```php
-$this->errprCode
+$this->errorCode
 ```
