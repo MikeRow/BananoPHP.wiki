@@ -128,11 +128,6 @@ The response timestamp (ms) is an `integer`
 $this->responseTime
 ```
 
-The response code is an `integer`
-```php
-$this->responseCode
-```
-
 The HTTP status code is an `integer`<br/>
 It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
 ```php
@@ -143,4 +138,9 @@ When cURL or node call fails for any reason, it will return `false` and put an e
 The error message is a `string`
 ```php
 $this->error
+```
+
+The error code is an `integer`
+```php
+$this->errprCode
 ```
