@@ -4,14 +4,14 @@
 
 Get [Composer](https://getcomposer.org/)
 
-Then run
+**Run**
 <pre>
 composer require mikerow/php4nano
 </pre>
 
 ## Update
 
-Run
+**Run**
 
 <pre>
 composer update
