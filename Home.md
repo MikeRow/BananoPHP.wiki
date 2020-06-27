@@ -6,7 +6,7 @@
 
 **Run**
 <pre>
-composer require mikerow/php4nano
+composer global require mikerow/php4nano
 </pre>
 
 <br/>
@@ -16,5 +16,5 @@ composer require mikerow/php4nano
 **Run**
 
 <pre>
-composer update
+composer global update
 </pre>
