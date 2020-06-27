@@ -9,7 +9,7 @@
 composer require mikerow/php4nano
 </pre>
 
-<br>/
+<br>
 
 ## Update
 
