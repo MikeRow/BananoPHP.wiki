@@ -2,7 +2,7 @@
 
 ## Install
 
-Get [Composer](https://getcomposer.org/)
+**Get** [Composer](https://getcomposer.org/)
 
 **Run**
 <pre>
