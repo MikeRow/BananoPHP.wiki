@@ -47,7 +47,7 @@ Class for performing node-independent Nano functions
 require 'path/to/vendor/autoload.php';
 ```
 ```php
-use php4nano\NanoTool as NanoTool;
+use php4nano\NanoTool;
 ```
 
 <br/>
