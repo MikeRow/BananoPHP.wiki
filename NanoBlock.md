@@ -228,8 +228,6 @@ $this->block
 ### Build open block
 
 ```php
-use php4nano\NanoTool;
-
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -260,8 +258,6 @@ $nanoblock->open($pairing_block_id, $received_amount, $representative);
 ### Build receive block
 
 ```php
-use php4nano\NanoTool;
-
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -300,8 +296,6 @@ $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 ### Build send block
 
 ```php
-use php4nano\NanoTool;
-
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
@@ -340,8 +334,6 @@ $nanoblock->send($destination, $sending_amount, $representative);
 ### Build change block
 
 ```php
-use php4nano\NanoTool;
-
 // Owner data
 $private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
 $public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
