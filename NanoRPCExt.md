@@ -6,9 +6,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ## Index
 
-[**Data type**](#data-type)
-- [sort](#sort)
-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
@@ -27,13 +24,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 <br/>
 
 ## Data type
-
-### sort
-<pre>
-'desc'/'asc'/'list'
-</pre>
-
-<br/>
 
 ## Configuration
 
@@ -80,7 +70,7 @@ Arguments:
 [
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
-    'sort'        => (sort)       $sort        , default 'list'
+    'sort'        => (string)     $sort        , 'desc'/'asc'/'list' default 'list'
 ]
 </pre>
 <pre>
@@ -110,7 +100,7 @@ Arguments:
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
     'amount'      => (string)     $sending_amount
-    'sort'        => (sort)       $sort           , default 'list'
+    'sort'        => (string)     $sort           , 'desc'/'asc'/'list' default 'list'
 ]
 </pre>
 <pre>
@@ -138,7 +128,7 @@ $nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amou
 Arguments:
 [
     'wallet' => (hex_string) $wallet
-    'sort'   => (sort)       $sort   , default 'list'
+    'sort'   => (string)     $sort   , 'desc'/'asc'/'list' default 'list'
 ]
 </pre>
 <pre>
