@@ -31,9 +31,19 @@ Arguments:
 (string)     $transport_type , 'unix_domain_socket'/'TCP'
 (array)      $params
 </pre>
-
+<pre>
+$params for 'unix_domain_socket' $transport_type
+[
+    (string) $path
+]
+$params for 'TCP' $transport_type
+[
+    (string) $hostname
+    (int)    $port
+]
+</pre>
 ```php
-$nanoipc = new php4nano\NanoIPC($hostname, $port, $url);
+$nanoipc = new php4nano\NanoIPC($transport_type, $params);
 ```
 
 ### setNanoAuth()
