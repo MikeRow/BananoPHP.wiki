@@ -36,6 +36,8 @@ $params for 'unix_domain_socket' $transport_type
 [
     (string) $path
 ]
+</pre>
+<pre>
 $params for 'TCP' $transport_type
 [
     (string) $hostname
