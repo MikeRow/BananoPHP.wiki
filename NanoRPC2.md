@@ -32,7 +32,7 @@ require 'path/to/vendor/autoload.php';
 <pre>
 Arguments:
 (string)     $hostname , default 'localhost'
-(dec_string) $port     , default '7076'
+(int)        $port     , default 7076
 (string)     $url      , default 'api/v2'
 </pre>
 
