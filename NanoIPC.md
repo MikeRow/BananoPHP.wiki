@@ -94,6 +94,11 @@ The raw JSON response is a `string`
 $this->responseRaw
 ```
 
+The response type is a `string`
+```php
+$this->responseType
+```
+
 The response timestamp (ms) is an `integer`
 ```php
 $this->responseTime
