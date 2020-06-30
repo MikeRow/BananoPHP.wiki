@@ -119,7 +119,7 @@ $nanorpc->unsetAuth();
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 
-> ℹ️ Method is CamelCase format for API v2
+> ℹ️ Method as CamelCase format for API v2
 
 <pre>
 Arguments:
