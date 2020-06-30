@@ -93,7 +93,7 @@ $nanorpc->setBasicAuth($username, $password);
 ```
 
 ### setNanoAuth()
-> set Nano authentication
+> set Nano authentication, valid only for API version 2
 <pre>
 Arguments:
 (string) $nano_api_key
