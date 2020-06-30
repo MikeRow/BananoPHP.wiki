@@ -156,7 +156,7 @@ Return:
 (array) response
 </pre>
 ```php
-$nanoipc->response
+$nanorpc->response
 ```
 
 ### responseRaw
@@ -166,7 +166,7 @@ Return:
 (array) raw response
 </pre>
 ```php
-$nanoipc->responseRaw
+$nanorpc->responseRaw
 ```
 
 ### status
@@ -176,7 +176,7 @@ Return:
 (int) HTTP status
 </pre>
 ```php
-$nanoipc->status
+$nanorpc->status
 ```
 
 ### error
@@ -186,7 +186,7 @@ Return:
 (string) error
 </pre>
 ```php
-$nanoipc->error
+$nanorpc->error
 ```
 
 ### responseId
@@ -199,7 +199,7 @@ Return:
 (int) response id
 </pre>
 ```php
-$nanoipc->responseId
+$nanorpc->responseId
 ```
 
 ### responseType
@@ -212,7 +212,7 @@ Return:
 (string) response type
 </pre>
 ```php
-$nanoipc->responseType
+$nanorpc->responseType
 ```
 
 ### responseTime
@@ -225,7 +225,7 @@ Return:
 (int) response time
 </pre>
 ```php
-$nanoipc->responseTime
+$nanorpc->responseTime
 ```
 
 ### errorCode
@@ -238,5 +238,5 @@ Return:
 (int) response error code
 </pre>
 ```php
-$nanoipc->erroCode
+$nanorpc->erroCode
 ```
