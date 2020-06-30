@@ -22,7 +22,6 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [response](#response)
 - [responseRaw](#responseraw)
 - [error](#error)
-- [responseId](#responseid)
 - [responseType](#responsetype)
 - [responseTime](#responsetime)
 - [errorCode](#errorcode)
@@ -150,23 +149,10 @@ Return:
 $nanoipc->error
 ```
 
-### responseId
-> last call response ID
-
-> ⚠️ Available only for encoding 3 / 4
-
-<pre>
-Return:
-(int) response ID
-</pre>
-```php
-$nanoipc->responseId
-```
-
 ### responseType
 > last call response message type
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding 3/4
 
 <pre>
 Return:
@@ -177,9 +163,9 @@ $nanoipc->responseType
 ```
 
 ### responseTime
-> last call response time
+> last call response timestamp
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding 3/4
 
 <pre>
 Return:
@@ -192,7 +178,7 @@ $nanoipc->responseTime
 ### errorCode
 > last call error code
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding 3/4
 
 <pre>
 Return:
