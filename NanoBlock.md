@@ -23,7 +23,7 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 [**Properties**](#properties)
 
 - [block](#block)
-- [blockID](#blockid)
+- [blockId](#blockid)
 
 [**Examples**](#examples)
 
@@ -186,7 +186,7 @@ Return:
 $this->block
 ```
 
-### blockID
+### blockId
 > last built block ID
 <pre>
 Return:
