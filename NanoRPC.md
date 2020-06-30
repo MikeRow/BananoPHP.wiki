@@ -138,46 +138,94 @@ $nanorpc->AccountWeight(['account' => $account]);
 
 ## Properties
 
-The return response / `message` is stored in
+### response
+> last call response
+<pre>
+Return:
+(array) response
+</pre>
 ```php
-$this->response
+$nanoipc->response
 ```
 
-#### API v1 / v2
-
-The raw JSON response is stored in
+### responseRaw
+> last call raw response
+<pre>
+Return:
+(array) raw response
+</pre>
 ```php
-$this->responseRaw
+$nanoipc->responseRaw
 ```
 
-The HTTP status code is stored in
+### status
+> last call HTTP status code
+<pre>
+Return:
+(int) HTTP status
+</pre>
 ```php
-$this->status
+$nanoipc->status
 ```
 
-The error is stored in
+### error
+> last call node or cURL error
+<pre>
+Return:
+(string) error
+</pre>
 ```php
-$this->error
+$nanoipc->error
 ```
 
-#### API v2 only
+### id
+> last call response id
 
-The response `id` is stored in
+> ⚠️ Available only for encoding 3 / 4
+
+<pre>
+Return:
+(int) response id
+</pre>
 ```php
-$this->responseId
+$nanoipc->id
 ```
 
-The `message_type` is stored in
+### responseType
+> last call response `message_type`
+
+> ⚠️ Available only for encoding 3 / 4
+
+<pre>
+Return:
+(string) response type
+</pre>
 ```php
-$this->responseType
+$nanoipc->responseType
 ```
 
-The response `time` (ms) is stored in
+### responseTime
+> last call response `time`
+
+> ⚠️ Available only for encoding 3 / 4
+
+<pre>
+Return:
+(int) response time
+</pre>
 ```php
-$this->responseTime
+$nanoipc->responseTime
 ```
 
-The error `code` is stored in
+### errorCode
+> last call error `code`
+
+> ⚠️ Available only for encoding 3 / 4
+
+<pre>
+Return:
+(int) response error code
+</pre>
 ```php
-$this->errorCode
+$nanoipc->erroCode
 ```
