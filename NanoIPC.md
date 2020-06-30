@@ -164,7 +164,7 @@ $nanoipc->responseId
 ```
 
 ### responseType
-> last call response `message_type`
+> last call response message type
 
 > ⚠️ Available only for encoding 3 / 4
 
@@ -177,7 +177,7 @@ $nanoipc->responseType
 ```
 
 ### responseTime
-> last call response `time`
+> last call response time
 
 > ⚠️ Available only for encoding 3 / 4
 
@@ -190,7 +190,7 @@ $nanoipc->responseTime
 ```
 
 ### errorCode
-> last call error `code`
+> last call error code
 
 > ⚠️ Available only for encoding 3 / 4
 
