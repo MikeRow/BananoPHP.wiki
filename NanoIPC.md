@@ -91,40 +91,40 @@ $nanoipc->AccountWeight(['account' => $account]);
 
 The return `message` is stored in
 ```php
-(array) $this->response
+$this->response
 ```
 
 The raw JSON response is stored in
 ```php
-(string) $this->responseRaw
+$this->responseRaw
 ```
 
 The response `id` is stored in
 ```php
-(int) $this->responseId
+$this->responseId
 ```
 
 The `message_type` is stored in
 ```php
-(string) $this->responseType
+$this->responseType
 ```
 
 The response `time` (ms) is stored in
 ```php
-(int) $this->responseTime
+$this->responseTime
 ```
 
 The HTTP status code is stored in
 ```php
-(int) $this->status
+$this->status
 ```
 
 The error is stored in
 ```php
-(string) $this->error
+$this->error
 ```
 
 The error `code` is stored in
 ```php
-(int) $this->errorCode
+$this->errorCode
 ```
