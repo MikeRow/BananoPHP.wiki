@@ -19,6 +19,15 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 
 [**Properties**](#properties)
 
+- [response](#response)
+- [responseRaw](#responseraw)
+- [status](#status)
+- [error](#error)
+- [responseId](#responseid)
+- [responseType](#responsetype)
+- [responseTime](#responsetime)
+- [errorCode](#errorcode)
+
 <br/>
 
 ## Configuration
@@ -132,34 +141,64 @@ Return:
 $nanoipc->responseRaw
 ```
 
-
-
-The response `id` is stored in
+### error
+> last call node or cURL error
+<pre>
+Return:
+(string) error
+</pre>
 ```php
-$this->responseId
+$nanoipc->error
 ```
 
-The `message_type` is stored in
+### responseId
+> last call response id
+
+> ⚠️ Available only for API v2
+
+<pre>
+Return:
+(int) response id
+</pre>
 ```php
-$this->responseType
+$nanoipc->responseId
 ```
 
-The response `time` (ms) is stored in
+### responseType
+> last call response `message_type`
+
+> ⚠️ Available only for API v2
+
+<pre>
+Return:
+(string) response type
+</pre>
 ```php
-$this->responseTime
+$nanoipc->responseType
 ```
 
-The HTTP status code is stored in
+### responseTime
+> last call response `time`
+
+> ⚠️ Available only for API v2
+
+<pre>
+Return:
+(int) response time
+</pre>
 ```php
-$this->status
+$nanoipc->responseTime
 ```
 
-The error is stored in
-```php
-$this->error
-```
+### errorCode
+> last call error `code`
 
-The error `code` is stored in
+> ⚠️ Available only for API v2
+
+<pre>
+Return:
+(int) response error code
+</pre>
 ```php
-$this->errorCode
+$nanoipc->erroCode
 ```
