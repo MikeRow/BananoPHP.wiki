@@ -25,6 +25,13 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [wallet_send()](#wallet_send)
 - [wallet_weight()](#wallet_weight)
 
+[**Properties**](#properties)
+
+- [response](#response)
+- [responseRaw](#responseraw)
+- [status](#status)
+- [error](#error)
+
 <br/>
 
 ## Configuration
@@ -148,3 +155,19 @@ Return:
 ```php
 $nanorpc->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ```
+
+<br/>
+
+## Properties
+
+### response
+https://github.com/mikerow/php4nano/wiki/NanoRPC#response
+
+### responseRaw
+https://github.com/mikerow/php4nano/wiki/NanoRPC#responseraw
+
+### status
+https://github.com/mikerow/php4nano/wiki/NanoRPC#status
+
+### error
+https://github.com/mikerow/php4nano/wiki/NanoRPC#error
