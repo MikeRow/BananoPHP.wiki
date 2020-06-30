@@ -94,16 +94,6 @@ The raw JSON response is a `string` and stored in
 $this->responseRaw
 ```
 
-The HTTP status code is an `integer` and stored in
-```php
-$this->status
-```
-
-The error is a `string` and stored in
-```php
-$this->error
-```
-
 The response id is an `integer` and stored in
 ```php
 $this->responseId
@@ -117,6 +107,16 @@ $this->responseType
 The response timestamp (ms) is an `integer` and stored in
 ```php
 $this->responseTime
+```
+
+The HTTP status code is an `integer` and stored in
+```php
+$this->status
+```
+
+The error is a `string` and stored in
+```php
+$this->error
 ```
 
 The error code is an `integer` and stored in
