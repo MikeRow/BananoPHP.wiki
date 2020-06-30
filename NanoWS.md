@@ -28,44 +28,22 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoIPC object, encoding `4` (json over flatbuffers) is used
+> initialize NanoWS object
 <pre>
 Arguments:
-(string)     $transport_type , 'unix_domain_socket'/'TCP'
-(array)      $params
+(string)     $hostname , default 'localhost'
+(int)        $port     , default 7078
+(string)     $url      , default null
 </pre>
-<pre>
-$params for 'unix_domain_socket' $transport_type
-[
-    'path_to_socket' => (string) $path_to_socket
-]
-</pre>
-<pre>
-$params for 'TCP' $transport_type
-[
-    'hostname' => (string) $hostname
-    'port'     => (int)    $port
-]
-</pre>
+
 ```php
-$nanoipc = new php4nano\NanoIPC($transport_type, $params);
+$nanows = new php4nano\NanoWS($hostname, $port, $url);
 ```
 
-### setNanoAuth()
-> set Nano authentication
-<pre>
-Arguments:
-(string) $nano_api_key
-</pre>
-
+### __destruct()
+> close WebSocket connection
 ```php
-$nanoipc->setNanoAuth($nano_api_key);
-```
-
-### unsetAuth()
-> unset authentication
-```php
-$nanoipc->unsetAuth();
+unset($nanows);
 ```
 		
 <br/>
@@ -82,38 +60,3 @@ Arguments:
 Return:
 (array)
 </pre>
-
-```php
-$nanoipc->AccountWeight(['account' => $account]);
-```
-
-The return response is an `array`
-```php
-$this->response
-```
-
-The raw JSON response is a `string`
-```php
-$this->responseRaw
-```
-
-The response type is a `string`
-```php
-$this->responseType
-```
-
-The response timestamp (ms) is an `integer`
-```php
-$this->responseTime
-```
-
-When socket or node call fails for any reason, it will return `false` and put an error message<br/>
-The error message is a `string`
-```php
-$this->error
-```
-
-The error code is an `integer`
-```php
-$this->errorCode
-```
