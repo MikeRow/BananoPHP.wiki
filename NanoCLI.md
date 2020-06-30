@@ -54,10 +54,10 @@ $nanocli->account_key(['account' => $account]);
 
 The return response, in which each element represents a row of the output, is stored in
 ```php
-(array) $this->response
+$this->response
 ```
 
 The raw plain text response is stored in
 ```php
-(string) $this->responseRaw
+$this->responseRaw
 ```
