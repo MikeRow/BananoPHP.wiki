@@ -182,13 +182,13 @@ $nanorpc->responseType
 ```
 
 ### responseTime
-> last call response time
+> last call response timestamp (ms)
 
 > ⚠️ Available only for API v2
 
 <pre>
 Return:
-(int) response time
+(int) response timestamp
 </pre>
 ```php
 $nanorpc->responseTime
