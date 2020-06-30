@@ -17,6 +17,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 
 - [__call()](#__call)
 
+[**Properties**](#properties)
+
 <br/>
 
 ## Configuration
