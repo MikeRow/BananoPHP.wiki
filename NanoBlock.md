@@ -26,6 +26,9 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 
 [**Properties**](#properties)
 
+- [block](#block)
+- [blockID](#blockid)
+
 [**Examples**](#examples)
 
 - [Build open block](#build-open-block)
@@ -136,13 +139,6 @@ Return:
 $nanoblock->open($pairing_block_id, $received_amount, $representative);
 ```
 The return block ID is a `string` and stored in 
-```php
-$this->blockId
-```
-The return block is an `array` and stored in 
-```php
-$this->block
-```
 
 ### receive()
 > Build receive block
@@ -162,14 +158,6 @@ $nanoblock->receive($pairing_block_id, $received_amount);
 ```
 ```php
 $nanoblock->receive($pairing_block_id, $received_amount, $representative);
-```
-The return block ID is a `string` and stored in 
-```php
-$this->blockId
-```
-The return block is an `array` and stored in 
-```php
-$this->block
 ```
 
 ### send()
@@ -191,14 +179,6 @@ $nanoblock->send($destination, $sending_amount);
 ```php
 $nanoblock->send($destination, $sending_amount, $representative);
 ```
-The return block ID is a `string` and stored in 
-```php
-$this->blockId
-```
-The return block is an `array` and stored in 
-```php
-$this->block
-```
 
 ### change()
 > Build change block
@@ -219,13 +199,16 @@ $nanoblock->change($representative);
 
 ## Properties
 
-The return block ID is a `string` and stored in 
-```php
-$this->blockId
-```
-The return block is an `array` and stored in 
+### block
+> (array)
 ```php
 $this->block
+```
+
+### blockID
+> (string)
+```php
+$this->blockId
 ```
 
 <br/>
