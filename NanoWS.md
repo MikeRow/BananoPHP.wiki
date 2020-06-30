@@ -50,13 +50,68 @@ unset($nanows);
 	
 ## Usage
 
-### __call()
-> method (CamelCase) as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
+### subscribe()
+> subscribe to topic
 <pre>
 Arguments:
-(array)
+(string) $topic
+(array)  $options , default []
 </pre>
 <pre>
 Return:
+(int) action id
+</pre>
+```php
+$nanows->subscribe($topic, $options);
+```
+Acknowledgement is always set
+
+### update()
+> update topic
+<pre>
+Arguments:
+(string) $topic
+(array)  $options , default []
+</pre>
+<pre>
+Return:
+(int) action id
+</pre>
+```php
+$nanows->update($topic, $options);
+```
+Acknowledgement is always set
+
+### unsubscribe()
+> update topic
+<pre>
+Arguments:
+(string) $topic
+(array)  $options , default []
+</pre>
+<pre>
+Return:
+(int) action id
+</pre>
+```php
+$nanows->unsubscribe($topic);
+```
+Acknowledgement is always set
+
+### keepalive()
+> keepalive
+Return:
+(int) action id
+</pre>
+```php
+$nanows->keepalive();
+```
+
+### listen()
+> listen to WebSocket
+Return:
 (array)
 </pre>
+```php
+$nanows->listen();
+```
