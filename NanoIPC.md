@@ -54,9 +54,12 @@ $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 
 ### setEncoding()
 > set encoding
+
+> ℹ️ This setting is 1 by default
+
 <pre>
 Arguments:
-(int) $encoding, 1/2/4
+(int) $encoding, 1/2/4 (3 not supported)
 </pre>
 
 ```php
@@ -65,6 +68,9 @@ $nanoipc->setEncoding($encoding);
 
 ### setNanoAuth()
 > set Nano authentication
+
+> ⚠️ This setting is valid only for encoding 4
+
 <pre>
 Arguments:
 (string) $nano_api_key
