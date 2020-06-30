@@ -93,7 +93,7 @@ $nanorpc->setBasicAuth($username, $password);
 ```
 
 ### setNanoAuth()
-> set Nano authentication, valid only for API version 2
+> set Nano authentication, valid only for API v2
 <pre>
 Arguments:
 (string) $nano_api_key
@@ -138,16 +138,6 @@ The raw JSON response is a `string`
 $this->responseRaw
 ```
 
-The response type is a `string`
-```php
-$this->responseType
-```
-
-The response timestamp (ms) is an `integer`
-```php
-$this->responseTime
-```
-
 The HTTP status code is an `integer`<br/>
 It will either be a valid HTTP status code or will be `0` if cURL was unable to connect
 ```php
@@ -158,6 +148,23 @@ When cURL or node call fails for any reason, it will return `false` and put an e
 The error message is a `string`
 ```php
 $this->error
+```
+
+#### API v2 only
+
+The response id is an `integer`
+```php
+$this->responseId
+```
+
+The response type is a `string`
+```php
+$this->responseType
+```
+
+The response timestamp (ms) is an `integer`
+```php
+$this->responseTime
 ```
 
 The error code is an `integer`
