@@ -70,7 +70,10 @@ $nanoipc->unsetAuth();
 ## Usage
 
 ### __call()
-> method (CamelCase) as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
+> method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
+
+> ℹ️ Method is CamelCase format
+
 <pre>
 Arguments:
 (array) $arguments
