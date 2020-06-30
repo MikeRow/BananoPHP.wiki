@@ -41,11 +41,11 @@ $nanocli = new php4nano\NanoCLI($path_to_nano_node);
 > method as command: [commands list](https://docs.nano.org/commands/command-line-interface/)
 <pre>
 Arguments:
-(array)
+(array) $arguments
 </pre>
 <pre>
 Return:
-(array)
+(array) response
 </pre>
 	
 ```php
