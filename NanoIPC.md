@@ -73,11 +73,11 @@ $nanoipc->unsetAuth();
 > method (CamelCase) as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 <pre>
 Arguments:
-(array)
+(array) $arguments
 </pre>
 <pre>
 Return:
-(array)
+(array) response
 </pre>
 
 ```php
