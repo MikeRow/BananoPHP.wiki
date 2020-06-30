@@ -183,7 +183,7 @@ Return:
 (array) block
 </pre>
 ```php
-$this->block
+$nanoblock->block
 ```
 
 ### blockId
@@ -193,7 +193,7 @@ Return:
 (string) block ID
 </pre>
 ```php
-$this->blockId
+$nanoblock->blockId
 ```
 
 <br/>
