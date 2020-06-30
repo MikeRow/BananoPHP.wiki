@@ -111,7 +111,7 @@ $nanows->keepalive();
 > listen to WebSocket
 <pre>
 Return:
-(array)
+(array) response
 </pre>
 ```php
 $nanows->listen();
