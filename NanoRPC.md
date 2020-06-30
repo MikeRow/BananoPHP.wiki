@@ -128,6 +128,8 @@ Return:
 $nanorpc->AccountWeight(['account' => $account]);
 ```
 
+#### API v1 and v2
+
 The return response is an `array`
 ```php
 $this->response
@@ -152,7 +154,7 @@ $this->error
 
 #### API v2 only
 
-The response id is an `integer`
+The response ID is an `integer`
 ```php
 $this->responseId
 ```
