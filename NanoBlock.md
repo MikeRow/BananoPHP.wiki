@@ -24,6 +24,8 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [send()](#send)
 - [change()](#change)
 
+[**Properties**](#properties)
+
 [**Examples**](#examples)
 
 - [Build open block](#build-open-block)
@@ -212,6 +214,11 @@ Return:
 ```php
 $nanoblock->change($representative);
 ```
+
+<br/>
+
+## Properties
+
 The return block ID is a `string` and stored in 
 ```php
 $this->blockId
