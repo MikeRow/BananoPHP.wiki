@@ -134,46 +134,46 @@ Return:
 $nanorpc->AccountWeight(['account' => $account]);
 ```
 
-The return response / message is an `array` and stored in
+The return response / `message` is stored in
 ```php
 $this->response
 ```
 
-#### API v1 and v2
+#### API v1 / v2
 
-The raw JSON response is a `string` and stored in
+The raw JSON response is stored in
 ```php
 $this->responseRaw
 ```
 
-The HTTP status code is an `integer` and stored in
+The HTTP status code is stored in
 ```php
 $this->status
 ```
 
-The error is a `string` and stored in
+The error is stored in
 ```php
 $this->error
 ```
 
 #### API v2 only
 
-The response id is an `integer` and stored in
+The response `id` is stored in
 ```php
 $this->responseId
 ```
 
-The message type is a `string` and stored in
+The `message_type` is stored in
 ```php
 $this->responseType
 ```
 
-The response timestamp (ms) is an `integer` and stored in
+The response `time` (ms) is stored in
 ```php
 $this->responseTime
 ```
 
-The error code is an `integer` and stored in
+The error code is stored in
 ```php
 $this->errorCode
 ```
