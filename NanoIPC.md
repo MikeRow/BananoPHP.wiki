@@ -102,6 +102,10 @@ Return:
 $nanoipc->AccountWeight(['account' => $account]);
 ```
 
+<br/>
+
+## Properties
+
 The return `message` is stored in
 ```php
 $this->response
