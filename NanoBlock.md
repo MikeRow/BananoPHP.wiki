@@ -6,10 +6,6 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 
 ## Index
 
-[**Data type**](#data-type)
-
-- [block](#block)
-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
@@ -35,25 +31,6 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [Build receive block](#build-receive-block)
 - [Build send block](#build-send-block)
 - [Build change block](#build-change-block)
-
-<br/>
-
-## Data type
-
-### block
-
-<pre>
-[
-    'type'           => 'state'
-    'account'        => (string)
-    'previous'       => (hex_string)
-    'representative' => (string)
-    'balance'        => (string)
-    'link'           => (string)
-    'signature'      => (hex_string)
-    'work'           => (hex_string)
-]
-</pre>
 
 <br/>
 
@@ -87,7 +64,7 @@ $nanoblock = new php4nano\NanoBlock($owner_private_key);
 <pre>
 Arguments:
 (hex_string) $previous_block_id
-(block)      $previous_block
+(array)      $previous_block (format at https://docs.nano.org/integration-guides/the-basics/#block-format)
 </pre>
 
 ```php
@@ -132,7 +109,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(block) built block
+(array) built block
 </pre>
 
 ```php
@@ -150,7 +127,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(block) built block
+(array) built block
 </pre>
 
 ```php
@@ -170,7 +147,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(block) built block
+(array) built block
 </pre>
 
 ```php
@@ -188,7 +165,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(block) built block
+(array) built block
 </pre>
 
 ```php
@@ -200,13 +177,21 @@ $nanoblock->change($representative);
 ## Properties
 
 ### block
-> (array)
+> last built block
+<pre>
+Return:
+(array) block
+</pre>
 ```php
 $this->block
 ```
 
 ### blockID
-> (string)
+> last built block ID
+<pre>
+Return:
+(string) block ID
+</pre>
 ```php
 $this->blockId
 ```
