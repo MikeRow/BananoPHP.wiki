@@ -20,6 +20,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 - [__call()](#__call)
 
+[**Properties**](#properties)
+
 <br/>
 
 ## Configuration
@@ -133,6 +135,8 @@ Return:
 ```php
 $nanorpc->AccountWeight(['account' => $account]);
 ```
+
+## Properties
 
 The return response / `message` is stored in
 ```php
