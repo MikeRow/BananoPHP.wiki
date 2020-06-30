@@ -173,7 +173,7 @@ The response `time` (ms) is stored in
 $this->responseTime
 ```
 
-The error code is stored in
+The error `code` is stored in
 ```php
 $this->errorCode
 ```
