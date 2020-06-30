@@ -21,7 +21,6 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 
 - [response](#response)
 - [responseRaw](#responseraw)
-- [status](#status)
 - [error](#error)
 - [responseId](#responseid)
 - [responseType](#responsetype)
