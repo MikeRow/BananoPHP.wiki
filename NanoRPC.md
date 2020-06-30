@@ -41,7 +41,7 @@ Arguments:
 $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 ```
 
-### setVersion()
+### setAPI()
 > set API version
 
 > ℹ️ This setting is 1 by default
@@ -52,7 +52,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setVersion(2);
+$nanorpc->setAPI(2);
 ```
 
 ### setSSL()
