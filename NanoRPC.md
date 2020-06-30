@@ -188,7 +188,7 @@ $nanorpc->responseType
 
 <pre>
 Return:
-(int) response timestamp
+(int) timestamp
 </pre>
 ```php
 $nanorpc->responseTime
@@ -215,13 +215,13 @@ $nanorpc->error
 ```
 
 ### errorCode
-> last call error code
+> last call node error code
 
 > ⚠️ Available only for API v2
 
 <pre>
 Return:
-(int) response error code
+(int) error code
 </pre>
 ```php
 $nanorpc->erroCode
