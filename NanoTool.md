@@ -1,4 +1,4 @@
-Class for performing node-independent Nano functions
+Class for node-independent Nano functions
 
 <br/>
 
