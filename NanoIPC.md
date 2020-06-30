@@ -142,7 +142,7 @@ $nanoipc->responseRaw
 ### responseType
 > last call response message type
 
-> ⚠️ Available only for encoding 3/4
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
@@ -153,13 +153,13 @@ $nanoipc->responseType
 ```
 
 ### responseTime
-> last call response timestamp
+> last call response timestamp (ms)
 
-> ⚠️ Available only for encoding 3/4
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
-(int) response time
+(int) response timestamp
 </pre>
 ```php
 $nanoipc->responseTime
@@ -178,7 +178,7 @@ $nanoipc->error
 ### errorCode
 > last call error code
 
-> ⚠️ Available only for encoding 3/4
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
