@@ -87,7 +87,6 @@ Acknowledgement is always set
 <pre>
 Arguments:
 (string) $topic
-(array)  $options , default []
 </pre>
 <pre>
 Return:
