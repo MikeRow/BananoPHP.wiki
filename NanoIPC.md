@@ -50,6 +50,17 @@ $parameters for 'TCP' $transport_type
 $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 ```
 
+### setEncoding()
+> set encoding
+<pre>
+Arguments:
+(int) $encoding, 1/2/4
+</pre>
+
+```php
+$nanoipc->setEncoding($encoding);
+```
+
 ### setNanoAuth()
 > set Nano authentication
 <pre>
