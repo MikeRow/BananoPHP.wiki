@@ -136,6 +136,8 @@ Return:
 $nanorpc->AccountWeight(['account' => $account]);
 ```
 
+<br/>
+
 ## Properties
 
 ### response
