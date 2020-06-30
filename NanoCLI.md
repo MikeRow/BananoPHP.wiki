@@ -14,6 +14,8 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 - [__call()](#__call)
 
+[**Properties**](#properties)
+
 <br/>
 
 ## Configuration
@@ -51,6 +53,10 @@ Return:
 ```php
 $nanocli->account_key(['account' => $account]);
 ```
+
+<br/>
+
+## Properties
 
 The return response, in which each element represents a row of the output, is stored in
 ```php
