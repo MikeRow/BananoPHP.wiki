@@ -1,3 +1,7 @@
+> ℹ️  Encoding `4` (json over flatbuffers) is used
+
+<br/>
+
 Class for interfacing to Nano node IPC
 
 Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-integration/
@@ -26,8 +30,6 @@ require 'path/to/vendor/autoload.php';
 
 ### __construct()
 > initialize NanoIPC object
-
-> ℹ️  Encoding `4` (json over flatbuffers) is used
 
 <pre>
 Arguments:
