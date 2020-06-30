@@ -45,20 +45,19 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) response
+(null/array) null if an error occurs or there is no output / response if OK
 </pre>
 	
 ```php
 $nanocli->account_key(['account' => $account]);
 ```
 
-The return response is an `array`, in which each element represents a row of the output<br/>
-The return response is `null` if there is no ouput or an error occurs
+The return response is an `array`, in which each element represents a row of the output, and stored in
 ```php
 $this->response
 ```
 
-The raw response is a `string`
+The raw response is a `string` and stored in
 ```php
 $this->responseRaw
 ```
