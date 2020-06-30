@@ -112,15 +112,27 @@ $nanoipc->AccountWeight(['account' => $account]);
 
 ## Properties
 
-The return `message` is stored in
+### response
+> last call response
+<pre>
+Return:
+(array) response
+</pre>
 ```php
-$this->response
+$nanoipc->response
 ```
 
-The raw JSON response is stored in
+### responseRaw
+> last call raw response
+<pre>
+Return:
+(array) raw response
+</pre>
 ```php
-$this->responseRaw
+$nanoipc->responseRaw
 ```
+
+
 
 The response `id` is stored in
 ```php
