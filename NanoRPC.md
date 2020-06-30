@@ -1,4 +1,4 @@
-Class for interfacing to Nano node RPC 2.0
+Class for interfacing to Nano node RPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
@@ -9,6 +9,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
+- [setVersion()](#setVersion)
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
 - [setBasicAuth()](#setBasicAuth)
@@ -28,7 +29,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoRPC2 object
+> initialize NanoRPC object
 <pre>
 Arguments:
 (string)     $hostname , default 'localhost'
@@ -37,7 +38,21 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc2 = new php4nano\NanoRPC2($hostname, $port, $url);
+$nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
+```
+
+### setVersion()
+> set API version
+
+> ℹ️ This setting is 1 by default
+
+<pre>
+Arguments:
+(int) $version , 1/2
+</pre>
+
+```php
+$nanorpc->setVersion(2);
 ```
 
 ### setSSL()
@@ -48,18 +63,18 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc2->setSSL();
+$nanorpc->setSSL();
 ```
 Using optional CA certificate
 ```php
-$nanorpc2->setSSL($path_to_CACertificate);
+$nanorpc->setSSL($path_to_CACertificate);
 ```
 
 ### unsetSSL()
 > unset secure connection 
 
 ```php
-$nanorpc2->unsetSSL();
+$nanorpc->unsetSSL();
 ```
 
 ### setBasicAuth()
@@ -71,10 +86,10 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc2->setBasicAuth($username);
+$nanorpc->setBasicAuth($username);
 ```
 ```php
-$nanorpc2->setBasicAuth($username, $password);
+$nanorpc->setBasicAuth($username, $password);
 ```
 
 ### setNanoAuth()
@@ -85,13 +100,13 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc2->setNanoAuth($nano_api_key);
+$nanorpc->setNanoAuth($nano_api_key);
 ```
 
 ### unsetAuth()
 > unset authentication
 ```php
-$nanorpc2->unsetAuth();
+$nanorpc->unsetAuth();
 ```
 		
 <br/>
@@ -110,7 +125,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc2->AccountWeight(['account' => $account]);
+$nanorpc->AccountWeight(['account' => $account]);
 ```
 
 The return response is an `array`
