@@ -16,6 +16,9 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 [**Properties**](#properties)
 
+- [response](#response)
+- [responseRaw](#responseraw)
+
 <br/>
 
 ## Configuration
@@ -58,12 +61,22 @@ $nanocli->account_key(['account' => $account]);
 
 ## Properties
 
-The return response, in which each element represents a row of the output, is stored in
+### response
+> last call response
+<pre>
+Return:
+(array) response
+</pre>
 ```php
-$this->response
+$nanocli->response
 ```
 
-The raw plain text response is stored in
+### responseRaw
+> last call raw response
+<pre>
+Return:
+(string) raw response
+</pre>
 ```php
-$this->responseRaw
+$nanocli->responseRaw
 ```
