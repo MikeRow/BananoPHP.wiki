@@ -52,12 +52,12 @@ Return:
 $nanocli->account_key(['account' => $account]);
 ```
 
-The return response is an `array`, in which each element represents a row of the output, and stored in
+The return response, in which each element represents a row of the output, is stored in
 ```php
-$this->response
+(array) $this->response
 ```
 
-The raw response is a `string` and stored in
+The raw response is stored in
 ```php
-$this->responseRaw
+(string) $this->responseRaw
 ```
