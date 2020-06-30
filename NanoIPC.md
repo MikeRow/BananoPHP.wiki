@@ -1,7 +1,3 @@
-> ℹ️  Encoding `4` (json over flatbuffers) is used
-
-<br/>
-
 Class for interfacing to Nano node IPC
 
 Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-integration/
@@ -13,6 +9,7 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
+- [setEncoding()](#setEncoding)
 - [setNanoAuth()](#setNanoAuth)
 - [unsetAuth()](#unsetAuth)
 
@@ -92,42 +89,42 @@ Return:
 $nanoipc->AccountWeight(['account' => $account]);
 ```
 
-The return message is an `array` and stored in
+The return `message` is stored in
 ```php
-$this->response
+(array) $this->response
 ```
 
-The raw JSON response is a `string` and stored in
+The raw JSON response is stored in
 ```php
-$this->responseRaw
+(string) $this->responseRaw
 ```
 
-The response id is an `integer` and stored in
+The response `id` is stored in
 ```php
-$this->responseId
+(int) $this->responseId
 ```
 
-The message type is a `string` and stored in
+The `message_type` is stored in
 ```php
-$this->responseType
+(string) $this->responseType
 ```
 
-The response timestamp (ms) is an `integer` and stored in
+The response `time` (ms) is stored in
 ```php
-$this->responseTime
+(int) $this->responseTime
 ```
 
-The HTTP status code is an `integer` and stored in
+The HTTP status code is stored in
 ```php
-$this->status
+(int) $this->status
 ```
 
-The error is a `string` and stored in
+The error is stored in
 ```php
-$this->error
+(string) $this->error
 ```
 
-The error code is an `integer` and stored in
+The error `code` is stored in
 ```php
-$this->errorCode
+(int) $this->errorCode
 ```
