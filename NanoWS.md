@@ -59,7 +59,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action id
+(int) action ID
 </pre>
 ```php
 $nanows->subscribe($topic, $options);
@@ -75,7 +75,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action id
+(int) action ID
 </pre>
 ```php
 $nanows->update($topic, $options);
@@ -90,7 +90,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action id
+(int) action ID
 </pre>
 ```php
 $nanows->unsubscribe($topic);
@@ -101,7 +101,7 @@ Acknowledgement is always set
 > keepalive
 <pre>
 Return:
-(int) action id
+(int) action ID
 </pre>
 ```php
 $nanows->keepalive();
