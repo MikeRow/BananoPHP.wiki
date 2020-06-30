@@ -83,7 +83,7 @@ $nanows->update($topic, $options);
 Acknowledgement is always set
 
 ### unsubscribe()
-> update topic
+> unsubscribe to topic
 <pre>
 Arguments:
 (string) $topic
@@ -100,6 +100,7 @@ Acknowledgement is always set
 
 ### keepalive()
 > keepalive
+<pre>
 Return:
 (int) action id
 </pre>
@@ -109,6 +110,7 @@ $nanows->keepalive();
 
 ### listen()
 > listen to WebSocket
+<pre>
 Return:
 (array)
 </pre>
