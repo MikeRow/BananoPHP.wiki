@@ -166,7 +166,7 @@ $nanoipc->responseTime
 ```
 
 ### error
-> last call node or cURL error
+> last call node or socket error
 <pre>
 Return:
 (string) error
