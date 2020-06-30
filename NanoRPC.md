@@ -152,22 +152,22 @@ $this->error
 
 #### API v2 only
 
-The response ID is an `integer` and stored in
+The response `id` is an `integer` and stored in
 ```php
 $this->responseId
 ```
 
-The response type is a `string`and stored in
+The response `message_type` is a `string`and stored in
 ```php
 $this->responseType
 ```
 
-The response timestamp (ms) is an `integer` and stored in
+The response `timestamp` (ms) is an `integer` and stored in
 ```php
 $this->responseTime
 ```
 
-The error code is an `integer` and stored in
+The error `code` is an `integer` and stored in
 ```php
 $this->errorCode
 ```
