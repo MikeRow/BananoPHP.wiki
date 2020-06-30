@@ -25,7 +25,10 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoIPC object, encoding `4` (json over flatbuffers) is used
+> initialize NanoIPC object
+
+> ℹ️  Encoding `4` (json over flatbuffers) is used
+
 <pre>
 Arguments:
 (string)     $transport_type , 'unix_domain_socket'/'TCP'
