@@ -57,7 +57,7 @@ $nanoblock = new php4nano\NanoBlock($owner_private_key);
 ## Usage
 
 ### setPrev()
-> Set previous block
+> set previous block
 
 > ⚠️ Previous block informations are required to build all block types, except for the open type
 
@@ -72,7 +72,7 @@ $nanoblock->setPrev($previous_block_id, $previous_block);
 ```
 
 ### autoPrev()
-> Automatically set previous block using the last built
+> automatically set previous block using the last built
 
 > ℹ️ This setting is false by default
 
@@ -86,7 +86,7 @@ $nanoblock->autoPrev($auto);
 ```
 
 ### setWork()
-> Set block work
+> set block work
 
 > ℹ️ Work can be also added later by editing the returned block
 
@@ -100,7 +100,7 @@ $nanoblock->setWork($work);
 ```
 
 ### open()
-> Build open block
+> build open block
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
@@ -118,7 +118,7 @@ $nanoblock->open($pairing_block_id, $received_amount, $representative);
 The return block ID is a `string` and stored in 
 
 ### receive()
-> Build receive block
+> build receive block
 <pre>
 Arguments:
 (hex_string) $pairing_block_id
@@ -138,7 +138,7 @@ $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 ```
 
 ### send()
-> Build send block
+> build send block
 <pre>
 Arguments:
 (string) $destination
@@ -158,7 +158,7 @@ $nanoblock->send($destination, $sending_amount, $representative);
 ```
 
 ### change()
-> Build change block
+> build change block
 <pre>
 Arguments:
 (string) $representative
