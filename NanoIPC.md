@@ -84,33 +84,42 @@ Return:
 $nanoipc->AccountWeight(['account' => $account]);
 ```
 
-The return response is an `array`
+The return message is an `array` and stored in
 ```php
 $this->response
 ```
 
-The raw JSON response is a `string`
+The raw JSON response is a `string` and stored in
 ```php
 $this->responseRaw
 ```
 
-The response type is a `string`
+The HTTP status code is an `integer` and stored in
 ```php
-$this->responseType
+$this->status
 ```
 
-The response timestamp (ms) is an `integer`
-```php
-$this->responseTime
-```
-
-When socket or node call fails for any reason, it will return `false` and put an error message<br/>
-The error message is a `string`
+The error is a `string` and stored in
 ```php
 $this->error
 ```
 
-The error code is an `integer`
+The response id is an `integer` and stored in
+```php
+$this->responseId
+```
+
+The message type is a `string` and stored in
+```php
+$this->responseType
+```
+
+The response timestamp (ms) is an `integer` and stored in
+```php
+$this->responseTime
+```
+
+The error code is an `integer` and stored in
 ```php
 $this->errorCode
 ```
