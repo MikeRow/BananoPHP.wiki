@@ -151,13 +151,13 @@ $nanoipc->error
 ```
 
 ### responseId
-> last call response id
+> last call response ID
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
-(int) response id
+(int) response ID
 </pre>
 ```php
 $nanoipc->responseId
@@ -166,7 +166,7 @@ $nanoipc->responseId
 ### responseType
 > last call response `message_type`
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
@@ -179,7 +179,7 @@ $nanoipc->responseType
 ### responseTime
 > last call response `time`
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
@@ -192,7 +192,7 @@ $nanoipc->responseTime
 ### errorCode
 > last call error `code`
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for encoding 3 / 4
 
 <pre>
 Return:
