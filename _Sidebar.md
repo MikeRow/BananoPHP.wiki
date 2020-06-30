@@ -1,13 +1,14 @@
 # Index
 
-[Getting started](home)<br/>
+- [Getting started](home)
 
 ## src
 
-[NanoBlock](NanoBlock)<br/>
-[NanoCLI](NanoCLI)<br/>
-[NanoIPC](NanoIPC)<br/>
-[NanoRPC](NanoRPC)<br/>
-[NanoRPC2](NanoRPC2)<br/>
-[NanoRPCExt](NanoRPCExt)<br/>
-[NanoTool](NanoTool)<br/>
+- [NanoBlock](NanoBlock)
+- [NanoCLI](NanoCLI)
+- [NanoIPC](NanoIPC)
+- [NanoRPC](NanoRPC)
+- [NanoRPC2](NanoRPC2)
+- [NanoRPCExt](NanoRPCExt)
+- [NanoTool](NanoTool)
+- [NanoWS](NanoWS)
