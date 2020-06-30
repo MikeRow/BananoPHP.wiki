@@ -121,7 +121,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(array) response
+(bool/array) false if an error occurs / response if OK
 </pre>
 
 ```php
@@ -129,8 +129,6 @@ $nanorpc->AccountWeight(['account' => $account]);
 ```
 
 #### API v1 and v2
-
-When cURL or node call fails for any reason, it will return `false`
 
 The return response is an `array` and stored in
 ```php
