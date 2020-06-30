@@ -159,7 +159,7 @@ $nanoipc->responseType
 
 <pre>
 Return:
-(int) response timestamp
+(int) timestamp
 </pre>
 ```php
 $nanoipc->responseTime
@@ -182,7 +182,7 @@ $nanoipc->error
 
 <pre>
 Return:
-(int) response error code
+(int) error code
 </pre>
 ```php
 $nanoipc->erroCode
