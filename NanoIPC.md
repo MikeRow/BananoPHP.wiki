@@ -29,23 +29,23 @@ require 'path/to/vendor/autoload.php';
 <pre>
 Arguments:
 (string)     $transport_type , 'unix_domain_socket'/'TCP'
-(array)      $params
+(array)      $parameters
 </pre>
 <pre>
-$params for 'unix_domain_socket' $transport_type
+$parameters for 'unix_domain_socket' $transport_type
 [
     'path_to_socket' => (string) $path_to_socket
 ]
 </pre>
 <pre>
-$params for 'TCP' $transport_type
+$parameters for 'TCP' $transport_type
 [
     'hostname' => (string) $hostname
     'port'     => (int)    $port
 ]
 </pre>
 ```php
-$nanoipc = new php4nano\NanoIPC($transport_type, $params);
+$nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 ```
 
 ### setNanoAuth()
