@@ -232,7 +232,7 @@ $this->block
 
 ## Examples
 
-### Build open block
+#### Build open block
 
 ```php
 // Owner data
@@ -262,7 +262,7 @@ $nanoblock->setWork($work['work']);
 $nanoblock->open($pairing_block_id, $received_amount, $representative);
 ```
 
-### Build receive block
+#### Build receive block
 
 ```php
 // Owner data
@@ -300,7 +300,7 @@ $nanoblock->setWork($work['work']);
 $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 ```
 
-### Build send block
+#### Build send block
 
 ```php
 // Owner data
@@ -338,7 +338,7 @@ $nanoblock->setWork($work['work']);
 $nanoblock->send($destination, $sending_amount, $representative);
 ```
 
-### Build change block
+#### Build change block
 
 ```php
 // Owner data
