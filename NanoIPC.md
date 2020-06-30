@@ -21,9 +21,9 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 
 - [response](#response)
 - [responseRaw](#responseraw)
-- [error](#error)
 - [responseType](#responsetype)
 - [responseTime](#responsetime)
+- [error](#error)
 - [errorCode](#errorcode)
 
 <br/>
@@ -139,16 +139,6 @@ Return:
 $nanoipc->responseRaw
 ```
 
-### error
-> last call node or cURL error
-<pre>
-Return:
-(string) error
-</pre>
-```php
-$nanoipc->error
-```
-
 ### responseType
 > last call response message type
 
@@ -173,6 +163,16 @@ Return:
 </pre>
 ```php
 $nanoipc->responseTime
+```
+
+### error
+> last call node or cURL error
+<pre>
+Return:
+(string) error
+</pre>
+```php
+$nanoipc->error
 ```
 
 ### errorCode
