@@ -176,7 +176,7 @@ $nanoipc->error
 ```
 
 ### errorCode
-> last call error code
+> last call node error code
 
 > ⚠️ Available only for encoding 3 / 4
 
