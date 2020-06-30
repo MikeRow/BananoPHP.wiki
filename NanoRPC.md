@@ -22,6 +22,15 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 [**Properties**](#properties)
 
+- [response](#response)
+- [responseRaw](#responseraw)
+- [status](#status)
+- [error](#error)
+- [responseId](#responseid)
+- [responseType](#responsetype)
+- [responseTime](#responsetime)
+- [errorCode](#errorcode)
+
 <br/>
 
 ## Configuration
@@ -180,7 +189,7 @@ Return:
 $nanoipc->error
 ```
 
-### id
+### responseId
 > last call response id
 
 > ⚠️ Available only for encoding 3 / 4
@@ -190,7 +199,7 @@ Return:
 (int) response id
 </pre>
 ```php
-$nanoipc->id
+$nanoipc->responseId
 ```
 
 ### responseType
