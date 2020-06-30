@@ -9,7 +9,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setVersion()](#setVersion)
+- [setAPI()](#setAPI)
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
 - [setBasicAuth()](#setBasicAuth)
