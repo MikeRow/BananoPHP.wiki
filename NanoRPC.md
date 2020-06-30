@@ -24,11 +24,10 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 - [response](#response)
 - [responseRaw](#responseraw)
-- [status](#status)
-- [error](#error)
-- [responseId](#responseid)
 - [responseType](#responsetype)
 - [responseTime](#responsetime)
+- [status](#status)
+- [error](#error)
 - [errorCode](#errorcode)
 
 <br/>
@@ -169,39 +168,6 @@ Return:
 $nanorpc->responseRaw
 ```
 
-### status
-> last call HTTP status code
-<pre>
-Return:
-(int) HTTP status
-</pre>
-```php
-$nanorpc->status
-```
-
-### error
-> last call node or cURL error
-<pre>
-Return:
-(string) error
-</pre>
-```php
-$nanorpc->error
-```
-
-### responseId
-> last call response ID
-
-> ⚠️ Available only for API v2
-
-<pre>
-Return:
-(int) response ID
-</pre>
-```php
-$nanorpc->responseId
-```
-
 ### responseType
 > last call response message type
 
@@ -226,6 +192,26 @@ Return:
 </pre>
 ```php
 $nanorpc->responseTime
+```
+
+### status
+> last call HTTP status code
+<pre>
+Return:
+(int) HTTP status
+</pre>
+```php
+$nanorpc->status
+```
+
+### error
+> last call node or cURL error
+<pre>
+Return:
+(string) error
+</pre>
+```php
+$nanorpc->error
 ```
 
 ### errorCode
