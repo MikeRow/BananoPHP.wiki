@@ -57,7 +57,7 @@ The return response, in which each element represents a row of the output, is st
 (array) $this->response
 ```
 
-The raw response is stored in
+The raw plain text response is stored in
 ```php
 (string) $this->responseRaw
 ```
