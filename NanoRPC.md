@@ -44,7 +44,7 @@ $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 ### setAPI()
 > set API version
 
-> ℹ️ This setting is 1 by default
+> ℹ️ this setting is 1 by default
 
 <pre>
 Arguments:
@@ -114,7 +114,10 @@ $nanorpc->unsetAuth();
 ## Usage
 
 ### __call()
-> method (CamelCase) as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
+> method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
+
+> ℹ️ method is CamelCase for API v2
+
 <pre>
 Arguments:
 (array) $arguments
