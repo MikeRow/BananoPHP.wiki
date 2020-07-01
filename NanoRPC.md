@@ -105,7 +105,7 @@ $nanorpc->setBasicAuth($username, $password);
 ### setNanoAuth()
 > set Nano authentication
 
-> ⚠️ This setting is valid only for API v2
+> ⚠️ Valid only for API v2
 
 <pre>
 Arguments:
