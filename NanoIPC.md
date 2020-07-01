@@ -76,7 +76,7 @@ $nanoipc->setEncoding($encoding);
 ### setNanoAuth()
 > set Nano authentication
 
-> ⚠️ Valid only for encoding 4
+> ⚠️ Valid only for encoding 3 / 4
 
 <pre>
 Arguments:
