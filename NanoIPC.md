@@ -133,7 +133,7 @@ $nanoipc->response
 > last raw response
 <pre>
 Return:
-(array) raw response
+(string) raw response
 </pre>
 ```php
 $nanoipc->responseRaw
