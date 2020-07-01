@@ -161,13 +161,13 @@ $nanorpc->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ## Properties
 
 ### response
-https://github.com/mikerow/php4nano/wiki/NanoRPC#response
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#response
 
 ### responseRaw
-https://github.com/mikerow/php4nano/wiki/NanoRPC#responseraw
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#responseraw
 
 ### status
-https://github.com/mikerow/php4nano/wiki/NanoRPC#status
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#status
 
 ### error
-https://github.com/mikerow/php4nano/wiki/NanoRPC#error
+> https://github.com/mikerow/php4nano/wiki/NanoRPC#error
