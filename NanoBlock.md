@@ -123,7 +123,7 @@ The return block ID is a `string` and stored in
 Arguments:
 (hex_string) $pairing_block_id
 (string)     $received_amount
-(string)     $representative   , default null: prev_set() one used
+(string)     $representative   , default null: setPrev() one used
 </pre>
 <pre>
 Return:
