@@ -224,5 +224,5 @@ Return:
 (int) error code
 </pre>
 ```php
-$nanorpc->erroCode
+$nanorpc->errorCode
 ```
