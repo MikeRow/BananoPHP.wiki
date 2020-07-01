@@ -62,7 +62,7 @@ $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 ### setEncoding()
 > set encoding
 
-> ℹ️ This setting is 1 by default
+> ℹ️ This setting is `1` by default
 
 <pre>
 Arguments:
