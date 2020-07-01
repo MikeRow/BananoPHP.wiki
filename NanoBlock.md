@@ -74,7 +74,7 @@ $nanoblock->setPrev($previous_block_id, $previous_block);
 ### autoPrev()
 > automatically set previous block using the last built
 
-> ℹ️ This setting is false by default
+> ℹ️ This setting is `false` by default
 
 <pre>
 Arguments:
