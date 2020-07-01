@@ -55,7 +55,7 @@ use php4nano\NanoTool;
 ## Usage
 
 ### RAWS
-> Array containing raw value for each denomination
+> array containing raw value for each denomination
 <pre>
 Return:
 [
@@ -74,7 +74,7 @@ NanoTool::RAWS;
 ```
 
 ### PREAMBLE
-> String representing 32 byte 0x06
+> string representing 32 byte 0x06
 <pre>
 Return:
 '0000000000000000000000000000000000000000000000000000000000000006'
@@ -85,7 +85,7 @@ NanoTool::PREAMBLE;
 ```
 
 ### EMPTY32
-> String representing 32 byte 0x00
+> string representing 32 byte 0x00
 <pre>
 Return:
 '0000000000000000000000000000000000000000000000000000000000000000'
@@ -96,7 +96,7 @@ NanoTool::EMPTY32;
 ```
 
 ### HARDENED
-> Integer representing 0x80000000
+> integer representing 0x80000000
 <pre>
 Return:
 0x80000000
