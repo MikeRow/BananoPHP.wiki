@@ -76,7 +76,7 @@ $nanoipc->setEncoding($encoding);
 ### setNanoAuth()
 > set Nano authentication
 
-> ⚠️ Valid only for encoding 3 / 4
+> ⚠️ Valid only for encoding `3` `4`
 
 <pre>
 Arguments:
@@ -142,7 +142,7 @@ $nanoipc->responseRaw
 ### responseType
 > last response message type
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding `3` `4`
 
 <pre>
 Return:
@@ -155,7 +155,7 @@ $nanoipc->responseType
 ### responseTime
 > last response timestamp (ms)
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding `3` `4`
 
 <pre>
 Return:
@@ -178,7 +178,7 @@ $nanoipc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for encoding 3 / 4
+> ⚠️ Available only for encoding `3` `4`
 
 <pre>
 Return:
