@@ -1,4 +1,4 @@
-> ⚠️ NanoRPCExt is available only for RPC API v1
+> ⚠️ NanoRPCExt works only with RPC API v1
 
 <br/>
 
