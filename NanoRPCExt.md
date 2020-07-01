@@ -132,7 +132,7 @@ $nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amou
 ```
 
 ### wallet_weight()
-> return weight of wallet and of every its accounts
+> get weight of wallet and of every its accounts
 <pre>
 Arguments:
 [
