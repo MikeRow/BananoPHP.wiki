@@ -52,6 +52,9 @@ unset($nanows);
 
 ### subscribe()
 > subscribe to topic
+
+> ℹ️ Acknowledgement `ack` is always set
+
 <pre>
 Arguments:
 (string) $topic
@@ -64,10 +67,12 @@ Return:
 ```php
 $nanows->subscribe($topic, $options);
 ```
-Acknowledgement is always set
 
 ### update()
 > update topic
+
+> ℹ️ Acknowledgement `ack` is always set
+
 <pre>
 Arguments:
 (string) $topic
@@ -80,10 +85,12 @@ Return:
 ```php
 $nanows->update($topic, $options);
 ```
-Acknowledgement is always set
 
 ### unsubscribe()
 > unsubscribe to topic
+
+> ℹ️ Acknowledgement `ack` is always set
+
 <pre>
 Arguments:
 (string) $topic
@@ -95,7 +102,6 @@ Return:
 ```php
 $nanows->unsubscribe($topic);
 ```
-Acknowledgement is always set
 
 ### keepalive()
 > keepalive
