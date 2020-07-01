@@ -257,7 +257,7 @@ Return:
 NanoTool::seed2keys($seed, $index);
 ```
 
-Get `account`
+Get account
 
 ```php
 NanoTool::seed2keys($seed, $index, true);
