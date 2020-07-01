@@ -120,7 +120,7 @@ $nanoipc->AccountWeight(['account' => $account]);
 ## Properties
 
 ### response
-> last call response
+> last response
 <pre>
 Return:
 (array) response
@@ -130,7 +130,7 @@ $nanoipc->response
 ```
 
 ### responseRaw
-> last call raw response
+> last raw response
 <pre>
 Return:
 (array) raw response
@@ -140,7 +140,7 @@ $nanoipc->responseRaw
 ```
 
 ### responseType
-> last call response message type
+> last response message type
 
 > ⚠️ Available only for encoding 3 / 4
 
@@ -153,7 +153,7 @@ $nanoipc->responseType
 ```
 
 ### responseTime
-> last call response timestamp (ms)
+> last response timestamp (ms)
 
 > ⚠️ Available only for encoding 3 / 4
 
@@ -176,7 +176,7 @@ $nanoipc->error
 ```
 
 ### errorCode
-> last call node error code
+> last node error code
 
 > ⚠️ Available only for encoding 3 / 4
 
@@ -185,5 +185,5 @@ Return:
 (int) error code
 </pre>
 ```php
-$nanoipc->erroCode
+$nanoipc->errorCode
 ```
