@@ -333,7 +333,7 @@ NanoTool::mseed2keys($master_seed, $index);
 Get account
 
 ```php
-NanoTool::mseed2keys($seed, $index, true);
+NanoTool::mseed2keys($master_seed, $index, true);
 ```
 
 ### hashHexs()
