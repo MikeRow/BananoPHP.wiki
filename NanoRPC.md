@@ -105,7 +105,7 @@ $nanorpc->setBasicAuth($username, $password);
 ### setNanoAuth()
 > set Nano authentication
 
-> ⚠️ Valid only for API v2
+> ⚠️ Valid only for API `v2`
 
 <pre>
 Arguments:
@@ -171,7 +171,7 @@ $nanorpc->responseRaw
 ### responseType
 > last response message type
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for API `v2`
 
 <pre>
 Return:
@@ -184,7 +184,7 @@ $nanorpc->responseType
 ### responseTime
 > last response timestamp (ms)
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for API `v2`
 
 <pre>
 Return:
@@ -217,7 +217,7 @@ $nanorpc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for API v2
+> ⚠️ Available only for API `v2`
 
 <pre>
 Return:
