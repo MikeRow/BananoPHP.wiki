@@ -149,7 +149,7 @@ $nanorpc->AccountWeight(['account' => $account]);
 ## Properties
 
 ### response
-> last call response
+> last response
 <pre>
 Return:
 (array) response
@@ -159,17 +159,17 @@ $nanorpc->response
 ```
 
 ### responseRaw
-> last call raw response
+> last raw response
 <pre>
 Return:
-(array) raw response
+(string) raw response
 </pre>
 ```php
 $nanorpc->responseRaw
 ```
 
 ### responseType
-> last call response message type
+> last response message type
 
 > ⚠️ Available only for API v2
 
@@ -182,7 +182,7 @@ $nanorpc->responseType
 ```
 
 ### responseTime
-> last call response timestamp (ms)
+> last response timestamp (ms)
 
 > ⚠️ Available only for API v2
 
@@ -195,7 +195,7 @@ $nanorpc->responseTime
 ```
 
 ### status
-> last call HTTP status code
+> last HTTP status code
 <pre>
 Return:
 (int) HTTP status
@@ -205,7 +205,7 @@ $nanorpc->status
 ```
 
 ### error
-> last call node or cURL error
+> last node or cURL error
 <pre>
 Return:
 (string) error
@@ -215,7 +215,7 @@ $nanorpc->error
 ```
 
 ### errorCode
-> last call node error code
+> last node error code
 
 > ⚠️ Available only for API v2
 
