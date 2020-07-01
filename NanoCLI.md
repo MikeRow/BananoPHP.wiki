@@ -62,7 +62,7 @@ $nanocli->account_key(['account' => $account]);
 ## Properties
 
 ### response
-> last call response
+> last response
 <pre>
 Return:
 (array) response
@@ -72,7 +72,7 @@ $nanocli->response
 ```
 
 ### responseRaw
-> last call raw response
+> last raw response
 <pre>
 Return:
 (string) raw response
