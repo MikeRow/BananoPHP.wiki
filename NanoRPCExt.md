@@ -79,7 +79,7 @@ Arguments:
 [
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
-    'sort'        => (string)     $sort        , 'desc'/'asc'/'list' default 'list'
+    'sort'        => (string)     $sort        , 'desc'|'asc'|'list' default 'list'
 ]
 </pre>
 <pre>
@@ -109,7 +109,7 @@ Arguments:
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
     'amount'      => (string)     $sending_amount
-    'sort'        => (string)     $sort           , 'desc'/'asc'/'list' default 'list'
+    'sort'        => (string)     $sort           , 'desc'|'asc'|'list' default 'list'
 ]
 </pre>
 <pre>
@@ -137,7 +137,7 @@ $nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amou
 Arguments:
 [
     'wallet' => (hex_string) $wallet
-    'sort'   => (string)     $sort   , 'desc'/'asc'/'list' default 'list'
+    'sort'   => (string)     $sort   , 'desc'|'asc'|'list' default 'list'
 ]
 </pre>
 <pre>
