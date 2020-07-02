@@ -152,7 +152,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::den2den($denomination_source_amount, $denomination_source, $denomination_taget);
+NanoTool::den2den($denomination_source_amount, $denomination_source, $denomination_target);
 ```
 
 ### account2public()
