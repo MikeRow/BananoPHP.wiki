@@ -107,7 +107,7 @@ $nanows->unsubscribe($topic);
 > keepalive
 <pre>
 Return:
-(int) action ID
+(int) request ID
 </pre>
 ```php
 $nanows->keepalive();
