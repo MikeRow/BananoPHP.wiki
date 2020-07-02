@@ -156,7 +156,7 @@ NanoTool::den2den($denomination_source_amount, $denomination_source, $denominati
 ```
 
 ### account2public()
-> get public_key from account / validate account
+> get public_key from account | validate account
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
@@ -167,7 +167,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account / public_key or true if valid
+(bool/hex_string) false if invalid account | public_key or true if valid
 </pre>
 
 ```php
@@ -377,7 +377,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature / $message if valid
+(bool/string) false if invalid signature | $message if valid
 </pre>
 
 ```php
