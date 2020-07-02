@@ -39,7 +39,7 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(string)     $transport_type , 'unix_domain_socket'/'TCP'
+(string)     $transport_type , 'unix_domain_socket'|'TCP'
 (array)      $parameters
 </pre>
 <pre>
