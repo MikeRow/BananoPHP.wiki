@@ -108,7 +108,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/array) false if an error occurs / response if OK
+if ERROR (bool)  false
+if OK    (array) response
 </pre>
 
 ```php
