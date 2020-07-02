@@ -66,7 +66,7 @@ $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 
 <pre>
 Arguments:
-(int) $encoding, 1/2/4 (3 not supported)
+(int) $encoding, 1|2|4 (3 not supported)
 </pre>
 
 ```php
