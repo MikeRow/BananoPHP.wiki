@@ -115,7 +115,6 @@ Return:
 ```php
 $nanoblock->open($pairing_block_id, $received_amount, $representative);
 ```
-The return block ID is a `string` and stored in 
 
 ### receive()
 > build receive block
