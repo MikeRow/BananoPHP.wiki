@@ -58,7 +58,7 @@ $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
 
 <pre>
 Arguments:
-(int) $version , 1/2
+(int) $version , 1|2
 </pre>
 
 ```php
