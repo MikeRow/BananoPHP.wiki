@@ -237,7 +237,7 @@ NanoTool::keys(true);
 ```
 
 ### seed2keys()
-> get private_key, public_key, account from seed using BLAKE2 derivation (Nano one)
+> get private_key, public_key, account from seed
 <pre>
 Arguments:
 (hex_string) $seed
