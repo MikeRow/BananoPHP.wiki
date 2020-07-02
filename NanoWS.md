@@ -62,7 +62,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action ID
+(int) response ID
 </pre>
 ```php
 $nanows->subscribe($topic, $options);
@@ -80,7 +80,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action ID
+(int) response ID
 </pre>
 ```php
 $nanows->update($topic, $options);
@@ -97,7 +97,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) action ID
+(int) response ID
 </pre>
 ```php
 $nanows->unsubscribe($topic);
