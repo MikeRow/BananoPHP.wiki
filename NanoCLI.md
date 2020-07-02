@@ -50,8 +50,9 @@ Arguments:
 </pre>
 <pre>
 Return:
-(null)  if an error occurs or no output
-(array) if OK response
+if ERROR     (null)
+if NO OUTPUT (null)
+if OK        (array) response
 </pre>
 	
 ```php
