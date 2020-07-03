@@ -50,7 +50,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPCExt($hostname, $port, $url);
+$nanorpcext = new php4nano\NanoRPCExt($hostname, $port, $url);
 ```
 
 ### setSSL()
@@ -98,7 +98,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_sweep(['wallet' => $wallet, 'destination' => $destination, 'sort' => $sort]);
+$nanorpcext->wallet_sweep(['wallet' => $wallet, 'destination' => $destination, 'sort' => $sort]);
 ```
 
 ### wallet_send()
@@ -128,7 +128,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amount' => $sending_amount, 'sort' => $sort]);
+$nanorpcext->wallet_send(['wallet' => $wallet, 'destination' => $destination, 'amount' => $sending_amount, 'sort' => $sort]);
 ```
 
 ### wallet_weight()
@@ -153,7 +153,7 @@ Return:
 </pre>
 
 ```php
-$nanorpc->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
+$nanorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ```
 
 <br/>
