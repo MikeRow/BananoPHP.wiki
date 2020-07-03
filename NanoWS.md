@@ -38,7 +38,7 @@ Arguments:
 </pre>
 
 ```php
-$nanows = new php4nano\NanoWS($hostname, $port, $url);
+$nanows = new php4nano\NanoWS($hostname, $port, $url, $options);
 ```
 
 ### __destruct()
