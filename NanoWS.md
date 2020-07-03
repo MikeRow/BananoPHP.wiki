@@ -34,6 +34,7 @@ Arguments:
 (string)     $hostname , default 'localhost'
 (int)        $port     , default 7078
 (string)     $url      , default null
+(array)      $options  , default [] (format at https://github.com/Textalk/websocket-php#constructor-options)
 </pre>
 
 ```php
