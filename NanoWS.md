@@ -52,55 +52,49 @@ unset($nanows);
 
 ### subscribe()
 > subscribe to topic
-
-> ℹ️ Acknowledgement `ack` is always set `true`
-
 <pre>
 Arguments:
 (string) $topic
 (array)  $options , default []
+(bool)   $ack     , default true
 </pre>
 <pre>
 Return:
 (int) request ID
 </pre>
 ```php
-$nanows->subscribe($topic, $options);
+$nanows->subscribe($topic, $options, $ack);
 ```
 
 ### update()
 > update topic
-
-> ℹ️ Acknowledgement `ack` is always set `true`
-
 <pre>
 Arguments:
 (string) $topic
 (array)  $options , default []
+(bool)   $ack     , default true
 </pre>
 <pre>
 Return:
 (int) request ID
 </pre>
 ```php
-$nanows->update($topic, $options);
+$nanows->update($topic, $options, $ack);
 ```
 
 ### unsubscribe()
 > unsubscribe to topic
-
-> ℹ️ Acknowledgement `ack` is always set `true`
-
 <pre>
 Arguments:
 (string) $topic
+(bool)   $ack   , default true
 </pre>
 <pre>
 Return:
 (int) request ID
 </pre>
 ```php
-$nanows->unsubscribe($topic);
+$nanows->unsubscribe($topic, $ack);
 ```
 
 ### keepalive()
