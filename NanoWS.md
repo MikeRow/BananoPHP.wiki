@@ -56,7 +56,7 @@ unset($nanows);
 Arguments:
 (string) $topic
 (array)  $options , default []
-(bool)   $ack     , default true
+(bool)   $ack     , default false
 </pre>
 <pre>
 Return:
@@ -72,7 +72,7 @@ $nanows->subscribe($topic, $options, $ack);
 Arguments:
 (string) $topic
 (array)  $options , default []
-(bool)   $ack     , default true
+(bool)   $ack     , default false
 </pre>
 <pre>
 Return:
@@ -87,7 +87,7 @@ $nanows->update($topic, $options, $ack);
 <pre>
 Arguments:
 (string) $topic
-(bool)   $ack   , default true
+(bool)   $ack   , default false
 </pre>
 <pre>
 Return:
