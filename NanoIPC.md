@@ -10,6 +10,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 
 - [__construct()](#__construct)
 - [setEncoding()](#setEncoding)
+- [open()](#open)
+- [close()](#close)
 - [setNanoAuth()](#setNanoAuth)
 
 [**Usage**](#usage)
@@ -76,6 +78,23 @@ Arguments:
 
 ```php
 $nanoipc->setEncoding($encoding);
+```
+
+### open()
+> open transport connection
+<pre>
+Return:
+if ERROR (bool) false
+if OK    (bool) true
+</pre>
+```php
+$nanoipc->open();
+```
+
+### close()
+> close transport connection
+```php
+$nanoipc->close();
 ```
 
 ### setNanoAuth()
