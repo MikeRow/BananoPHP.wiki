@@ -12,11 +12,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [setProtocol()](#setProtocol)
 - [setOptions()](#setOptions)
 - [setAPI()](#setAPI)
-- [setSSL()](#setSSL)
-- [unsetSSL()](#unsetSSL)
-- [setBasicAuth()](#setBasicAuth)
 - [setNanoAuth()](#setNanoAuth)
-- [unsetAuth()](#unsetAuth)
 
 [**Usage**](#usage)
 
@@ -91,43 +87,6 @@ Arguments:
 $nanorpc->setAPI(2);
 ```
 
-### setSSL()
-> set secure connection 
-<pre>
-Arguments:
-(string) $path_to_CACertificate , default null
-</pre>
-
-```php
-$nanorpc->setSSL();
-```
-Using optional CA certificate
-```php
-$nanorpc->setSSL($path_to_CACertificate);
-```
-
-### unsetSSL()
-> unset secure connection 
-
-```php
-$nanorpc->unsetSSL();
-```
-
-### setBasicAuth()
-> set Basic authentication
-<pre>
-Arguments:
-(string) $username
-(string) $password , default null
-</pre>
-
-```php
-$nanorpc->setBasicAuth($username);
-```
-```php
-$nanorpc->setBasicAuth($username, $password);
-```
-
 ### setNanoAuth()
 > set Nano authentication
 
@@ -140,12 +99,6 @@ Arguments:
 
 ```php
 $nanorpc->setNanoAuth($nano_api_key);
-```
-
-### unsetAuth()
-> unset authentication
-```php
-$nanorpc->unsetAuth();
 ```
 		
 <br/>
