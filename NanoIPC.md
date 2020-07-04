@@ -45,7 +45,8 @@ Arguments:
 (array)  $options        , default null
 </pre>
 <pre>
-$transport_type = 'unix_domain_socket'
+if $transport_type = 'unix_domain_socket'
+
 $parameters
 [
     'path_to_socket' => (string) $path_to_socket
@@ -58,7 +59,8 @@ $options
 ]
 </pre>
 <pre>
-$transport_type = 'TCP'
+if $transport_type = 'TCP'
+
 $parameters
 [
     'hostname' => (string) $hostname
