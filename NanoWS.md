@@ -31,20 +31,36 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoWS object
 <pre>
 Arguments:
-(string)     $hostname , default 'localhost'
-(int)        $port     , default 7078
-(string)     $url      , default null
-(array)      $options  , default [] (format at https://github.com/Textalk/websocket-php#constructor-options)
+(string) $hostname , default 'localhost'
+(int)    $port     , default 7078
+(string) $url      , default null
 </pre>
 
 ```php
 $nanows = new php4nano\NanoWS($hostname, $port, $url, $options);
 ```
 
-### __destruct()
+### open()
+> open WebSocket connection
+<pre>
+Arguments:
+(int)   $timeout       , default 5
+(int)   $fragment_size , default 4096
+(array) $context       , default null (format at https://www.php.net/manual/en/context.php)
+(array) $headers       , default null
+</pre>
+<pre>
+if ERROR (bool)   false
+if OK    (object) websocket
+</pre>
+```php
+$nanows->open($timeout, $fragment_size, $context, $headers);
+```
+
+### close()
 > close WebSocket connection
 ```php
-unset($nanows);
+$nanows->close();
 ```
 		
 <br/>
