@@ -45,11 +45,12 @@ Arguments:
 (array)  $options        , default null
 </pre>
 <pre>
-$parameters for 'unix_domain_socket' $transport_type
+$transport_type = 'unix_domain_socket'
+$parameters
 [
     'path_to_socket' => (string) $path_to_socket
 ]
-$options for 'unix_domain_socket' $transport_type
+$options
 [
     'timeout' => (float) $timeout , default 15
     'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
@@ -57,12 +58,13 @@ $options for 'unix_domain_socket' $transport_type
 ]
 </pre>
 <pre>
-$parameters for 'TCP' $transport_type
+$transport_type = 'TCP'
+$parameters
 [
     'hostname' => (string) $hostname
     'port'     => (int)    $port
 ]
-$options for 'TCP' $transport_type
+$options
 [
     'timeout' => (float) $timeout , default 15
     'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
