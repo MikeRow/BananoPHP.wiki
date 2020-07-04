@@ -9,7 +9,6 @@ Read detailed WebSocket documentation at https://docs.nano.org/integration-guide
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setProtocol()](#setprotocol)
 - [open()](#open)
 - [close()](#close)
 
@@ -33,6 +32,7 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoWS object
 <pre>
 Arguments:
+(string) $protocol , 'ws'|'wss' default 'ws'
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7078
 (string) $url      , default null
@@ -48,28 +48,15 @@ $options
 ]
 </pre>
 ```php
-$nanows = new php4nano\NanoWS($hostname, $port, $url, $options);
-```
-
-### setProtocol()
-> set connection protocol
-
-> ℹ️ This setting is `ws` by default
-
-<pre>
-Arguments:
-(string) $protocol , 'ws'|'wss'
-</pre>
-```php
-$nanows->setProtocol($protocol);
+$nanows = new php4nano\NanoWS($protocol, $hostname, $port, $url, $options);
 ```
 
 ### open()
 > open WebSocket connection
 <pre>
 Return:
-if ERROR (string) error
-if OK    (bool)   true
+if ERROR (bool) false
+if OK    (bool) true
 </pre>
 ```php
 $nanows->open($timeout, $fragment_size, $context, $headers);
