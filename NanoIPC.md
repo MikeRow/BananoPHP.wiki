@@ -50,7 +50,7 @@ $parameters for 'unix_domain_socket' $transport_type
     'options'        =>
     [
         'timeout' => (float) $timeout , default 15
-        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT
+        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
         'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
     ]
 ]
@@ -63,7 +63,7 @@ $parameters for 'TCP' $transport_type
     'options'  =>
     [
         'timeout' => (float) $timeout , default 15
-        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT
+        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
         'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
     ]
 ]
