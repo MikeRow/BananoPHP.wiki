@@ -9,10 +9,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setProtocol()](#setProtocol)
-- [setOptions()](#setOptions)
-- [setAPI()](#setAPI)
-- [setNanoAuth()](#setNanoAuth)
+- [setNanoApi()](#setnanoapi)
+- [setNanoApiKey()](#setnanoapikey)
 
 [**Usage**](#usage)
 
@@ -40,57 +38,35 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoRPC object
 <pre>
 Arguments:
-(string)     $hostname , default 'localhost'
-(int)        $port     , default 7076
-(string)     $url      , default null
+(string) $protocol , 'http'|'https' default 'http'
+(string) $hostname , default 'localhost'
+(int)    $port     , default 7076
+(string) $url      , default null
+(string) $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
+$nanorpc = new php4nano\NanoRPC($protocol, $hostname, $port, $url);
 ```
 
-### setProtocol()
-> set connection protocol
-
-> ℹ️ This setting is `http` by default
-
-<pre>
-Arguments:
-(string) $protocol , 'http'|'https'
-</pre>
-```php
-$nanorpc->setProtocol($protocol);
-```
-
-### setOptions()
-> set cURL options
-
-<pre>
-Arguments:
-(array) $options (format at https://www.php.net/manual/en/function.curl-setopt.php)
-</pre>
-```php
-$nanorpc->setOptions($options);
-```
-
-### setAPI()
-> set API version
+### setNanoApi()
+> set Nano API version
 
 > ℹ️ This setting is `1` by default
 
 <pre>
 Arguments:
-(int) $version , 1|2
+(int) $nano_api_version , 1|2
 </pre>
 
 ```php
-$nanorpc->setAPI(2);
+$nanorpc->setNanoApi($nano_api_version);
 ```
 
-### setNanoAuth()
-> set Nano authentication
+### setNanoApiKey()
+> set Nano API key
 
-> ⚠️ Valid only for API version `2`
+> ⚠️ Valid only for Nano API version `2`
 
 <pre>
 Arguments:
@@ -98,7 +74,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setNanoAuth($nano_api_key);
+$nanorpc->setNanoApiKey($nano_api_key);
 ```
 		
 <br/>
@@ -151,7 +127,7 @@ $nanorpc->responseRaw
 ### responseType
 > last response message type
 
-> ⚠️ Available only for API version `2`
+> ⚠️ Available only for Nano API version `2`
 
 <pre>
 Return:
@@ -164,7 +140,7 @@ $nanorpc->responseType
 ### responseTime
 > last response timestamp (ms)
 
-> ⚠️ Available only for API version `2`
+> ⚠️ Available only for Nano API version `2`
 
 <pre>
 Return:
@@ -197,7 +173,7 @@ $nanorpc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for API version `2`
+> ⚠️ Available only for Nano API version `2`
 
 <pre>
 Return:
