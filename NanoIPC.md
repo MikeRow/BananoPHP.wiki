@@ -11,7 +11,6 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [__construct()](#__construct)
 - [setEncoding()](#setEncoding)
 - [setNanoAuth()](#setNanoAuth)
-- [unsetAuth()](#unsetAuth)
 
 [**Usage**](#usage)
 
@@ -87,12 +86,6 @@ Arguments:
 $nanoipc->setNanoAuth($nano_api_key);
 ```
 
-### unsetAuth()
-> unset authentication
-```php
-$nanoipc->unsetAuth();
-```
-		
 <br/>
 	
 ## Usage
