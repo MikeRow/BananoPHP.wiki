@@ -51,8 +51,8 @@ Arguments:
 (array) $headers       , default null
 </pre>
 <pre>
-if ERROR (bool)   false
-if OK    (object) websocket
+if ERROR (string) error
+if OK    (bool)   true
 </pre>
 ```php
 $nanows->open($timeout, $fragment_size, $context, $headers);
