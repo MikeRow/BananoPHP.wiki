@@ -42,11 +42,11 @@ Arguments:
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7076
 (string) $url      , default null
-(string) $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
+(array)  $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPC($protocol, $hostname, $port, $url);
+$nanorpc = new php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 ### setNanoApi()
