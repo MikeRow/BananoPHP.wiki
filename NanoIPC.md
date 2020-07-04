@@ -9,10 +9,10 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setEncoding()](#setEncoding)
+- [setNanoEncoding()](#setEncoding)
+- [setNanoApiKey()](#setNanoApiKey)
 - [open()](#open)
 - [close()](#close)
-- [setNanoAuth()](#setNanoAuth)
 
 [**Usage**](#usage)
 
@@ -72,18 +72,31 @@ $parameters for 'TCP' $transport_type
 $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 ```
 
-### setEncoding()
-> set encoding
+### setNanoEncoding()
+> set Nano encoding
 
 > ℹ️ This setting is `4` by default
 
 <pre>
 Arguments:
-(int) $encoding, 1|2|4 (3 not supported)
+(int) nano_encoding, 1|2|4 (3 not supported)
 </pre>
 
 ```php
-$nanoipc->setEncoding($encoding);
+$nanoipc->setNanoEncoding($nano_encoding);
+```
+
+### setNanoApiKey()
+> set Nano API key
+> ⚠️ Valid only for encoding `4`
+
+<pre>
+Arguments:
+(string) $nano_api_key
+</pre>
+
+```php
+$nanoipc->setNanoAuth($nano_api_key);
 ```
 
 ### open()
@@ -101,20 +114,6 @@ $nanoipc->open();
 > close transport connection
 ```php
 $nanoipc->close();
-```
-
-### setNanoAuth()
-> set Nano authentication
-
-> ⚠️ Valid only for encoding `4`
-
-<pre>
-Arguments:
-(string) $nano_api_key
-</pre>
-
-```php
-$nanoipc->setNanoAuth($nano_api_key);
 ```
 
 <br/>
