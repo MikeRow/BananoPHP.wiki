@@ -44,6 +44,9 @@ $nanows = new php4nano\NanoWS($hostname, $port, $url);
 
 ### setProtocol()
 > set connection protocol
+
+> ℹ️ This setting is `ws` by default
+
 <pre>
 Arguments:
 (string) $protocol , 'ws'|'wss'
