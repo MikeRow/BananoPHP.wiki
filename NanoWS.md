@@ -36,8 +36,17 @@ Arguments:
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7078
 (string) $url      , default null
+(array)  $options  ,
 </pre>
-
+<pre>
+$options
+[
+    (int)   $timeout       , default 5
+    (int)   $fragment_size , default 4096
+    (array) $context       , default null (format at https://www.php.net/manual/en/context.php)
+    (array) $headers       , default null
+]
+</pre>
 ```php
 $nanows = new php4nano\NanoWS($hostname, $port, $url);
 ```
@@ -57,13 +66,6 @@ $nanows->setProtocol($protocol);
 
 ### open()
 > open WebSocket connection
-<pre>
-Arguments:
-(int)   $timeout       , default 5
-(int)   $fragment_size , default 4096
-(array) $context       , default null (format at https://www.php.net/manual/en/context.php)
-(array) $headers       , default null
-</pre>
 <pre>
 Return:
 if ERROR (string) error
