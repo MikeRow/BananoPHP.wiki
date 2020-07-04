@@ -45,7 +45,7 @@ Arguments:
 (array)  $options        , default null
 </pre>
 <pre>
-if $transport_type = 'unix_domain_socket'
+if $transport_type == 'unix_domain_socket'
 
 $parameters
 [
@@ -59,7 +59,7 @@ $options
 ]
 </pre>
 <pre>
-if $transport_type = 'TCP'
+if $transport_type == 'TCP'
 
 $parameters
 [
