@@ -9,6 +9,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
+- [setProtocol()](#setProtocol)
 - [setAPI()](#setAPI)
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
@@ -49,6 +50,19 @@ Arguments:
 
 ```php
 $nanorpc = new php4nano\NanoRPC($hostname, $port, $url);
+```
+
+### setProtocol()
+> set connection protocol
+
+> ℹ️ This setting is `http` by default
+
+<pre>
+Arguments:
+(string) $protocol , 'http'|'https'
+</pre>
+```php
+$nanorpc->setProtocol($protocol);
 ```
 
 ### setAPI()
