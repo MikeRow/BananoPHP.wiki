@@ -89,7 +89,7 @@ $nanows->subscribe($topic, $options, $ack);
 <pre>
 Arguments:
 (string) $topic
-(array)  $options , default []
+(array)  $options
 (bool)   $ack     , default false
 </pre>
 <pre>
