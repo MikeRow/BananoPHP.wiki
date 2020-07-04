@@ -9,7 +9,7 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setNanoEncoding()](#setEncoding)
+- [setNanoEncoding()](#setNanoEncoding)
 - [setNanoApiKey()](#setNanoApiKey)
 - [open()](#open)
 - [close()](#close)
