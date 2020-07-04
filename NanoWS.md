@@ -48,7 +48,6 @@ $nanows = new php4nano\NanoWS($hostname, $port, $url);
 Arguments:
 (string) $protocol , 'ws'|'wss'
 </pre>
-<pre>
 ```php
 $nanows->setProtocol($protocol);
 ```
