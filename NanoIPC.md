@@ -49,7 +49,7 @@ if $transport_type = 'unix_domain_socket'
 
 $parameters
 [
-    'path_to_socket' => (string) $path_to_socket
+    'path_to_socket' => (string) $path_to_socket , default '/tmp/nano'
 ]
 $options
 [
@@ -63,8 +63,8 @@ if $transport_type = 'TCP'
 
 $parameters
 [
-    'hostname' => (string) $hostname
-    'port'     => (int)    $port
+    'hostname' => (string) $hostname , default 'localhost'
+    'port'     => (int)    $port     , default 7077
 ]
 $options
 [
