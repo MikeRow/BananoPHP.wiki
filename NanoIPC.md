@@ -89,7 +89,7 @@ $nanoipc->setNanoEncoding($nano_encoding);
 ### setNanoApiKey()
 > set Nano API key
 
-> ⚠️ Valid only for encoding `4`
+> ⚠️ Valid only for Nano encoding `4`
 
 <pre>
 Arguments:
@@ -167,7 +167,7 @@ $nanoipc->responseRaw
 ### responseType
 > last response message type
 
-> ⚠️ Available only for encoding `4`
+> ⚠️ Available only for Nano encoding `4`
 
 <pre>
 Return:
@@ -180,7 +180,7 @@ $nanoipc->responseType
 ### responseTime
 > last response timestamp (ms)
 
-> ⚠️ Available only for encoding `4`
+> ⚠️ Available only for Nano encoding `4`
 
 <pre>
 Return:
@@ -203,7 +203,7 @@ $nanoipc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for encoding `4`
+> ⚠️ Available only for Nano encoding `4`
 
 <pre>
 Return:
