@@ -31,11 +31,11 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoCLI object
 <pre>
 Arguments:
-(string) $path_to_nano_node , default '/home/nano/nano_node'
+(string) $path_to_app , default '/home/nano/nano_node'
 </pre>
 
 ```php
-$nanocli = new php4nano\NanoCLI($path_to_nano_node);
+$nanocli = new php4nano\NanoCLI($path_to_app);
 ```
 
 <br/>
