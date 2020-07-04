@@ -40,19 +40,20 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(string)     $transport_type , 'unix_domain_socket'|'TCP'
-(array)      $parameters
+(string) $transport_type , 'unix_domain_socket'|'TCP' default 'unix_domain_socket'
+(array)  $parameters     , default null
+(array)  $options        , default null
 </pre>
 <pre>
 $parameters for 'unix_domain_socket' $transport_type
 [
     'path_to_socket' => (string) $path_to_socket
-    'options'        =>
-    [
-        'timeout' => (float) $timeout , default 15
-        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-        'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
-    ]
+]
+$options for 'unix_domain_socket' $transport_type
+[
+    'timeout' => (float) $timeout , default 15
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
+    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
 ]
 </pre>
 <pre>
@@ -60,16 +61,16 @@ $parameters for 'TCP' $transport_type
 [
     'hostname' => (string) $hostname
     'port'     => (int)    $port
-    'options'  =>
-    [
-        'timeout' => (float) $timeout , default 15
-        'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-        'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
-    ]
+]
+$options for 'TCP' $transport_type
+[
+    'timeout' => (float) $timeout , default 15
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
+    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
 ]
 </pre>
 ```php
-$nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
+$nanoipc = new php4nano\NanoIPC($transport_type, $parameters, $options);
 ```
 
 ### setNanoEncoding()
