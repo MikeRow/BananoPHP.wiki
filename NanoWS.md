@@ -9,6 +9,7 @@ Read detailed WebSocket documentation at https://docs.nano.org/integration-guide
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
+- [setProtocol()](#setprotocol)
 - [open()](#open)
 - [close()](#close)
 
@@ -39,6 +40,17 @@ Arguments:
 
 ```php
 $nanows = new php4nano\NanoWS($hostname, $port, $url);
+```
+
+### setProtocol()
+> set connection protocol
+<pre>
+Arguments:
+(string) $protocol , 'ws'|'wss'
+</pre>
+<pre>
+```php
+$nanows->setProtocol($protocol);
 ```
 
 ### open()
