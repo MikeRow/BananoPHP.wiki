@@ -79,7 +79,7 @@ $nanoipc = new php4nano\NanoIPC($transport_type, $parameters);
 
 <pre>
 Arguments:
-(int) nano_encoding, 1|2|4 (3 not supported)
+(int) $nano_encoding, 1|2|4 (3 not supported)
 </pre>
 
 ```php
@@ -88,6 +88,7 @@ $nanoipc->setNanoEncoding($nano_encoding);
 
 ### setNanoApiKey()
 > set Nano API key
+
 > ⚠️ Valid only for encoding `4`
 
 <pre>
