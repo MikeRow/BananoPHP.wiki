@@ -47,9 +47,12 @@ Arguments:
 $parameters for 'unix_domain_socket' $transport_type
 [
     'path_to_socket' => (string) $path_to_socket
-    'timeout'        => (float)  $timeout        , default 15
-    'flags'          => (int)    $flags          , default STREAM_CLIENT_CONNECT
-    'context'        => (array)  $context        , default null (format at https://www.php.net/manual/en/context.php)
+    'options'        =>
+    [
+        'timeout'        => (float)  $timeout        , default 15
+        'flags'          => (int)    $flags          , default STREAM_CLIENT_CONNECT
+        'context'        => (array)  $context        , default null (format at https://www.php.net/manual/en/context.php)
+    ]
 ]
 </pre>
 <pre>
@@ -57,9 +60,12 @@ $parameters for 'TCP' $transport_type
 [
     'hostname' => (string) $hostname
     'port'     => (int)    $port
-    'timeout'  => (float)  $timeout  , default 15
-    'flags'    => (int)    $flags    , default STREAM_CLIENT_CONNECT
-    'context'  => (array)  $context  , default null (format at https://www.php.net/manual/en/context.php)
+    'options'  =>
+    [
+        'timeout'        => (float)  $timeout        , default 15
+        'flags'          => (int)    $flags          , default STREAM_CLIENT_CONNECT
+        'context'        => (array)  $context        , default null (format at https://www.php.net/manual/en/context.php)
+    ]
 ]
 </pre>
 ```php
