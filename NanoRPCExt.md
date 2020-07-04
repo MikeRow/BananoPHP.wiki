@@ -1,4 +1,4 @@
-> ⚠️ NanoRPCExt works only with RPC API version `1`
+> ⚠️ NanoRPCExt works only with Nano API version `1`
 
 <br/>
 
@@ -40,13 +40,15 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoRPCExt object
 <pre>
 Arguments:
-(string)     $hostname , default 'localhost'
-(int)        $port     , default 7076
-(string)     $url      , default null
+(string) $protocol , 'http'|'https' default 'http'
+(string) $hostname , default 'localhost'
+(int)    $port     , default 7076
+(string) $url      , default null
+(array)  $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
 </pre>
 
 ```php
-$nanorpcext = new php4nano\NanoRPCExt($hostname, $port, $url);
+$nanorpcext = new php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 <br/>
