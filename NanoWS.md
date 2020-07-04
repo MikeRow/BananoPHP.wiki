@@ -9,7 +9,8 @@ Read detailed WebSocket documentation at https://docs.nano.org/integration-guide
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [__destruct()](#__destruct)
+- [open()](#open)
+- [close()](#close)
 
 [**Usage**](#usage)
 
