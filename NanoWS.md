@@ -41,7 +41,7 @@ Arguments:
 <pre>
 $options
 [
-    (int)   $timeout       , default 5
+    (float) $timeout       , default 5
     (int)   $fragment_size , default 4096
     (array) $context       , default null (format at https://www.php.net/manual/en/context.php)
     (array) $headers       , default null
