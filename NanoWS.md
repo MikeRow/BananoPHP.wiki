@@ -73,7 +73,7 @@ $nanows->close();
 <pre>
 Arguments:
 (string) $topic
-(array)  $options , default []
+(array)  $options , default null
 (bool)   $ack     , default false
 </pre>
 <pre>
