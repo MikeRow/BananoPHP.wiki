@@ -13,8 +13,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setProtocol()](#setProtocol)
-- [setOptions()](#setOptions)
 
 [**Usage**](#usage)
 
@@ -50,12 +48,6 @@ Arguments:
 ```php
 $nanorpcext = new php4nano\NanoRPCExt($hostname, $port, $url);
 ```
-
-### setProtocol()
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#setprotocol
-
-### setOptions()
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#setoptions
 
 <br/>
 
