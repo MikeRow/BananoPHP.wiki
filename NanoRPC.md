@@ -10,6 +10,7 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 - [__construct()](#__construct)
 - [setProtocol()](#setProtocol)
+- [setOptions()](#setOptions)
 - [setAPI()](#setAPI)
 - [setSSL()](#setSSL)
 - [unsetSSL()](#unsetSSL)
@@ -63,6 +64,17 @@ Arguments:
 </pre>
 ```php
 $nanorpc->setProtocol($protocol);
+```
+
+### setOptions()
+> set cURL options
+
+<pre>
+Arguments:
+(array) $options (format at https://www.php.net/manual/en/function.curl-setopt.php)
+</pre>
+```php
+$nanorpc->setOptions($options);
 ```
 
 ### setAPI()
