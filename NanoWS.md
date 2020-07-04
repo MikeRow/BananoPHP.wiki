@@ -51,6 +51,7 @@ Arguments:
 (array) $headers       , default null
 </pre>
 <pre>
+Return:
 if ERROR (string) error
 if OK    (bool)   true
 </pre>
@@ -60,6 +61,11 @@ $nanows->open($timeout, $fragment_size, $context, $headers);
 
 ### close()
 > close WebSocket connection
+<pre>
+Return:
+if ERROR (string) error
+if OK    (bool)   true
+</pre>
 ```php
 $nanows->close();
 ```
