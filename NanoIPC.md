@@ -55,9 +55,9 @@ $parameters for 'TCP' $transport_type
 [
     'hostname' => (string) $hostname
     'port'     => (int)    $port
-    'timeout'  => (float)  $timeout        , default 15
-    'flags'    => (int)    $flags          , default STREAM_CLIENT_CONNECT
-    'context'  => (array)  $context        , default null
+    'timeout'  => (float)  $timeout  , default 15
+    'flags'    => (int)    $flags    , default STREAM_CLIENT_CONNECT
+    'context'  => (array)  $context  , default null
 ]
 </pre>
 ```php
