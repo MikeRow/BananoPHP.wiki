@@ -73,7 +73,7 @@ $nanocli->response
 ```
 
 ### status
-> program exit code
+> last program exit code
 <pre>
 Return:
 (int) program exit code
