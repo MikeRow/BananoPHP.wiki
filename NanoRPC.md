@@ -161,7 +161,7 @@ $nanorpc->status
 ```
 
 ### error
-> last node or cURL error
+> last node / cURL error
 <pre>
 Return:
 (string) error
