@@ -129,7 +129,7 @@ $nanoipc->close();
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 
-> ℹ️ Method using uppercase CamelCase
+> ℹ️ Method using uppercase CamelCase for Nano encoding '4'
 
 <pre>
 Arguments:
