@@ -148,7 +148,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(string) denomination_target amount
+(string) target denomination amount
 </pre>
 
 ```php
@@ -156,7 +156,7 @@ NanoTool::den2den($denomination_source_amount, $denomination_source, $denominati
 ```
 
 ### account2public()
-> get public_key from account / validate account
+> get public key from account / validate account
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
@@ -167,7 +167,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/hex_string) false if invalid account / public_key or true if valid
+if error (bool)            false
+if ok    (bool/hex_string) true / public key
 </pre>
 
 ```php
@@ -179,7 +180,7 @@ NanoTool::account2public($account_id, false);
 ```
 
 ### public2account()
-> get account from public_key
+> get account from public key
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
@@ -197,14 +198,14 @@ NanoTool::public2account($public_key);
 ```
 
 ### private2public()
-> get public_key from private_key
+> get public key from private key
 <pre>
 Arguments:
 (hex_string) $private_key
 </pre>
 <pre>
 Return:
-(hex_string) public_key
+(hex_string) public key
 </pre>
 
 ```php
@@ -212,7 +213,7 @@ NanoTool::private2public($private_key);
 ```
 
 ### keys()
-> get private_key, public_key, account / get seed (private_key)
+> get private key, public key, account / get seed (private key)
 <pre>
 Arguments:
 (bool) $get_account , default false
@@ -220,8 +221,8 @@ Arguments:
 <pre>
 Return:
 [
-    (hex_string) private_key
-    (hex_string) public_key
+    (hex_string) private key
+    (hex_string) public key
     (string)     account
 ]
 </pre>
@@ -237,7 +238,7 @@ NanoTool::keys(true);
 ```
 
 ### seed2keys()
-> get private_key, public_key, account from seed
+> get private key, public key, account from seed
 <pre>
 Arguments:
 (hex_string) $seed
@@ -247,8 +248,8 @@ Arguments:
 <pre>
 Return:
 [
-    (hex_string) private_key
-    (hex_string) public_key
+    (hex_string) private key
+    (hex_string) public key
     (string)     account_id
 ]
 </pre>
@@ -310,7 +311,7 @@ NanoTool::mnem2mseed($mnemonic, $passphrase);
 ```
 
 ### mseed2keys()
-> get private_key, public_key, account from master seed
+> get private key, public key, account from master seed
 <pre>
 Arguments:
 (hex_string) $master_seed
@@ -320,8 +321,8 @@ Arguments:
 <pre>
 Return:
 [
-    (hex_string) private_key
-    (hex_string) public_key
+    (hex_string) private key
+    (hex_string) public key
     (string)     account
 ]
 </pre>
@@ -356,7 +357,7 @@ NanoTool::hashHexs($hex_array);
 <pre>
 Arguments:
 (hex_string) $message
-(hex_string) $private_key
+(hex_string) $private key
 </pre>
 <pre>
 Return:
@@ -377,7 +378,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool/string) false if invalid signature / $message if valid
+if error (bool)   false
+if ok    (string) $message
 </pre>
 
 ```php
@@ -450,7 +452,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-(bool) false if invalid work / true if valid
+if error (bool) false
+if ok    (bool) true
 </pre>
 
 ```php
