@@ -18,6 +18,7 @@ Read detailed CLI documentation at https://github.com/appditto/pippin_nano_walle
 
 - [response](#response)
 - [status](#status)
+- [error](#error)
 
 <br/>
 
@@ -80,4 +81,15 @@ Return:
 </pre>
 ```php
 $pippincli->status
+```
+
+
+### error
+> last error
+<pre>
+Return:
+(string) error
+</pre>
+```php
+$pippincli->error
 ```
