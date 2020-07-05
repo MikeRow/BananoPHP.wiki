@@ -250,7 +250,7 @@ Return:
 [
     (hex_string) private key
     (hex_string) public key
-    (string)     account_id
+    (string)     account
 ]
 </pre>
 
