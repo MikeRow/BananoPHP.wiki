@@ -31,7 +31,7 @@ require 'path/to/vendor/autoload.php';
 > initialize PippinCLI object
 <pre>
 Arguments:
-(string) $path_to_app , default 'pippin-cli'
+(string) $path_to_app , default '/home/nano/.local/bin/pippin-cli'
 </pre>
 
 ```php
