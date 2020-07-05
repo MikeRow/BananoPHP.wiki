@@ -18,6 +18,7 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 - [response](#response)
 - [status](#status)
+- [error](#error)
 
 <br/>
 
@@ -80,4 +81,14 @@ Return:
 </pre>
 ```php
 $nanocli->status
+```
+
+### error
+> last error
+<pre>
+Return:
+(string) error
+</pre>
+```php
+$nanocli->error
 ```
