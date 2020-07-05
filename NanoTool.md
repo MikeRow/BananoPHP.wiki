@@ -167,7 +167,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error (bool)            false
+if wrong (bool)            false
 if ok    (bool/hex_string) true / public key
 </pre>
 
@@ -378,7 +378,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error (bool)   false
+if wrong (bool)   false
 if ok    (string) $message
 </pre>
 
@@ -452,7 +452,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error (bool) false
+if wrong (bool) false
 if ok    (bool) true
 </pre>
 
