@@ -84,7 +84,7 @@ $nanorpc->setNanoApiKey($nano_api_key);
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 
-> ℹ️ Method as CamelCase format for API v2
+> ℹ️ Method using uppercase CamelCase for Nano API v2
 
 <pre>
 Arguments:
@@ -92,8 +92,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-if ERROR (bool)  false
-if OK    (array) response
+if error (bool)  false
+if ok    (array) response
 </pre>
 
 ```php
