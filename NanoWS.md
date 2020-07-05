@@ -55,8 +55,8 @@ $nanows = new php4nano\NanoWS($protocol, $hostname, $port, $url, $options);
 > open WebSocket connection
 <pre>
 Return:
-if ERROR (bool) false
-if OK    (bool) true
+if error (bool) false
+if ok    (bool) true
 </pre>
 ```php
 $nanows->open($timeout, $fragment_size, $context, $headers);
