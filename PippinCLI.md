@@ -17,7 +17,7 @@ Read detailed CLI documentation at https://github.com/appditto/pippin_nano_walle
 [**Properties**](#properties)
 
 - [response](#response)
-- [responseRaw](#responseraw)
+- [status](#status)
 
 <br/>
 
@@ -50,9 +50,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error     (null)
-if no output (null)
-if ok        (array) response
+if error (bool)  false
+if ok    (array) response
 </pre>
 	
 ```php
@@ -73,12 +72,12 @@ Return:
 $pippincli->response
 ```
 
-### responseRaw
-> last raw response
+### status
+> program exit code
 <pre>
 Return:
-(string) raw response
+(int) program exit code
 </pre>
 ```php
-$pippincli->responseRaw
+$pippincli->status
 ```
