@@ -17,7 +17,7 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 [**Properties**](#properties)
 
 - [response](#response)
-- [responseRaw](#responseraw)
+- [code](#code)
 
 <br/>
 
@@ -50,9 +50,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-if error     (null)
-if no output (null)
-if ok        (array) response
+if error (bool)  false
+if ok    (array) response
 </pre>
 	
 ```php
@@ -73,12 +72,12 @@ Return:
 $nanocli->response
 ```
 
-### responseRaw
-> last raw response
+### code
+> program exit code
 <pre>
 Return:
-(string) raw response
+(int) code
 </pre>
 ```php
-$nanocli->responseRaw
+$nanocli->code
 ```
