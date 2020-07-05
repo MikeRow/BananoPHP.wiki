@@ -172,11 +172,11 @@ if ok    (bool/hex_string) true / public key
 </pre>
 
 ```php
-NanoTool::account2public($account_id);
+NanoTool::account2public($account);
 ```
 Get `true` if valid account
 ```php
-NanoTool::account2public($account_id, false);
+NanoTool::account2public($account, false);
 ```
 
 ### public2account()
@@ -383,7 +383,7 @@ if ok    (string) $message
 </pre>
 
 ```php
-NanoTool::validSign($message, $signature, $account_id);
+NanoTool::validSign($message, $signature, $account);
 ```
 
 ### mult2diff()
