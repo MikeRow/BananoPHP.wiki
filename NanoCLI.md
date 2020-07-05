@@ -17,7 +17,7 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 [**Properties**](#properties)
 
 - [response](#response)
-- [code](#code)
+- [status](#status)
 
 <br/>
 
@@ -72,12 +72,12 @@ Return:
 $nanocli->response
 ```
 
-### code
+### status
 > program exit code
 <pre>
 Return:
-(int) code
+(int) program exit code
 </pre>
 ```php
-$nanocli->code
+$nanocli->status
 ```
