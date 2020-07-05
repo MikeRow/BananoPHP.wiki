@@ -109,8 +109,8 @@ $nanoipc->setNanoAuth($nano_api_key);
 > open transport connection
 <pre>
 Return:
-if ERROR (bool) false
-if OK    (bool) true
+if error (bool) false
+if ok    (bool) true
 </pre>
 ```php
 $nanoipc->open();
@@ -129,7 +129,7 @@ $nanoipc->close();
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 
-> ℹ️ Method as CamelCase format
+> ℹ️ Method using uppercase CamelCase
 
 <pre>
 Arguments:
@@ -137,8 +137,8 @@ Arguments:
 </pre>
 <pre>
 Return:
-if ERROR (bool)  false
-if OK    (array) response
+if error (bool)  false
+if ok    (array) response
 </pre>
 
 ```php
