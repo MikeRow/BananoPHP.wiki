@@ -43,7 +43,7 @@ $pippincli = new php4nano\PippinCLI($path_to_app);
 ## Usage
 
 ### __call()
-> method as command: [commands list](https://docs.nano.org/commands/command-line-interface/)
+> method as command: [commands list](https://github.com/appditto/pippin_nano_wallet#cli-documentation)
 <pre>
 Arguments:
 (array) $arguments
