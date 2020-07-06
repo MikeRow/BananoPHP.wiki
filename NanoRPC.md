@@ -97,13 +97,13 @@ if ok    (array) response
 Using Nano API version `1`
 
 ```php
-$nanoipc->account_weight(['account' => $account]);
+$nanorpc->account_weight(['account' => $account]);
 ```
 
 Using Nano API version `2`
 
 ```php
-$nanoipc->AccountWeight(['account' => $account]);
+$nanorpc->AccountWeight(['account' => $account]);
 ```
 
 <br/>
