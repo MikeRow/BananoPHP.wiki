@@ -338,7 +338,7 @@ NanoTool::mseed2keys($master_seed, $index, true);
 ```
 
 ### hashHexs()
-> hash array of hexadecimals
+> hash array of hexadecimals using BLAKE2
 <pre>
 Arguments:
 (hex_array) $hex_array
