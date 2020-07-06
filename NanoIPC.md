@@ -129,8 +129,6 @@ $nanoipc->close();
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
 
-> ℹ️ Method using uppercase CamelCase for Nano encoding `4`
-
 <pre>
 Arguments:
 (array) $arguments
@@ -141,8 +139,16 @@ if error (bool)  false
 if ok    (array) response
 </pre>
 
+Using Nano encoding `4`
+
 ```php
 $nanoipc->AccountWeight(['account' => $account]);
+```
+
+Using Nano encoding `1` `2`
+
+```php
+$nanoipc->account_weight(['account' => $account]);
 ```
 
 <br/>
