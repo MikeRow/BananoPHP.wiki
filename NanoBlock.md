@@ -88,7 +88,7 @@ $nanoblock->autoPrev($auto);
 ### setWork()
 > set block work
 
-> ℹ️ Work can be also added later by editing the returned block
+> ℹ️ Work can also be added later by editing the returned block
 
 <pre>
 Arguments:
