@@ -239,6 +239,9 @@ NanoTool::keys(true);
 
 ### seed2keys()
 > get private key, public key, account from seed
+
+> ℹ️ Blake2b derivation is used (Nano default)
+
 <pre>
 Arguments:
 (hex_string) $seed
@@ -266,6 +269,9 @@ NanoTool::seed2keys($seed, $index, true);
 
 ### mnem2hex()
 > get 16/32 byte hexadecimal string from 12/24 mnemonic words
+
+> ℹ️ BIP39 derivation is used
+
 <pre>
 Arguments:
 (array) $mnemonic
@@ -281,6 +287,9 @@ NanoTool::mnem2hex($mnemonic);
 
 ### hex2mnem()
 > get 12/24 mnemonic words from 16/32 byte hexadecimal string
+
+> ℹ️ BIP39 derivation is used
+
 <pre>
 Arguments:
 (hex_string) $hexadecimal
@@ -296,6 +305,9 @@ NanoTool::hex2mnem($hexadecimal);
 
 ### mnem2mseed()
 > get master seed from mnemonic words
+
+> ℹ️ BIP39/44 derivation is used
+
 <pre>
 Arguments:
 (array)  $mnemonic
@@ -312,6 +324,9 @@ NanoTool::mnem2mseed($mnemonic, $passphrase);
 
 ### mseed2keys()
 > get private key, public key, account from master seed
+
+> ℹ️ BIP39/44 derivation is used
+
 <pre>
 Arguments:
 (hex_string) $master_seed
