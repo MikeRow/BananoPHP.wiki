@@ -48,7 +48,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpcext = new php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
+$nanorpcext = new mikerow\php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 <br/>
