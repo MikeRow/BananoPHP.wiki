@@ -46,7 +46,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
+$nanorpc = new mikerow\php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 ### setNanoApi()
