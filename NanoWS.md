@@ -48,7 +48,7 @@ $options
 ]
 </pre>
 ```php
-$nanows = new php4nano\NanoWS($protocol, $hostname, $port, $url, $options);
+$nanows = new mikerow\php4nano\NanoWS($protocol, $hostname, $port, $url, $options);
 ```
 
 ### open()
