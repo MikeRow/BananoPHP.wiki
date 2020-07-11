@@ -74,7 +74,7 @@ $options
 ]
 </pre>
 ```php
-$nanoipc = new php4nano\NanoIPC($transport_type, $parameters, $options);
+$nanoipc = new mikerow\php4nano\NanoIPC($transport_type, $parameters, $options);
 ```
 
 ### setNanoEncoding()
