@@ -36,7 +36,7 @@ Arguments:
 </pre>
 
 ```php
-$nanocli = new php4nano\NanoCLI($path_to_app);
+$nanocli = new mikerow\php4nano\NanoCLI($path_to_app);
 ```
 
 <br/>
