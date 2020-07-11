@@ -482,8 +482,6 @@ NanoTool::validWork($hash, $difficulty, $work);
 #### Nano/Natrium: hexadecimal seed to accounts
 
 ```php
-use php4nano\NanoTool;
-
 // Hexadecimal seed
 $hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
@@ -497,8 +495,6 @@ $account1 = NanoTool::seed2keys($hex, 1, true);
 #### Nano/Natrium seed: hexadecimal to mnemonic
 
 ```php
-use php4nano\NanoTool;
-
 // Hexadecimal seed
 $hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
@@ -509,8 +505,6 @@ $mnem = NanoTool::hex2mnem($hex);
 #### Nano/Natrium seed: mnemonic to hexadecimal
 
 ```php
-use php4nano\NanoTool;
-
 // Mnemonic seed
 $mnem = [
     'fluid',
@@ -546,8 +540,6 @@ $hex = NanoTool::mnem2hex($mnem);
 #### Ledger/Magnum: mnemonic seed to accounts
 
 ```php
-use php4nano\NanoTool;
-
 // Mnemonic seed
 $mnem = [
     'fluid',
