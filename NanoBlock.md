@@ -49,7 +49,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblock = new php4nano\NanoBlock($owner_private_key);
+$nanoblock = new mikerow\php4nano\NanoBlock($owner_private_key);
 ```
 
 <br/>
