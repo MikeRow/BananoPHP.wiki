@@ -84,7 +84,7 @@ $nanoipc = new mikerow\php4nano\NanoIPC($transport_type, $parameters, $options);
 
 <pre>
 Arguments:
-(int) $nano_encoding, 1|2|4 (3 not supported)
+(int) $nano_encoding, 1|2|3|4
 </pre>
 
 ```php
@@ -94,7 +94,7 @@ $nanoipc->setNanoEncoding($nano_encoding);
 ### setNanoApiKey()
 > set Nano API key
 
-> ⚠️ Valid only for Nano encoding `4`
+> ⚠️ Valid only for Nano encoding `3` `4`
 
 <pre>
 Arguments:
@@ -139,7 +139,7 @@ if error (bool)  false
 if ok    (array) response
 </pre>
 
-Using Nano encoding `4`
+Using Nano encoding `3` `4`
 
 ```php
 $nanoipc->AccountWeight(['account' => $account]);
@@ -178,7 +178,7 @@ $nanoipc->responseRaw
 ### responseType
 > last response message type
 
-> ⚠️ Available only for Nano encoding `4`
+> ⚠️ Available only for Nano encoding `3` `4`
 
 <pre>
 Return:
@@ -191,7 +191,7 @@ $nanoipc->responseType
 ### responseTime
 > last response timestamp (ms)
 
-> ⚠️ Available only for Nano encoding `4`
+> ⚠️ Available only for Nano encoding `3` `4`
 
 <pre>
 Return:
@@ -214,7 +214,7 @@ $nanoipc->error
 ### errorCode
 > last node error code
 
-> ⚠️ Available only for Nano encoding `4`
+> ⚠️ Available only for Nano encoding `3` `4`
 
 <pre>
 Return:
