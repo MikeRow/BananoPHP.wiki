@@ -36,7 +36,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoIPC object
+> initialize NanoIpc object
 
 <pre>
 Arguments:
@@ -74,7 +74,7 @@ $options
 ]
 </pre>
 ```php
-$nanoipc = new mikerow\php4nano\NanoIPC($transport_type, $parameters, $options);
+$nanoipc = new MikeRow\NanoPHP\NanoIpc($transport_type, $parameters, $options);
 ```
 
 ### setNanoEncoding()
