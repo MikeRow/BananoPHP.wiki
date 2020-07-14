@@ -2,7 +2,7 @@
 
 <br/>
 
-Additional functions for NanoRPC
+Additional functions for NanoRpc
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
@@ -37,7 +37,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoRPCExt object
+> initialize NanoRpcExt object
 <pre>
 Arguments:
 (string) $protocol , 'http'|'https' default 'http'
@@ -48,7 +48,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpcext = new mikerow\php4nano\NanoRPC($protocol, $hostname, $port, $url, $options);
+$nanorpcext = new MikeRow\NanoPHP\NanoRpcExt($protocol, $hostname, $port, $url, $options);
 ```
 
 <br/>
@@ -56,7 +56,7 @@ $nanorpcext = new mikerow\php4nano\NanoRPC($protocol, $hostname, $port, $url, $o
 ## Usage
 
 ### __call()
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#__call
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#__call
 
 ### wallet_sweep()
 > send all funds from wallet to destination
@@ -147,13 +147,13 @@ $nanorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ## Properties
 
 ### response
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#response
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#response
 
 ### responseRaw
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#responseraw
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#responseraw
 
 ### status
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#status
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#status
 
 ### error
-> https://github.com/mikerow/php4nano/wiki/NanoRPC#error
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#error
