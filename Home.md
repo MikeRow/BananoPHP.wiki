@@ -6,7 +6,7 @@
 
 **Run**
 <pre>
-composer require mikerow/php4nano
+composer require mikerow/nanophp
 </pre>
 
 <br/>
