@@ -52,7 +52,7 @@ $nanorpc = new MikeRow\NanoPHP\NanoRpc($protocol, $hostname, $port, $url, $optio
 ### setNanoApi()
 > set Nano API version
 
-> ℹ️ This setting is `1` by default
+> ℹ️ This setting is `2` by default
 
 <pre>
 Arguments:
