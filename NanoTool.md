@@ -47,7 +47,7 @@ Class for node-independent Nano functions
 require 'path/to/vendor/autoload.php';
 ```
 ```php
-use mikerow\php4nano\NanoTool;
+use MikeRow\NanoPHP\NanoTool;
 ```
 
 <br/>
@@ -214,6 +214,9 @@ NanoTool::private2public($private_key);
 
 ### keys()
 > get private key, public key, account / get seed (private key)
+
+> ℹ️ Blake2b derivation is used (Nano default)
+
 <pre>
 Arguments:
 (bool) $get_account , default false
@@ -270,7 +273,7 @@ NanoTool::seed2keys($seed, $index, true);
 ### mnem2hex()
 > get 16/32 byte hexadecimal string from 12/24 mnemonic words
 
-> ℹ️ BIP39 is used
+> ℹ️ BIP39 derivation is used
 
 <pre>
 Arguments:
@@ -288,7 +291,7 @@ NanoTool::mnem2hex($mnemonic);
 ### hex2mnem()
 > get 12/24 mnemonic words from 16/32 byte hexadecimal string
 
-> ℹ️ BIP39 is used
+> ℹ️ BIP39 derivation is used
 
 <pre>
 Arguments:
