@@ -29,14 +29,14 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoCli object
+> initialize NanoCLI object
 <pre>
 Arguments:
 (string) $path_to_app , default '/home/nano/nano_node'
 </pre>
 
 ```php
-$nanocli = new MikeRow\NanoPHP\NanoCliI($path_to_app);
+$nanocli = new MikeRow\NanoPHP\NanoCLI($path_to_app);
 ```
 
 <br/>
