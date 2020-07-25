@@ -186,10 +186,10 @@ $nanoblock->block
 ```
 
 ### blockId
-> last built block ID
+> last built block Id
 <pre>
 Return:
-(string) block ID
+(string) block Id
 </pre>
 ```php
 $nanoblock->blockId
