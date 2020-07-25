@@ -56,7 +56,7 @@ $nanorpcext = new MikeRow\NanoPHP\NanoRPCExt($protocol, $hostname, $port, $url, 
 ## Usage
 
 ### __call()
-> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#__call
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRPC#__call
 
 ### wallet_sweep()
 > send all funds from wallet to destination
@@ -147,13 +147,13 @@ $nanorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ## Properties
 
 ### response
-> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#response
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRPC#response
 
 ### responseRaw
-> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#responseraw
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRPC#responseraw
 
 ### status
-> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#status
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRPC#status
 
 ### error
-> https://github.com/MikeRow/NanoPHP/wiki/NanoRpc#error
+> https://github.com/MikeRow/NanoPHP/wiki/NanoRPC#error
