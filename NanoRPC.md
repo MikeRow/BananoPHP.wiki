@@ -35,7 +35,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoRpc object
+> initialize NanoRPC object
 <pre>
 Arguments:
 (string) $protocol , 'http'|'https' default 'http'
@@ -46,7 +46,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc = new MikeRow\NanoPHP\NanoRpc($protocol, $hostname, $port, $url, $options);
+$nanorpc = new MikeRow\NanoPHP\NanoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 ### setNanoApi()
