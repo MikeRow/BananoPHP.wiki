@@ -2,7 +2,7 @@
 
 <br/>
 
-Additional functions for NanoRpc
+Additional functions for NanoRPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
@@ -37,7 +37,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoRpcExt object
+> initialize NanoRPCExt object
 <pre>
 Arguments:
 (string) $protocol , 'http'|'https' default 'http'
@@ -48,7 +48,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpcext = new MikeRow\NanoPHP\NanoRpcExt($protocol, $hostname, $port, $url, $options);
+$nanorpcext = new MikeRow\NanoPHP\NanoRPCExt($protocol, $hostname, $port, $url, $options);
 ```
 
 <br/>
