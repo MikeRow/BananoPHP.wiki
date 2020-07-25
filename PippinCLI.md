@@ -29,14 +29,14 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize PippinCli object
+> initialize PippinCLI object
 <pre>
 Arguments:
 (string) $path_to_app , default '/home/nano/.local/bin/pippin-cli'
 </pre>
 
 ```php
-$pippincli = new MikeRow\NanoPHP\PippinCli($path_to_app);
+$pippincli = new MikeRow\NanoPHP\PippinCLI($path_to_app);
 ```
 
 <br/>
