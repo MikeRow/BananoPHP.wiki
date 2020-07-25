@@ -82,7 +82,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) request ID
+(int) request Id
 </pre>
 ```php
 $nanows->subscribe($topic, $options, $ack);
@@ -98,7 +98,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) request ID
+(int) request Id
 </pre>
 ```php
 $nanows->update($topic, $options, $ack);
@@ -113,7 +113,7 @@ Arguments:
 </pre>
 <pre>
 Return:
-(int) request ID
+(int) request Id
 </pre>
 ```php
 $nanows->unsubscribe($topic, $ack);
@@ -123,7 +123,7 @@ $nanows->unsubscribe($topic, $ack);
 > keepalive
 <pre>
 Return:
-(int) request ID
+(int) request Id
 </pre>
 ```php
 $nanows->keepalive();
