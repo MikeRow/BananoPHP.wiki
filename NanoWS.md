@@ -29,7 +29,7 @@ require 'path/to/vendor/autoload.php';
 ```
 
 ### __construct()
-> initialize NanoWs object
+> initialize NanoWS object
 <pre>
 Arguments:
 (string) $protocol , 'ws'|'wss' default 'ws'
@@ -48,7 +48,7 @@ $options
 ]
 </pre>
 ```php
-$nanows = new MikeRow\NanoPHP\NanoWs($protocol, $hostname, $port, $url, $options);
+$nanows = new MikeRow\NanoPHP\NanoWS($protocol, $hostname, $port, $url, $options);
 ```
 
 ### open()
