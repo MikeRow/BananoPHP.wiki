@@ -5,10 +5,10 @@
 ## src
 
 - [NanoBlock](nanoblock)
-- [NanoCli](nanocli)
-- [NanoIpc](nanoipc)
-- [NanoRpc](nanorpc)
-- [NanoRpcExt](nanorpcext)
+- [NanoCLI](nanocli)
+- [NanoIPC](nanoipc)
+- [NanoRPC](nanorpc)
+- [NanoRPCExt](nanorpcext)
 - [NanoTool](nanotool)
-- [NanoWs](nanows)
-- [PippinCli](pippincli)
+- [NanoWS](nanows)
+- [PippinCLI](pippincli)
