@@ -1,4 +1,4 @@
-# Index
+# Main index
 
 - [Getting started](home)
 
