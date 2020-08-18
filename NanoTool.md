@@ -375,7 +375,7 @@ NanoTool::hashHexs($hex_array);
 <pre>
 Arguments:
 (hex_string) $message
-(hex_string) $private key
+(hex_string) $private_key
 </pre>
 <pre>
 Return:
