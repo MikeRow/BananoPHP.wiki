@@ -1,9 +1,6 @@
 # Main index
 
 - [Getting started](home)
-
-<br/>
-
 - [NanoBlock](nanoblock)
 - [NanoCLI](nanocli)
 - [NanoIPC](nanoipc)
