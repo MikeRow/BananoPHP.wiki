@@ -74,7 +74,7 @@ $options
 ]
 </pre>
 ```php
-$nanoipc = new MikeRow\NanoPHP\NanoIPC($transport_type, $parameters, $options);
+$nanoipc = new MikeRow\Bandano\NanoIPC($transport_type, $parameters, $options);
 ```
 
 ### setNanoEncoding()
