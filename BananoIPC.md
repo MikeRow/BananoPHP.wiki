@@ -1,0 +1,1 @@
+Similar to https://github.com/MikeRow/Bandano/wiki/NanoIPC
