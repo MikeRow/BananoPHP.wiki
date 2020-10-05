@@ -36,7 +36,7 @@ Arguments:
 </pre>
 
 ```php
-$pippincli = new MikeRow\NanoPHP\PippinCLI($path_to_app);
+$pippincli = new MikeRow\Bandano\PippinCLI($path_to_app);
 ```
 
 <br/>
