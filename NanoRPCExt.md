@@ -1,10 +1,10 @@
-> ⚠️ NanoRPCExt works only with Nano API version `1`
-
-<br/>
-
 Additional functions for NanoRPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
+
+<br/>
+
+> ⚠️ NanoRPCExt works only with Nano API version `1`
 
 <br/>
 
