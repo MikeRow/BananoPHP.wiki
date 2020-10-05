@@ -214,9 +214,9 @@ $received_amount  = '1000000000000000000000000000000';
 $representative   = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC (RPC, nano-work-server) and NanoBlock
-$nanorpc   = new MikeRow\NanoPHP\NanoRPC('localhost', '7076');
-$nanowork  = new MikeRow\NanoPHP\NanoRPC('localhost', '7080');
-$nanoblock = new MikeRow\NanoPHP\NanoBlock($private_key);
+$nanorpc   = new MikeRow\Bandano\NanoRPC('localhost', '7076');
+$nanowork  = new MikeRow\Bandano\NanoRPC('localhost', '7080');
+$nanoblock = new MikeRow\Bandano\NanoBlock($private_key);
 
 // Generate work
 $work = $nanowork->work_generate([
@@ -244,9 +244,9 @@ $received_amount    = '1000000000000000000000000000000';
 $representative     = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC (RPC, nano-work-server) and NanoBlock
-$nanorpc   = new MikeRow\NanoPHP\NanoRPC('localhost', '7076');
-$nanowork  = new MikeRow\NanoPHP\NanoRPC('localhost', '7080');
-$nanoblock = new MikeRow\NanoPHP\NanoBlock($private_key);
+$nanorpc   = new MikeRow\Bandano\NanoRPC('localhost', '7076');
+$nanowork  = new MikeRow\Bandano\NanoRPC('localhost', '7080');
+$nanoblock = new MikeRow\Bandano\NanoBlock($private_key);
 
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -282,9 +282,9 @@ $sending_amount  = '1000000000000000000000000000000';
 $representative  = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC (RPC, nano-work-server) and NanoBlock
-$nanorpc   = new MikeRow\NanoPHP\NanoRPC('localhost', '7076');
-$nanowork  = new MikeRow\NanoPHP\NanoRPC('localhost', '7080');
-$nanoblock = new MikeRow\NanoPHP\NanoBlock($private_key);
+$nanorpc   = new MikeRow\Bandano\NanoRPC('localhost', '7076');
+$nanowork  = new MikeRow\Bandano\NanoRPC('localhost', '7080');
+$nanoblock = new MikeRow\Bandano\NanoBlock($private_key);
 
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
@@ -318,9 +318,9 @@ $change_difficulty = 'fffffff800000000';
 $representative    = 'nano_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize NanoRPC (RPC, nano-work-server) and NanoBlock
-$nanorpc   = new MikeRow\NanoPHP\NanoRPC('localhost', '7076');
-$nanowork  = new MikeRow\NanoPHP\NanoRPC('localhost', '7080');
-$nanoblock = new MikeRow\NanoPHP\NanoBlock($private_key);
+$nanorpc   = new MikeRow\Bandano\NanoRPC('localhost', '7076');
+$nanowork  = new MikeRow\Bandano\NanoRPC('localhost', '7080');
+$nanoblock = new MikeRow\Bandano\NanoBlock($private_key);
 
 // Get previous block data
 $account_info = $nanorpc->account_info(['account' => $account]);
