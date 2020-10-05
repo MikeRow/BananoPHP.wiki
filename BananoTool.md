@@ -1,1 +1,1 @@
-Similar to https://github.com/MikeRow/Bandano/wiki/BananoTool
+Similar to https://github.com/MikeRow/Bandano/wiki/NanoTool
