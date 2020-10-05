@@ -1,1 +1,1 @@
-Similar to https://github.com/MikeRow/Bandano/wiki/BananoRPC
+Similar to https://github.com/MikeRow/Bandano/wiki/NanoRPC
