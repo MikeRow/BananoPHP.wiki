@@ -80,7 +80,7 @@ $nanoipc = new MikeRow\NanoPHP\NanoIPC($transport_type, $parameters, $options);
 ### setNanoEncoding()
 > set Nano encoding
 
-> ℹ️ This setting is `4` by default
+> ℹ️ This setting is `2` by default
 
 <pre>
 Arguments:
