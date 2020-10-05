@@ -1,5 +1,13 @@
 # Main index
 - [Getting started](home)
+### Banano
+- [BananoBlock](bananoblock)
+- [BananoCLI](bananocli)
+- [BananoIPC](bananoipc)
+- [BananoRPC](bananorpc)
+- [BananoRPCExt](bananorpcext)
+- [BananoTool](bananotool)
+- [BananoWS](bananows)
 ### Nano
 - [NanoBlock](nanoblock)
 - [NanoCLI](nanocli)
