@@ -1,5 +1,342 @@
 Class for building Banano blocks
 
+Read detailed blocks documentation at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
+
 <br/>
 
-Similar to https://github.com/MikeRow/Bandano/wiki/NanoBlock
+## Index
+
+[**Configuration**](#configuration)
+
+- [__construct()](#__construct)
+
+[**Usage**](#usage)
+
+- [setPrev()](#setPrev)
+- [autoPrev()](#autoPrev)
+- [setWork()](#setWork)
+- [open()](#open)
+- [receive()](#receive)
+- [send()](#send)
+- [change()](#change)
+
+[**Properties**](#properties)
+
+- [block](#block)
+- [blockId](#blockid)
+
+[**Examples**](#examples)
+
+- [Build open block](#build-open-block)
+- [Build receive block](#build-receive-block)
+- [Build send block](#build-send-block)
+- [Build change block](#build-change-block)
+
+<br/>
+
+## Configuration
+
+```php
+require 'path/to/vendor/autoload.php';
+```
+
+### __construct()
+> initialize BananoBlock object
+
+<pre>
+Arguments:
+(hex_string) $owner_private_key
+</pre>
+
+```php
+$nanoblock = new MikeRow\Bandano\BananoBlock($owner_private_key);
+```
+
+<br/>
+
+## Usage
+
+### setPrev()
+> set previous block
+
+> ⚠️ Previous block informations are required to build all block types, except for the open type
+
+<pre>
+Arguments:
+(hex_string) $previous_block_id
+(array)      $previous_block (format at https://docs.nano.org/integration-guides/the-basics/#block-format)
+</pre>
+
+```php
+$bananoblock->setPrev($previous_block_id, $previous_block);
+```
+
+### autoPrev()
+> automatically set previous block using the last built
+
+> ℹ️ This setting is `false` by default
+
+<pre>
+Arguments:
+(bool) $auto
+</pre>
+
+```php
+$bananoblock->autoPrev($auto);
+```
+
+### setWork()
+> set block work
+
+> ℹ️ Work can also be added later by editing the returned block
+
+<pre>
+Arguments:
+(hex_string) $work
+</pre>
+
+```php
+$bananoblock->setWork($work);
+```
+
+### open()
+> build open block
+<pre>
+Arguments:
+(hex_string) $pairing_block_id
+(string)     $received_amount
+(string)     $representative
+</pre>
+<pre>
+Return:
+(array) built block
+</pre>
+
+```php
+$bananoblock->open($pairing_block_id, $received_amount, $representative);
+```
+
+### receive()
+> build receive block
+<pre>
+Arguments:
+(hex_string) $pairing_block_id
+(string)     $received_amount
+(string)     $representative   , default null: setPrev() one used
+</pre>
+<pre>
+Return:
+(array) built block
+</pre>
+
+```php
+$bananoblock->receive($pairing_block_id, $received_amount);
+```
+```php
+$bananoblock->receive($pairing_block_id, $received_amount, $representative);
+```
+
+### send()
+> build send block
+<pre>
+Arguments:
+(string) $destination
+(string) $sending_amount
+(string) $representative , default null: setPrev() one used
+</pre>
+<pre>
+Return:
+(array) built block
+</pre>
+
+```php
+$bananoblock->send($destination, $sending_amount);
+```
+```php
+$bananoblock->send($destination, $sending_amount, $representative);
+```
+
+### change()
+> build change block
+<pre>
+Arguments:
+(string) $representative
+</pre>
+<pre>
+Return:
+(array) built block
+</pre>
+
+```php
+$bananoblock->change($representative);
+```
+
+<br/>
+
+## Properties
+
+### block
+> last built block
+<pre>
+Return:
+(array) block
+</pre>
+```php
+$bananoblock->block
+```
+
+### blockId
+> last built block Id
+<pre>
+Return:
+(string) block Id
+</pre>
+```php
+$bananoblock->blockId
+```
+
+<br/>
+
+## Examples
+
+#### Build open block
+
+```php
+// Owner data
+$private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
+$public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
+$account     = 'ban_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc';
+
+// Block data
+$open_difficulty  = 'fffffe0000000000';
+$pairing_block_id = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890';
+$received_amount  = '1000000000000000000000000000000';
+$representative   = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
+
+// Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
+$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+
+// Generate work
+$work = $bananowork->work_generate([
+    'hash' => $public_key,
+    'difficulty' => $open_difficulty
+]);
+
+// Build block
+$bananoblock->setWork($work['work']);
+$bananoblock->open($pairing_block_id, $received_amount, $representative);
+```
+
+#### Build receive block
+
+```php
+// Owner data
+$private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
+$public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
+$account     = 'ban_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc';
+
+// Block data
+$receive_difficulty = 'fffffe0000000000';
+$pairing_block_id   = '30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890';
+$received_amount    = '1000000000000000000000000000000';
+$representative     = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
+
+// Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
+$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+
+// Get previous block data
+$account_info = $bananorpc->account_info(['account' => $account]);
+$block_info   = $bananorpc->block_info([
+    'json_block' => true,
+    'hash' => $account_info['frontier']
+]);
+
+// Generate work
+$work = $bananowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $receive_difficulty
+]);
+
+// Build block
+$bananoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$bananoblock->setWork($work['work']);
+$bananoblock->receive($pairing_block_id, $received_amount, $representative);
+```
+
+#### Build send block
+
+```php
+// Owner data
+$private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
+$public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
+$account     = 'ban_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc';
+
+// Block data
+$send_difficulty = 'fffffff800000000';
+$destination     = 'nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg';
+$sending_amount  = '1000000000000000000000000000000';
+$representative  = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
+
+// Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
+$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+
+// Get previous block data
+$account_info = $bananorpc->account_info(['account' => $account]);
+$block_info   = $bananorpc->block_info([
+    'json_block' => true,
+    'hash' => $account_info['frontier']
+]);
+
+// Generate work
+$work = $bananowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $send_difficulty
+]);
+
+// Build block
+$bananoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$bananoblock->setWork($work['work']);
+$bananoblock->send($destination, $sending_amount, $representative);
+```
+
+#### Build change block
+
+```php
+// Owner data
+$private_key = '84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7';
+$public_key  = 'DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE';
+$account     = 'ban_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc';
+
+// Block data
+$change_difficulty = 'fffffff800000000';
+$representative    = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
+
+// Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
+$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+
+// Get previous block data
+$account_info = $bananorpc->account_info(['account' => $account]);
+$block_info   = $bananorpc->block_info([
+    'json_block' => true,
+    'hash' => $account_info['frontier']
+]);
+
+// Generate work
+$work = $bananowork->work_generate([
+    'hash' => $account_info['frontier'],
+    'difficulty' => $change_difficulty
+]);
+
+// Build block
+$bananoblock->setPrev($account_info['frontier'], $block_info['contents']);
+$bananoblock->setWork($work['work']);
+$bananoblock->change($representative);
+```
