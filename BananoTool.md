@@ -65,7 +65,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::RAWS;
+BananoTool::RAWS;
 ```
 
 ### PREAMBLE
@@ -76,7 +76,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::PREAMBLE;
+BananoTool::PREAMBLE;
 ```
 
 ### EMPTY32
@@ -87,7 +87,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::EMPTY32;
+BananoTool::EMPTY32;
 ```
 
 ### HARDENED
@@ -98,7 +98,7 @@ Return:
 </pre>
 
 ```php
-NanoTool::HARDENED;
+BananoTool::HARDENED;
 ```
 
 ### den2raw()
