@@ -102,7 +102,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoipc->setNanoAuth($nano_api_key);
+$nanoipc->setNanoApiKey($nano_api_key);
 ```
 
 ### open()
