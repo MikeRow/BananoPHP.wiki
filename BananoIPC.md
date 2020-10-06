@@ -9,8 +9,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setNanoEncoding()](#setNanoEncoding)
-- [setNanoApiKey()](#setNanoApiKey)
+- [setBananoEncoding()](#setBananoEncoding)
+- [setBananoApiKey()](#setBananoApiKey)
 - [open()](#open)
 - [close()](#close)
 
@@ -88,7 +88,7 @@ Arguments:
 </pre>
 
 ```php
-$bananoipc->setNanoEncoding($banano_encoding);
+$bananoipc->setBananoEncoding($banano_encoding);
 ```
 
 ### setBananoApiKey()
@@ -102,7 +102,7 @@ Arguments:
 </pre>
 
 ```php
-$bananoipc->setNanoAuth($banano_api_key);
+$bananoipc->setBananoAuth($banano_api_key);
 ```
 
 ### open()
