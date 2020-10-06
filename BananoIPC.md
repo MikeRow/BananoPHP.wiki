@@ -102,7 +102,7 @@ Arguments:
 </pre>
 
 ```php
-$bananoipc->setBananoAuth($banano_api_key);
+$bananoipc->setBananoApiKey($banano_api_key);
 ```
 
 ### open()
