@@ -9,8 +9,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setBananoEncoding()](#setBananoEncoding)
-- [setBananoApiKey()](#setBananoApiKey)
+- [setBananoEncoding()](#setbananoencoding)
+- [setBananoApiKey()](#setbananoapikey)
 - [open()](#open)
 - [close()](#close)
 
