@@ -9,8 +9,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [setNanoApi()](#setnanoapi)
-- [setNanoApiKey()](#setnanoapikey)
+- [setBananoApi()](#setbananoapi)
+- [setBananoApiKey()](#setbananoapikey)
 
 [**Usage**](#usage)
 
@@ -60,7 +60,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setBananoApi($banano_api_version);
+$bananorpc->setBananoApi($banano_api_version);
 ```
 
 ### setBananoApiKey()
@@ -74,7 +74,7 @@ Arguments:
 </pre>
 
 ```php
-$nanorpc->setBananoApiKey($banano_api_key);
+$bananorpc->setBananoApiKey($banano_api_key);
 ```
 		
 <br/>
@@ -97,7 +97,7 @@ if ok    (array) response
 Using Banano API version `1`
 
 ```php
-$nanorpc->account_weight(['account' => $account]);
+$bananorpc->account_weight(['account' => $account]);
 ```
 
 Using Banano API version `2`
