@@ -49,7 +49,7 @@ Arguments:
 </pre>
 
 ```php
-$nanoblock = new MikeRow\Bandano\BananoBlock($owner_private_key);
+$bananoblock = new MikeRow\Bandano\BananoBlock($owner_private_key);
 ```
 
 <br/>
