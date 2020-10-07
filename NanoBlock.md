@@ -15,6 +15,9 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [setPrev()](#setPrev)
 - [autoPrev()](#autoPrev)
 - [setWork()](#setWork)
+
+<!-- -->
+
 - [open()](#open)
 - [receive()](#receive)
 - [send()](#send)
@@ -31,6 +34,8 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 - [Build receive block](#build-receive-block)
 - [Build send block](#build-send-block)
 - [Build change block](#build-change-block)
+
+---
 
 <br/>
 
