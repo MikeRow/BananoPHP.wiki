@@ -1,4 +1,4 @@
-# Main index
+# Index
 - [Getting started](home)
 ### Banano
 - [BananoBlock](bananoblock)
