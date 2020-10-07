@@ -36,11 +36,17 @@ Class for node-independent Banano functions
 - [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
 
-**Other**
+**Hashing**
 
 - [hashHexs()](#hashHexs)
+
+**Signing**
+
 - [sign()](#sign)
 - [validSign()](#validSign)
+
+**Work**
+
 - [mult2diff()](#mult2diff)
 - [diff2mult()](#diff2mult)
 - [work()](#work)
