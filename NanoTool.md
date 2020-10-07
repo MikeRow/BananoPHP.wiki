@@ -12,23 +12,44 @@ Class for node-independent Nano functions
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
+
+<!-- -->
+
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
+
+<!-- -->
+
 - [account2public()](#account2public)
 - [public2account()](#public2account)
 - [private2public()](#private2public)
+
+<!-- -->
+
 - [keys()](#keys)
 - [seed2keys()](#seed2keys)
 - [mnem2hex()](#mnem2hex)
 - [hex2mnem()](#hex2mnem)
 - [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
+
+<!-- -->
+
 - [hashHexs()](#hashHexs)
+
+<!-- -->
+
 - [sign()](#sign)
 - [validSign()](#validSign)
+
+<!-- -->
+
 - [mult2diff()](#mult2diff)
 - [diff2mult()](#diff2mult)
+
+<!-- -->
+
 - [work()](#work)
 - [validWork()](#validWork)
 
@@ -38,6 +59,8 @@ Class for node-independent Nano functions
 - [Nano/Natrium seed: hexadecimal to mnemonic](#nanonatrium-seed-hexadecimal-to-mnemonic)
 - [Nano/Natrium seed: mnemonic to hexadecimal](#nanonatrium-seed-mnemonic-to-hexadecimal)
 - [Ledger/Magnum: mnemonic seed to accounts](#ledgermagnum-mnemonic-seed-to-accounts)
+
+---
 
 <br/>
 
