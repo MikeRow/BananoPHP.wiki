@@ -15,7 +15,7 @@ Class for node-independent Banano functions
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
 
-**Denominations**
+**Denominations conversion**
 
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
@@ -45,7 +45,7 @@ Class for node-independent Banano functions
 - [sign()](#sign)
 - [validSign()](#validSign)
 
-**Work**
+**Difficulty co**
 
 - [mult2diff()](#mult2diff)
 - [diff2mult()](#diff2mult)
