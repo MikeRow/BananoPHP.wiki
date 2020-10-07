@@ -8,26 +8,24 @@ Class for node-independent Banano functions
 
 [**Usage**](#usage)
 
-**Constants**
-
 - [RAWS](#RAWS)
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
 
-**Denominations conversion**
+
 
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
 
-**Keys conversion**
+
 
 - [account2public()](#account2public)
 - [public2account()](#public2account)
 - [private2public()](#private2public)
 
-**Keys generation**
+
 
 - [keys()](#keys)
 - [seed2keys()](#seed2keys)
@@ -36,16 +34,16 @@ Class for node-independent Banano functions
 - [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
 
-**Hashing**
+
 
 - [hashHexs()](#hashHexs)
 
-**Signing**
+
 
 - [sign()](#sign)
 - [validSign()](#validSign)
 
-**Difficulty co**
+
 
 - [mult2diff()](#mult2diff)
 - [diff2mult()](#diff2mult)
@@ -59,7 +57,7 @@ Class for node-independent Banano functions
 - [Banano/Kalium seed: mnemonic to hexadecimal](#bananokalium-seed-mnemonic-to-hexadecimal)
 - [Ledger/Magnum: mnemonic seed to accounts](#ledgermagnum-mnemonic-seed-to-accounts)
 
-<br/>
+---
 
 ## Configuration
 
