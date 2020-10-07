@@ -20,6 +20,8 @@ Read detailed WebSocket documentation at https://docs.nano.org/integration-guide
 - [keepalive()](#keepalive)
 - [listen()](#listen)
 
+---
+
 <br/>
 
 ## Configuration
