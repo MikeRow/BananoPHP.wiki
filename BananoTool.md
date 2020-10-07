@@ -8,22 +8,36 @@ Class for node-independent Banano functions
 
 [**Usage**](#usage)
 
+**Constants**
+
 - [RAWS](#RAWS)
 - [PREAMBLE](#PREAMBLE)
 - [EMPTY32](#EMPTY32)
 - [HARDENED](#HARDENED)
+
+**Denominations**
+
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
+
+**Keys conversion**
+
 - [account2public()](#account2public)
 - [public2account()](#public2account)
 - [private2public()](#private2public)
+
+**Keys generation**
+
 - [keys()](#keys)
 - [seed2keys()](#seed2keys)
 - [mnem2hex()](#mnem2hex)
 - [hex2mnem()](#hex2mnem)
 - [mnem2mseed()](#mnem2mseed)
 - [mseed2keys()](#mseed2keys)
+
+**Other**
+
 - [hashHexs()](#hashHexs)
 - [sign()](#sign)
 - [validSign()](#validSign)
