@@ -20,6 +20,8 @@ Read detailed CLI documentation at https://github.com/appditto/pippin_nano_walle
 - [status](#status)
 - [error](#error)
 
+---
+
 <br/>
 
 ## Configuration
