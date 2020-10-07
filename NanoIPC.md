@@ -27,6 +27,8 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [error](#error)
 - [errorCode](#errorcode)
 
+---
+
 <br/>
 
 ## Configuration
