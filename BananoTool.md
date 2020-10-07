@@ -9,8 +9,8 @@ Class for node-independent Banano functions
 [**Usage**](#usage)
 
 - [RAWS](#RAWS)
-- [PREAMBLE_HEX](#PREAMBLEHEX)
-- [EMPTY32_HEX](#EMPTY32HEX)
+- [PREAMBLE_HEX](#PREAMBLE_HEX)
+- [EMPTY32_HEX](#EMPTY32_HEX)
 - [HARDENED](#HARDENED)
 
 <!-- -->
