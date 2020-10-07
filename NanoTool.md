@@ -9,8 +9,8 @@ Class for node-independent Nano functions
 [**Usage**](#usage)
 
 - [RAWS](#RAWS)
-- [PREAMBLE](#PREAMBLE)
-- [EMPTY32](#EMPTY32)
+- [PREAMBLE_HEX](#PREAMBLE_HEX)
+- [EMPTY32_HEX](#EMPTY32_HEX)
 - [HARDENED](#HARDENED)
 
 <!-- -->
@@ -93,26 +93,26 @@ Return:
 NanoTool::RAWS;
 ```
 
-### PREAMBLE
-> string representing 32 byte 0x06
+### PREAMBLE_HEX
+> hexadecimal string representing 32 byte 0x06
 <pre>
 Return:
 '0000000000000000000000000000000000000000000000000000000000000006'
 </pre>
 
 ```php
-NanoTool::PREAMBLE;
+NanoTool::PREAMBLE_HEX;
 ```
 
-### EMPTY32
-> string representing 32 byte 0x00
+### EMPTY32_HEX
+> hexadecimal string representing 32 byte 0x00
 <pre>
 Return:
 '0000000000000000000000000000000000000000000000000000000000000000'
 </pre>
 
 ```php
-NanoTool::EMPTY32;
+NanoTool::EMPTY32_HEX;
 ```
 
 ### HARDENED
