@@ -271,7 +271,7 @@ NanoTool::seed2keys($seed, $index, true);
 ```
 
 ### mnem2hex()
-> get 16/32 byte hexadecimal string from 12/24 mnemonic words
+> get 16/20/24/28/32 byte hexadecimal string from 12/15/18/21/24 mnemonic words
 
 > ℹ️ BIP39 derivation is used
 
@@ -289,7 +289,7 @@ NanoTool::mnem2hex($mnemonic);
 ```
 
 ### hex2mnem()
-> get 12/24 mnemonic words from 16/32 byte hexadecimal string
+> get 12/15/18/21/24 mnemonic words from 16/20/24/28/32 byte hexadecimal string
 
 > ℹ️ BIP39 derivation is used
 
