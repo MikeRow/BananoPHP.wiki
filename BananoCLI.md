@@ -20,6 +20,8 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 - [status](#status)
 - [error](#error)
 
+---
+
 <br/>
 
 ## Configuration
