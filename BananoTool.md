@@ -59,6 +59,8 @@ Class for node-independent Banano functions
 
 ---
 
+<br/>
+
 ## Configuration
 
 ```php
