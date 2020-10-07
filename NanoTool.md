@@ -488,10 +488,10 @@ NanoTool::validWork($hash, $difficulty, $work);
 // Hexadecimal seed
 $hex = '59B1E39BB400D59B9EFD1C263DE634448751D0CAB90665E6894EB391CE158853';
 
-// Get first private_key, public_key, account
+// Get first private key, public key, account
 $account0 = NanoTool::seed2keys($hex, 0, true);
 
-// Get second private_key, public_key, account
+// Get second private key, public key, account
 $account1 = NanoTool::seed2keys($hex, 1, true); 
 ```
 
@@ -574,9 +574,9 @@ $mnem = [
 // Get master seed using a blank passhprase
 $mseed = NanoTool::mnem2mseed($mnem, '');
 
-// Get first private_key, public_key, account
+// Get first private key, public key, account
 $account0 = NanoTool::mseed2keys($mseed, 0, true);
 
-// Get second private_key, public_key, account
+// Get second private key, public key, account
 $account1 = NanoTool::mseed2keys($mseed, 1, true);
 ```
