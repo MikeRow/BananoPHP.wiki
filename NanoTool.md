@@ -47,9 +47,6 @@ Class for node-independent Nano functions
 
 - [mult2diff()](#mult2diff)
 - [diff2mult()](#diff2mult)
-
-<!-- -->
-
 - [work()](#work)
 - [validWork()](#validWork)
 
