@@ -26,6 +26,8 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 - [error](#error)
 - [errorCode](#errorcode)
 
+---
+
 <br/>
 
 ## Configuration
