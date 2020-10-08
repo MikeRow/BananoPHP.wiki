@@ -232,9 +232,9 @@ BananoTool::private2public($private_key);
 > get burning account from string
 <pre>
 Arguments:
-(string) $string                   (only lowercase alphanumeric allowed, except 0|2|l|v)
-(char)   $leading_char , default 1 (only 1|3 allowed)
-(char)   $filling_char , default 1 (only lowercase alphanumeric allowed, except 0|2|l|v)
+(string) $string                     (max lenght 51, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
+(string) $leading_char , default '1' (max lenght 1, only '1'|'3' allowed)
+(string) $filling_char , default '1' (max lenght 1, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
 </pre>
 <pre>
 Return:
@@ -244,9 +244,11 @@ Return:
 ```php
 BananoTool::string2burn($string);
 ```
+Custom leading character
 ```php
 BananoTool::string2burn($string, '3');
 ```
+Custom leading characted and filling character
 ```php
 BananoTool::string2burn($string, '3', '9');
 ```
