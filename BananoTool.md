@@ -230,6 +230,9 @@ BananoTool::private2public($private_key);
 
 ### string2burn()
 > get burning account from string
+
+> ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
+
 <pre>
 Arguments:
 (string) $string                     (max lenght 51, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
