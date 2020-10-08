@@ -18,6 +18,7 @@ Class for node-independent Banano functions
 - [den2raw()](#den2raw)
 - [raw2den()](#raw2den)
 - [den2den()](#den2den)
+- [string2burn()](#string2burn)
 
 <!-- -->
 
@@ -225,6 +226,29 @@ Return:
 
 ```php
 BananoTool::private2public($private_key);
+```
+
+### string2burn()
+> get burning account from string
+<pre>
+Arguments:
+(string) $string                   (only lowercase alphanumeric allowed, except 0|2|l|v)
+(char)   $leading_char , default 1 (only 1|3 allowed)
+(char)   $filling_char , default 1 (only lowercase alphanumeric allowed, except 0|2|l|v)
+</pre>
+<pre>
+Return:
+(string) burning account
+</pre>
+
+```php
+BananoTool::string2burn($string);
+```
+```php
+BananoTool::string2burn($string, '3');
+```
+```php
+BananoTool::string2burn($string, '3', '9');
 ```
 
 ### keys()
