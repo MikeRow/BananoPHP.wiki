@@ -24,6 +24,7 @@ Class for node-independent Nano functions
 - [account2public()](#account2public)
 - [public2account()](#public2account)
 - [private2public()](#private2public)
+- [string2burn()](#string2burn)
 
 <!-- -->
 
@@ -230,6 +231,31 @@ Return:
 
 ```php
 NanoTool::private2public($private_key);
+```
+
+### string2burn()
+> get burning account from string
+<pre>
+Arguments:
+(string) $string                     (max lenght 51, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
+(string) $leading_char , default '1' (max lenght 1, only '1'|'3' allowed)
+(string) $filling_char , default '1' (max lenght 1, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
+</pre>
+<pre>
+Return:
+(string) burning account
+</pre>
+
+```php
+NanoTool::string2burn($string);
+```
+Custom leading character
+```php
+NanoTool::string2burn($string, '3');
+```
+Custom leading characted and filling character
+```php
+NanoTool::string2burn($string, '3', '9');
 ```
 
 ### keys()
