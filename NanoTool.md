@@ -252,11 +252,7 @@ Return:
 ```php
 NanoTool::string2burn($string);
 ```
-Custom leading character
-```php
-NanoTool::string2burn($string, '3');
-```
-Custom leading characted and filling character
+Specifying leading character and filling character
 ```php
 NanoTool::string2burn($string, '3', '9');
 ```
