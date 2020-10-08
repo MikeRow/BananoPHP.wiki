@@ -40,7 +40,7 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoRPC object
 <pre>
 Arguments:
-(string) $protocol , 'http'|'https' default 'http'
+(string) $protocol , default 'http' ('http'/'https')
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7076
 (string) $url      , default null
@@ -58,7 +58,7 @@ $bananorpc = new MikeRow\Bandano\BananoRPC($protocol, $hostname, $port, $url, $o
 
 <pre>
 Arguments:
-(int) $banano_api_version , 1|2
+(int) $banano_api_version , 1/2
 </pre>
 
 ```php
