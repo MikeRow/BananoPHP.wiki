@@ -42,7 +42,7 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(string) $transport_type , 'unix'|'tcp'
+(string) $transport_type , 'unix'/'tcp'
 (array)  $parameters     , default null
 (array)  $options        , default null
 </pre>
@@ -86,7 +86,7 @@ $bananoipc = new MikeRow\Bandano\BananoIPC($transport_type, $parameters, $option
 
 <pre>
 Arguments:
-(int) $banano_encoding, 1|2|3|4
+(int) $banano_encoding, 1/2/3/4
 </pre>
 
 ```php
