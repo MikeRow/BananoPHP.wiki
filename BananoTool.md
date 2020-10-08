@@ -247,11 +247,7 @@ Return:
 ```php
 BananoTool::string2burn($string);
 ```
-Custom leading character
-```php
-BananoTool::string2burn($string, '3');
-```
-Custom leading characted and filling character
+Specifying leading character and filling character
 ```php
 BananoTool::string2burn($string, '3', '9');
 ```
