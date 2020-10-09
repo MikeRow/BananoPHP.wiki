@@ -40,11 +40,11 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoRPC object
 <pre>
 Arguments:
-(string) $protocol , default 'http' ('http'/'https')
+(string) $protocol , default 'http' , 'http'/'https' 
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7076
 (string) $url      , default null
-(array)  $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
+(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
@@ -169,7 +169,7 @@ $bananorpc->status
 ```
 
 ### error
-> last node / cURL error
+> last node/cURL error
 <pre>
 Return:
 (string) error
