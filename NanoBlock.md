@@ -69,7 +69,7 @@ $nanoblock = new MikeRow\Bandano\NanoBlock($owner_private_key);
 <pre>
 Arguments:
 (hex_string) $previous_block_id
-(array)      $previous_block (format at https://docs.nano.org/integration-guides/the-basics/#block-format)
+(array)      $previous_block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -127,7 +127,7 @@ $nanoblock->open($pairing_block_id, $received_amount, $representative);
 Arguments:
 (hex_string) $pairing_block_id
 (string)     $received_amount
-(string)     $representative   , default null: setPrev() one used
+(string)     $representative   , default setPrev()
 </pre>
 <pre>
 Return:
@@ -147,7 +147,7 @@ $nanoblock->receive($pairing_block_id, $received_amount, $representative);
 Arguments:
 (string) $destination
 (string) $sending_amount
-(string) $representative , default null: setPrev() one used
+(string) $representative , default setPrev()
 </pre>
 <pre>
 Return:
