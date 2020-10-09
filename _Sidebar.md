@@ -16,5 +16,3 @@
 - [NanoRPCExt](nanorpcext)
 - [NanoTool](nanotool)
 - [NanoWS](nanows)
-### Others
-- [PippinCLI](pippincli)
