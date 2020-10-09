@@ -1,6 +1,8 @@
 # Index
 - [Getting started](home)
-### Banano
+
+<!-- -->
+
 - [BananoBlock](bananoblock)
 - [BananoCLI](bananocli)
 - [BananoIPC](bananoipc)
@@ -8,7 +10,9 @@
 - [BananoRPCExt](bananorpcext)
 - [BananoTool](bananotool)
 - [BananoWS](bananows)
-### Nano
+
+<!-- -->
+
 - [NanoBlock](nanoblock)
 - [NanoCLI](nanocli)
 - [NanoIPC](nanoipc)
