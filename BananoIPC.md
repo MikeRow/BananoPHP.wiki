@@ -56,8 +56,8 @@ $parameters
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 <pre>
@@ -71,8 +71,8 @@ $parameters
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 ```php
