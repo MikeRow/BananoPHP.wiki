@@ -1,7 +1,7 @@
 # Index
 - [Getting started](home)
 
-<!-- -->
+#### Banano
 
 - [BananoBlock](bananoblock)
 - [BananoCLI](bananocli)
@@ -11,7 +11,7 @@
 - [BananoTool](bananotool)
 - [BananoWS](bananows)
 
-<!-- -->
+#### Nano
 
 - [NanoBlock](nanoblock)
 - [NanoCLI](nanocli)
