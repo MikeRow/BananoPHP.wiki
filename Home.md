@@ -18,13 +18,3 @@ composer require mikerow/bandano
 <pre>
 composer update
 </pre>
-
-<br/>
-
-## Remove
-
-**Run**
-
-<pre>
-composer remove mikerow/bandano
-</pre>
