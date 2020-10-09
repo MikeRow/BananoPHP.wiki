@@ -40,11 +40,11 @@ require 'path/to/vendor/autoload.php';
 > initialize NanoRPC object
 <pre>
 Arguments:
-(string) $protocol , 'http'|'https' default 'http'
+(string) $protocol , default 'http' , 'http'/'https'
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7076
 (string) $url      , default null
-(array)  $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
+(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
@@ -58,7 +58,7 @@ $nanorpc = new MikeRow\Bandano\NanoRPC($protocol, $hostname, $port, $url, $optio
 
 <pre>
 Arguments:
-(int) $nano_api_version , 1|2
+(int) $nano_api_version , 1/2
 </pre>
 
 ```php
@@ -169,7 +169,7 @@ $nanorpc->status
 ```
 
 ### error
-> last node / cURL error
+> last node/cURL error
 <pre>
 Return:
 (string) error
