@@ -240,9 +240,9 @@ NanoTool::private2public($private_key);
 
 <pre>
 Arguments:
-(string) $string                     (max lenght 51, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
-(string) $leading_char , default '1' (max lenght 1, only '1'|'3' allowed)
-(string) $filling_char , default '1' (max lenght 1, only lowercase alphanumeric allowed, except '0'|'2'|'l'|'v')
+(string) $string                     , all except '0'/'2'/'l'/'v'
+(string) $leading_char , default '1' , '1'/'3'
+(string) $filling_char , default '1' , all except '0'/'2'/'l'/'v'
 </pre>
 <pre>
 Return:
@@ -258,7 +258,7 @@ NanoTool::string2burn($string, '3', '9');
 ```
 
 ### keys()
-> get private key, public key, account / get seed (private key)
+> get private key, public key, account
 
 > ℹ️ Blake2b derivation is used (Nano default)
 
