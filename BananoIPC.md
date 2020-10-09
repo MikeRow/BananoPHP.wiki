@@ -204,7 +204,7 @@ $bananoipc->responseTime
 ```
 
 ### error
-> last node / socket error
+> last node/socket error
 <pre>
 Return:
 (string) error
