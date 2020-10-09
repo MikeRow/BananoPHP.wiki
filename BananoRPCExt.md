@@ -42,11 +42,11 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoRPCExt object
 <pre>
 Arguments:
-(string) $protocol , 'http'|'https' default 'http'
+(string) $protocol , default 'http' , 'http'/'https'
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7076
 (string) $url      , default null
-(array)  $options  , default null (format at https://www.php.net/manual/en/function.curl-setopt.php)
+(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
@@ -67,7 +67,7 @@ Arguments:
 [
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
-    'sort'        => (string)     $sort        , 'desc'|'asc'|'list' default 'list'
+    'sort'        => (string)     $sort        , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
@@ -97,7 +97,7 @@ Arguments:
     'wallet'      => (hex_string) $wallet
     'destination' => (string)     $destination
     'amount'      => (string)     $sending_amount
-    'sort'        => (string)     $sort           , 'desc'|'asc'|'list' default 'list'
+    'sort'        => (string)     $sort           , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
@@ -125,7 +125,7 @@ $bananorpcext->wallet_send(['wallet' => $wallet, 'destination' => $destination, 
 Arguments:
 [
     'wallet' => (hex_string) $wallet
-    'sort'   => (string)     $sort   , 'desc'|'asc'|'list' default 'list'
+    'sort'   => (string)     $sort   , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
