@@ -34,7 +34,7 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoWS object
 <pre>
 Arguments:
-(string) $protocol , 'ws'|'wss' default 'ws'
+(string) $protocol , default 'ws' , 'ws'/'wss'
 (string) $hostname , default 'localhost'
 (int)    $port     , default 7078
 (string) $url      , default null
@@ -45,7 +45,7 @@ $options
 [
     (float) $timeout       , default 5
     (int)   $fragment_size , default 4096
-    (array) $context       , default null (format at https://www.php.net/manual/en/context.php)
+    (array) $context       , default null , format at https://www.php.net/manual/en/context.php
     (array) $headers       , default null
 ]
 </pre>
