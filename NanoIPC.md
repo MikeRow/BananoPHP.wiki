@@ -42,7 +42,7 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(string) $transport_type , 'unix'|'tcp'
+(string) $transport_type , 'unix'/'tcp'
 (array)  $parameters     , default null
 (array)  $options        , default null
 </pre>
@@ -56,8 +56,8 @@ $parameters
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 <pre>
@@ -71,8 +71,8 @@ $parameters
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT (format at https://www.php.net/manual/en/function.stream-socket-client.php)
-    'context' => (array) $context , default null (format at https://www.php.net/manual/en/context.php)
+    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 ```php
@@ -86,7 +86,7 @@ $nanoipc = new MikeRow\Bandano\NanoIPC($transport_type, $parameters, $options);
 
 <pre>
 Arguments:
-(int) $nano_encoding, 1|2|3|4
+(int) $nano_encoding, 1/2/3/4
 </pre>
 
 ```php
@@ -204,7 +204,7 @@ $nanoipc->responseTime
 ```
 
 ### error
-> last node / socket error
+> last node/socket error
 <pre>
 Return:
 (string) error
