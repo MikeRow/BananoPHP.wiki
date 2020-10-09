@@ -6,7 +6,7 @@
 
 **Run**
 <pre>
-composer require mikerow/bandano
+composer require mikerow/bananophp
 </pre>
 
 <br/>
