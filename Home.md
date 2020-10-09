@@ -21,7 +21,7 @@ composer update
 
 <br/>
 
-## Update
+## Remove
 
 **Run**
 
