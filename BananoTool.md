@@ -231,9 +231,9 @@ BananoTool::private2public($private_key);
 
 <pre>
 Arguments:
-(string) $string                          , z-base-32 symbols, [1-51]
-(string) $leading_character , default '1' , '1'/'3'          , [1]
-(string) $filling_character , default '1' , z-base-32 symbols, [1]
+(string) $string                          , z-base-32 symbols [1-51]
+(string) $leading_character , default '1' , '1'/'3'
+(string) $filling_character , default '1' , z-base-32 symbols [1]
 </pre>
 <pre>
 Return:
