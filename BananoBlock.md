@@ -2,8 +2,6 @@ Class for building Banano blocks
 
 Read detailed blocks documentation at https://docs.nano.org/integration-guides/the-basics/#blocks-specifications
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -37,8 +35,6 @@ Read detailed blocks documentation at https://docs.nano.org/integration-guides/t
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -57,7 +53,7 @@ Arguments:
 $bananoblock = new MikeRow\BananoPHP\BananoBlock($owner_private_key);
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -176,7 +172,7 @@ Return:
 $bananoblock->change($representative);
 ```
 
-<br/>
+---
 
 ## Properties
 
@@ -200,7 +196,7 @@ Return:
 $bananoblock->blockId
 ```
 
-<br/>
+---
 
 ## Examples
 
