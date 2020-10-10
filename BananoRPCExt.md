@@ -50,7 +50,7 @@ Arguments:
 </pre>
 
 ```php
-$bananorpcext = new MikeRow\Bandano\BananoRPCExt($protocol, $hostname, $port, $url, $options);
+$bananorpcext = new MikeRow\BananoPHP\BananoRPCExt($protocol, $hostname, $port, $url, $options);
 ```
 
 <br/>
@@ -58,7 +58,7 @@ $bananorpcext = new MikeRow\Bandano\BananoRPCExt($protocol, $hostname, $port, $u
 ## Usage
 
 ### __call()
-> https://github.com/MikeRow/Bandano/wiki/NanoRPC#__call
+> https://github.com/MikeRow/BananoPHP/wiki/NanoRPC#__call
 
 ### wallet_sweep()
 > send all funds from wallet to destination
@@ -149,13 +149,13 @@ $bananorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ## Properties
 
 ### response
-> https://github.com/MikeRow/Bandano/wiki/BananoRPC#response
+> https://github.com/MikeRow/BananoPHP/wiki/BananoRPC#response
 
 ### responseRaw
-> https://github.com/MikeRow/Bandano/wiki/BananoRPC#responseraw
+> https://github.com/MikeRow/BananoPHP/wiki/BananoRPC#responseraw
 
 ### status
-> https://github.com/MikeRow/Bandano/wiki/BananoRPC#status
+> https://github.com/MikeRow/BananoPHP/wiki/BananoRPC#status
 
 ### error
-> https://github.com/MikeRow/Bandano/wiki/BananoRPC#error
+> https://github.com/MikeRow/BananoPHP/wiki/BananoRPC#error
