@@ -76,7 +76,7 @@ $options
 ]
 </pre>
 ```php
-$bananoipc = new MikeRow\Bandano\BananoIPC($transport_type, $parameters, $options);
+$bananoipc = new MikeRow\BananoPHP\BananoIPC($transport_type, $parameters, $options);
 ```
 
 ### setBananoEncoding()
