@@ -38,7 +38,7 @@ Arguments:
 </pre>
 
 ```php
-$bananocli = new MikeRow\Bandano\BananoCLI($path_to_app);
+$bananocli = new MikeRow\BananoPHP\BananoCLI($path_to_app);
 ```
 
 <br/>
