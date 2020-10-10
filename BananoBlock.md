@@ -54,7 +54,7 @@ Arguments:
 </pre>
 
 ```php
-$bananoblock = new MikeRow\Bandano\BananoBlock($owner_private_key);
+$bananoblock = new MikeRow\BananoPHP\BananoBlock($owner_private_key);
 ```
 
 <br/>
@@ -219,9 +219,9 @@ $received_amount  = '1000000000000000000000000000000';
 $representative   = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
-$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
-$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
-$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+$bananorpc   = new MikeRow\BananoPHP\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\BananoPHP\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\BananoPHP\BananoBlock($private_key);
 
 // Generate work
 $work = $bananowork->work_generate([
@@ -249,9 +249,9 @@ $received_amount    = '1000000000000000000000000000000';
 $representative     = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
-$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
-$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
-$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+$bananorpc   = new MikeRow\BananoPHP\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\BananoPHP\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\BananoPHP\BananoBlock($private_key);
 
 // Get previous block data
 $account_info = $bananorpc->account_info(['account' => $account]);
@@ -287,9 +287,9 @@ $sending_amount  = '1000000000000000000000000000000';
 $representative  = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
-$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
-$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
-$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+$bananorpc   = new MikeRow\BananoPHP\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\BananoPHP\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\BananoPHP\BananoBlock($private_key);
 
 // Get previous block data
 $account_info = $bananorpc->account_info(['account' => $account]);
@@ -323,9 +323,9 @@ $change_difficulty = 'fffffff800000000';
 $representative    = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
 // Initialize BananoRPC (RPC, nano-work-server) and BananoBlock
-$bananorpc   = new MikeRow\Bandano\BananoRPC('localhost', '7076');
-$bananowork  = new MikeRow\Bandano\BananoRPC('localhost', '7080');
-$bananoblock = new MikeRow\Bandano\BananoBlock($private_key);
+$bananorpc   = new MikeRow\BananoPHP\BananoRPC('localhost', '7076');
+$bananowork  = new MikeRow\BananoPHP\BananoRPC('localhost', '7080');
+$bananoblock = new MikeRow\BananoPHP\BananoBlock($private_key);
 
 // Get previous block data
 $account_info = $bananorpc->account_info(['account' => $account]);
