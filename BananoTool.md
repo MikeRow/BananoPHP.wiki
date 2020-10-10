@@ -68,7 +68,7 @@ Class for node-independent Banano functions
 require 'path/to/vendor/autoload.php';
 ```
 ```php
-use MikeRow\Bandano\BananoTool;
+use MikeRow\BananoPHP\BananoTool;
 ```
 
 <br/>
