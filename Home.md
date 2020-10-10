@@ -9,7 +9,7 @@
 composer require mikerow/bananophp
 </pre>
 
-<br/>
+---
 
 ## Update
 
