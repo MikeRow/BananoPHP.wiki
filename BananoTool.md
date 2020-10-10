@@ -1,7 +1,5 @@
 Class for node-independent Banano functions
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -60,8 +58,6 @@ Class for node-independent Banano functions
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -71,7 +67,7 @@ require 'path/to/vendor/autoload.php';
 use MikeRow\BananoPHP\BananoTool;
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -518,7 +514,7 @@ if ok    (bool) true
 BananoTool::validWork($hash, $difficulty, $work);
 ```
 
-<br/>
+---
 
 ## Examples
 
