@@ -236,8 +236,8 @@ BananoTool::private2public($private_key);
 <pre>
 Arguments:
 (string) $string                          , format at https://en.wikipedia.org/wiki/Base32#z-base-32
-(string) $leading_character , default '1' , '1'/'3'
-(string) $filling_character , default '1' , format at https://en.wikipedia.org/wiki/Base32#z-base-32
+(char)   $leading_character , default '1' , '1'/'3'
+(char)   $filling_character , default '1' , format at https://en.wikipedia.org/wiki/Base32#z-base-32
 </pre>
 <pre>
 Return:
