@@ -48,7 +48,7 @@ Arguments:
 </pre>
 
 ```php
-$bananorpc = new MikeRow\Bandano\BananoRPC($protocol, $hostname, $port, $url, $options);
+$bananorpc = new MikeRow\BananoPHP\BananoRPC($protocol, $hostname, $port, $url, $options);
 ```
 
 ### setBananoApi()
