@@ -2,8 +2,6 @@ Class for interfacing to Banano node CLI
 
 Read detailed CLI documentation at https://docs.nano.org/commands/command-line-interface/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -22,8 +20,6 @@ Read detailed CLI documentation at https://docs.nano.org/commands/command-line-i
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -41,7 +37,7 @@ Arguments:
 $bananocli = new MikeRow\BananoPHP\BananoCLI($path_to_app);
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -61,7 +57,7 @@ if ok    (array) response
 $bananocli->account_key(['account' => $account]);
 ```
 
-<br/>
+---
 
 ## Properties
 
