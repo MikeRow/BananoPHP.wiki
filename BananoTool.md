@@ -231,9 +231,9 @@ BananoTool::private2public($private_key);
 
 <pre>
 Arguments:
-(string) $string                          , all except '0'/'2'/'l'/'v'
-(string) $leading_character , default '1' , '1'/'3'
-(string) $filling_character , default '1' , all except '0'/'2'/'l'/'v'
+(string) $string
+(string) $leading_character , default '1'
+(string) $filling_character , default '1'
 </pre>
 <pre>
 Return:
