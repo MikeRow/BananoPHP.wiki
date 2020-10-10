@@ -2,8 +2,6 @@ Class for interfacing to Banano node IPC
 
 Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-integration/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
@@ -11,11 +9,11 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [__construct()](#__construct)
 - [setBananoEncoding()](#setbananoencoding)
 - [setBananoApiKey()](#setbananoapikey)
-- [open()](#open)
-- [close()](#close)
 
 [**Usage**](#usage)
 
+- [open()](#open)
+- [close()](#close)
 - [__call()](#__call)
 
 [**Properties**](#properties)
@@ -28,8 +26,6 @@ Read detailed IPC documentation at https://docs.nano.org/integration-guides/ipc-
 - [errorCode](#errorcode)
 
 ---
-
-<br/>
 
 ## Configuration
 
@@ -107,6 +103,10 @@ Arguments:
 $bananoipc->setBananoApiKey($banano_api_key);
 ```
 
+---
+	
+## Usage
+
 ### open()
 > open transport connection
 <pre>
@@ -123,10 +123,6 @@ $bananoipc->open();
 ```php
 $bananoipc->close();
 ```
-
-<br/>
-	
-## Usage
 
 ### __call()
 > method as action: [actions list](https://docs.nano.org/commands/rpc-protocol/)
@@ -153,7 +149,7 @@ Using Banano encoding `1` `2`
 $bananoipc->account_weight(['account' => $account]);
 ```
 
-<br/>
+---
 
 ## Properties
 
