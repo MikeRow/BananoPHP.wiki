@@ -231,9 +231,9 @@ BananoTool::private2public($private_key);
 
 <pre>
 Arguments:
-(string) $string                          , z-base-32 symbols [1-51]
-(string) $leading_character , default '1' , '1'/'3'
-(string) $filling_character , default '1' , z-base-32 symbols [1]
+(z-base-32_string) $string                          , lenght: 1-51
+(string)           $leading_character , default '1' , '1'/'3'
+(z-base-32_string) $filling_character , default '1' , lenght: 1
 </pre>
 <pre>
 Return:
@@ -245,7 +245,7 @@ BananoTool::string2burn($string);
 ```
 Specifying leading character and filling character
 ```php
-BananoTool::string2burn($string, '3', '9');
+BananoTool::string2burn($string, $leading_character, $filling_character);
 ```
 
 ### keys()
