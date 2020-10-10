@@ -2,18 +2,16 @@ Class for interfacing to Banano node WebSocket
 
 Read detailed WebSocket documentation at https://docs.nano.org/integration-guides/websockets/
 
-<br/>
-
 ## Index
 
 [**Configuration**](#configuration)
 
 - [__construct()](#__construct)
-- [open()](#open)
-- [close()](#close)
 
 [**Usage**](#usage)
 
+- [open()](#open)
+- [close()](#close)
 - [subscribe()](#subscribe)
 - [update()](#update)
 - [unsubscribe()](#unsubscribe)
@@ -21,8 +19,6 @@ Read detailed WebSocket documentation at https://docs.nano.org/integration-guide
 - [listen()](#listen)
 
 ---
-
-<br/>
 
 ## Configuration
 
@@ -52,6 +48,10 @@ $options
 ```php
 $bananows = new MikeRow\BananoPHP\BananoWS($protocol, $hostname, $port, $url, $options);
 ```
+		
+---
+	
+## Usage
 
 ### open()
 > open WebSocket connection
@@ -69,10 +69,6 @@ $bananows->open($timeout, $fragment_size, $context, $headers);
 ```php
 $bananows->close();
 ```
-		
-<br/>
-	
-## Usage
 
 ### subscribe()
 > subscribe to topic
