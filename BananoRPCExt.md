@@ -2,11 +2,7 @@ Additional functions for BananoRPC
 
 Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
-<br/>
-
 > ⚠️ BananoRPCExt works only with Banano API version `1`
-
-<br/>
 
 ## Index
 
@@ -30,8 +26,6 @@ Read detailed RPC documentation at https://docs.nano.org/commands/rpc-protocol/
 
 ---
 
-<br/>
-
 ## Configuration
 
 ```php
@@ -53,7 +47,7 @@ Arguments:
 $bananorpcext = new MikeRow\BananoPHP\BananoRPCExt($protocol, $hostname, $port, $url, $options);
 ```
 
-<br/>
+---
 
 ## Usage
 
@@ -144,7 +138,7 @@ Return:
 $bananorpcext->wallet_weight(['wallet' => $wallet, 'sort' => $sort]);
 ```
 
-<br/>
+---
 
 ## Properties
 
