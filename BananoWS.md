@@ -50,7 +50,7 @@ $options
 ]
 </pre>
 ```php
-$bananows = new MikeRow\Bandano\BananoWS($protocol, $hostname, $port, $url, $options);
+$bananows = new MikeRow\BananoPHP\BananoWS($protocol, $hostname, $port, $url, $options);
 ```
 
 ### open()
