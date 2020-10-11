@@ -122,7 +122,7 @@ BananoTool::HARDENED;
 > convert denominated amount to raw amount
 <pre>
 Arguments:
-(float/string) amount       , required , integer/float
+(float/string) amount       , required
       (string) denomination , required
 </pre>
 <pre>
@@ -138,7 +138,7 @@ BananoTool::den2raw('5000', 'BANANO');
 > convert raw amount to denominated amount
 <pre>
 Arguments:
-(string) amount       , required , integer
+(string) amount       , required
 (string) denomination , required
 </pre>
 <pre>
@@ -154,7 +154,7 @@ BananoTool::raw2den('5000000000000000000', 'banoshi');
 > convert denominated amount from source to target
 <pre>
 Arguments:
-(float/string) amount              , required , integer/float
+(float/string) amount              , required
       (string) denomination source , required
       (string) denomination target , required
 </pre>
