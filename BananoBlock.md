@@ -105,8 +105,8 @@ $bananoblock->setWork('3d91e2a1126643bd');
 <pre>
 Arguments:
 (hex_string) pairing block Id
-(string)     receiving raw amount
-(string)     representative
+(int_string) receiving raw amount
+(acc_string) representative
 </pre>
 <pre>
 Return:
@@ -122,8 +122,8 @@ $bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59
 <pre>
 Arguments:
 (hex_string) pairing block id
-(string)     receiving raw amount
-(string)     representative , default setPrev() one
+(int_string) receiving raw amount
+(acc_string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -141,9 +141,9 @@ $bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1
 > build send block
 <pre>
 Arguments:
-(string) destination
-(string) sending raw amount
-(string) representative , default setPrev() one
+(acc_string) destination
+(int_string) sending raw amount
+(acc_string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -161,7 +161,7 @@ $bananoblock->send('ban_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c
 > build change block
 <pre>
 Arguments:
-(string) representative
+(acc_string) representative
 </pre>
 <pre>
 Return:
@@ -190,7 +190,7 @@ $bananoblock->block
 > last built block Id
 <pre>
 Return:
-(string) block Id
+(hex_string) block Id
 </pre>
 ```php
 $bananoblock->blockId
