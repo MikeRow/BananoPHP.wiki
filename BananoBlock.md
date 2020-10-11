@@ -105,7 +105,7 @@ $bananoblock->setWork('3d91e2a1126643bd');
 <pre>
 Arguments:
 (hex_string) pairing block Id
-(string)     received raw amount
+(string)     receiving raw amount
 (string)     representative
 </pre>
 <pre>
@@ -122,7 +122,7 @@ $bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59
 <pre>
 Arguments:
 (hex_string) pairing block id
-(string)     received raw amount
+(string)     receiving raw amount
 (string)     representative , default setPrev() one
 </pre>
 <pre>
