@@ -278,7 +278,7 @@ $account     = 'ban_3qn6aarraixinhuhdxfck5r46gpdrbu8xibr68cftj9114ks5cfgm78igtsc
 
 // Block data
 $send_difficulty = 'fffffff800000000';
-$destination     = 'nano_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg';
+$destination     = 'ban_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg';
 $sending_amount  = '1000000000000000000000000000000';
 $representative  = 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw';
 
