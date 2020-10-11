@@ -56,6 +56,9 @@ options:
     'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
+```php
+$bananoipc = new MikeRow\BananoPHP\BananoIPC('unix', $parameters, $options);
+```
 If set transport type `'tcp'`
 <pre>
 parameters:
@@ -72,7 +75,7 @@ options:
 ]
 </pre>
 ```php
-$bananoipc = new MikeRow\BananoPHP\BananoIPC('unix', $parameters, $options);
+$bananoipc = new MikeRow\BananoPHP\BananoIPC('tcp', $parameters, $options);
 ```
 
 ### setBananoEncoding()
