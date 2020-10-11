@@ -65,7 +65,7 @@ $bananoblock = new MikeRow\BananoPHP\BananoBlock('84F476FDD2A39EEBAD8EA472AF8460
 <pre>
 Arguments:
 (hex_string) previous block Id
-(array)      previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+     (array) previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
