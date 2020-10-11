@@ -42,29 +42,29 @@ Arguments:
 (array)  parameters     , default null
 (array)  options        , default null
 </pre>
-If using transport type `'unix'`
+If set transport type `'unix'`
 <pre>
-$parameters
+parameters:
 [
     (string) path to socket , default '/tmp/banano'
 ]
 
-$options
+options:
 [
     'timeout' => (float) timeout , default 15
     'flags'   =>   (int) flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
     'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
-If using transport type `'tcp'`
+If set transport type `'tcp'`
 <pre>
-$parameters
+parameters:
 [
     (string) hostname , default 'localhost'
     (int)    port     , default 7077
 ]
 
-$options
+options:
 [
     'timeout' => (float) timeout , default 15
     'flags'   =>   (int) flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
