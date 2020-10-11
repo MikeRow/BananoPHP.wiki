@@ -49,10 +49,11 @@ $parameters
 [
     (string) $path_to_socket , default '/tmp/banano'
 ]
+
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'flags'   =>   (int) $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
     'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
@@ -64,15 +65,16 @@ $parameters
     (string) $hostname , default 'localhost'
     (int)    $port     , default 7077
 ]
+
 $options
 [
     'timeout' => (float) $timeout , default 15
-    'flags'   => (int)   $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
+    'flags'   =>   (int) $flags   , default STREAM_CLIENT_CONNECT , format at https://www.php.net/manual/en/function.stream-socket-client.php
     'context' => (array) $context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
 ```php
-$bananoipc = new MikeRow\BananoPHP\BananoIPC($transport_type, $parameters, $options);
+$bananoipc = new MikeRow\BananoPHP\BananoIPC('unix', $parameters, $options);
 ```
 
 ### setBananoEncoding()
@@ -82,11 +84,11 @@ $bananoipc = new MikeRow\BananoPHP\BananoIPC($transport_type, $parameters, $opti
 
 <pre>
 Arguments:
-(int) $banano_encoding, 1/2/3/4
+(int) Banano encoding, 1/2/3/4
 </pre>
 
 ```php
-$bananoipc->setBananoEncoding($banano_encoding);
+$bananoipc->setBananoEncoding(3);
 ```
 
 ### setBananoApiKey()
@@ -96,11 +98,11 @@ $bananoipc->setBananoEncoding($banano_encoding);
 
 <pre>
 Arguments:
-(string) $banano_api_key
+(string) Banano API key
 </pre>
 
 ```php
-$bananoipc->setBananoApiKey($banano_api_key);
+$bananoipc->setBananoApiKey('sKD62gVbakBcDuf');
 ```
 
 ---
@@ -129,7 +131,7 @@ $bananoipc->close();
 
 <pre>
 Arguments:
-(array) $arguments
+(array) arguments
 </pre>
 <pre>
 Return:
@@ -137,13 +139,13 @@ if error (bool)  false
 if ok    (array) response
 </pre>
 
-Using Banano encoding `3` `4`
+If set Banano encoding `3` `4`
 
 ```php
 $bananoipc->AccountWeight(['account' => $account]);
 ```
 
-Using Banano encoding `1` `2`
+If set Banano encoding `1` `2`
 
 ```php
 $bananoipc->account_weight(['account' => $account]);
