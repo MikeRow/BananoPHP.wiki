@@ -105,7 +105,7 @@ $bananoblock->setWork('3d91e2a1126643bd');
 <pre>
 Arguments:
 (hex_string) pairing block Id
-(string)     received amount
+(string)     received raw amount
 (string)     representative
 </pre>
 <pre>
@@ -121,9 +121,9 @@ $bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59
 > build receive block
 <pre>
 Arguments:
-(hex_string) $pairing_block_id
-(string)     $received_amount
-(string)     $representative   , default setPrev()
+(hex_string) pairing block id
+(string)     received raw amount
+(string)     representative   , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -131,19 +131,19 @@ Return:
 </pre>
 
 ```php
-$bananoblock->receive($pairing_block_id, $received_amount);
+$bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000');
 ```
 ```php
-$bananoblock->receive($pairing_block_id, $received_amount, $representative);
+$bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### send()
 > build send block
 <pre>
 Arguments:
-(string) $destination
-(string) $sending_amount
-(string) $representative , default setPrev()
+(string) destination
+(string) sending raw amount
+(string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -151,17 +151,17 @@ Return:
 </pre>
 
 ```php
-$bananoblock->send($destination, $sending_amount);
+$bananoblock->receive('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw', '1000000000000000000000');
 ```
 ```php
-$bananoblock->send($destination, $sending_amount, $representative);
+$bananoblock->receive('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw', '1000000000000000000000', 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### change()
 > build change block
 <pre>
 Arguments:
-(string) $representative
+(string) representative
 </pre>
 <pre>
 Return:
@@ -169,7 +169,7 @@ Return:
 </pre>
 
 ```php
-$bananoblock->change($representative);
+$bananoblock->change('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ---
