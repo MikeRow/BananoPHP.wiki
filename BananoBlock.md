@@ -65,7 +65,7 @@ $bananoblock = new MikeRow\BananoPHP\BananoBlock('84F476FDD2A39EEBAD8EA472AF8460
 <pre>
 Arguments:
 (string) previous block Id
- (array) previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+ (array) previous block    , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -123,7 +123,7 @@ $bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59
 Arguments:
 (string) pairing block id
 (string) receiving raw amount
-(string) representative , default setPrev() one
+(string) representative       , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -143,7 +143,7 @@ $bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1
 Arguments:
 (string) destination
 (string) sending raw amount
-(string) representative , default setPrev() one
+(string) representative     , default setPrev() one
 </pre>
 <pre>
 Return:
