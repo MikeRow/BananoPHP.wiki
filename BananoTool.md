@@ -122,8 +122,8 @@ BananoTool::HARDENED;
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-(float/string) $denomination_amount
-(string)       $denomination
+(float/string) amount
+      (string) denomination
 </pre>
 <pre>
 Return:
@@ -131,15 +131,15 @@ Return:
 </pre>
 
 ```php
-BananoTool::den2raw($denomination_amount, $denomination);
+BananoTool::den2raw('5000', 'BANANO');
 ```
 
 ### raw2den()
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string) $raw_amount
-(string) $denomination
+(string) amount
+(string) denomination
 </pre>
 <pre>
 Return:
@@ -147,16 +147,16 @@ Return:
 </pre>
 
 ```php
-BananoTool::raw2den($raw_amount, $denomination);
+BananoTool::raw2den('5000000000000000000', 'banoshi');
 ```
 
 ### den2den()
 > convert denomination amount from source to target
 <pre>
 Arguments:
-(float/string) $denomination_source_amount
-(string)       $denomination_source
-(string)       $denomination_target
+(float/string) amount
+      (string) denomination source
+      (string) denomination target
 </pre>
 <pre>
 Return:
@@ -164,31 +164,31 @@ Return:
 </pre>
 
 ```php
-BananoTool::den2den($denomination_source_amount, $denomination_source, $denomination_target);
+BananoTool::den2den('5', 'BANANO', 'banoshi');
 ```
 
 ### account2public()
-> get public key from account / validate account
+> get public key from account or validate account
 
 > ℹ️ Install [strawbrary/php-blake2](https://github.com/strawbrary/php-blake2) for higher performances
 
 <pre>
 Arguments:
-(string) $account
-(bool)   $get_public_key , default true
+(string) account
+  (bool) get public key , default true
 </pre>
 <pre>
 Return:
-if wrong (bool)            false
-if ok    (bool/hex_string) true / public key
+if wrong            (bool) false
+if ok    (bool/hex_string) true or public key
 </pre>
 
 ```php
-BananoTool::account2public($account);
+BananoTool::account2public('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 Get `true` if valid account
 ```php
-BananoTool::account2public($account, false);
+BananoTool::account2public('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw', false);
 ```
 
 ### public2account()
@@ -198,7 +198,7 @@ BananoTool::account2public($account, false);
 
 <pre>
 Arguments:
-(hex_string) $public_key
+(string) public key
 </pre>
 <pre>
 Return:
@@ -206,14 +206,14 @@ Return:
 </pre>
 
 ```php
-BananoTool::public2account($public_key);
+BananoTool::public2account('DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44E000A591A9AE');
 ```
 
 ### private2public()
 > get public key from private key
 <pre>
 Arguments:
-(hex_string) $private_key
+(string) private key
 </pre>
 <pre>
 Return:
@@ -221,7 +221,7 @@ Return:
 </pre>
 
 ```php
-BananoTool::private2public($private_key);
+BananoTool::private2public('84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7');
 ```
 
 ### string2burn()
