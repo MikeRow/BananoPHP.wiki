@@ -133,7 +133,7 @@ Return:
 ```php
 $bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000');
 ```
-Changing representative
+Change representative
 ```php
 $bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
@@ -154,7 +154,7 @@ Return:
 ```php
 $bananoblock->send('ban_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000');
 ```
-Changing representative
+Change representative
 ```php
 $bananoblock->send('ban_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c39mg', '1000000000000000000000', 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
