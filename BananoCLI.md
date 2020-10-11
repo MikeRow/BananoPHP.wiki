@@ -30,11 +30,11 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoCLI object
 <pre>
 Arguments:
-(string) $path_to_app , default '/home/banano/banano_node'
+(string) path to app , default '/home/banano/banano_node'
 </pre>
 
 ```php
-$bananocli = new MikeRow\BananoPHP\BananoCLI($path_to_app);
+$bananocli = new MikeRow\BananoPHP\BananoCLI('/home/banano/banano_node');
 ```
 
 ---
@@ -45,7 +45,7 @@ $bananocli = new MikeRow\BananoPHP\BananoCLI($path_to_app);
 > method as command: [commands list](https://docs.nano.org/commands/command-line-interface/)
 <pre>
 Arguments:
-(array) $arguments
+(array) arguments
 </pre>
 <pre>
 Return:
