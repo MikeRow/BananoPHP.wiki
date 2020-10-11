@@ -95,13 +95,13 @@ if ok    (array) response
 If set Banano API version `1`
 
 ```php
-$bananorpc->account_weight(['account' => $account]);
+$bananorpc->account_weight(['account' => 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 If set Banano API version `2`
 
 ```php
-$bananorpc->AccountWeight(['account' => $account]);
+$bananorpc->AccountWeight(['account' => 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
