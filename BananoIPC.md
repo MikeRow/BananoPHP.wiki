@@ -42,9 +42,8 @@ Arguments:
 (array)  parameters     , default null
 (array)  options        , default null
 </pre>
+If using transport type `'unix'`
 <pre>
-if $transport_type == 'unix'
-
 $parameters
 [
     (string) path to socket , default '/tmp/banano'
@@ -57,9 +56,8 @@ $options
     'context' => (array) context , default null                  , format at https://www.php.net/manual/en/context.php
 ]
 </pre>
+If using transport type `'tcp'`
 <pre>
-if $transport_type == 'tcp'
-
 $parameters
 [
     (string) hostname , default 'localhost'
