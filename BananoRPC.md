@@ -92,13 +92,13 @@ if error  (bool) false
 if ok    (array) response
 </pre>
 
-Using Banano API version `1`
+If set Banano API version `1`
 
 ```php
 $bananorpc->account_weight(['account' => $account]);
 ```
 
-Using Banano API version `2`
+If set Banano API version `2`
 
 ```php
 $bananorpc->AccountWeight(['account' => $account]);
