@@ -46,7 +46,7 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(hex_string) owner private key
+(string) owner private key
 </pre>
 
 ```php
@@ -64,8 +64,8 @@ $bananoblock = new MikeRow\BananoPHP\BananoBlock('84F476FDD2A39EEBAD8EA472AF8460
 
 <pre>
 Arguments:
-(hex_string) previous block Id
-     (array) previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+(string) previous block Id
+ (array) previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
@@ -93,7 +93,7 @@ $bananoblock->autoPrev(true);
 
 <pre>
 Arguments:
-(hex_string) work
+(string) work
 </pre>
 
 ```php
@@ -104,9 +104,9 @@ $bananoblock->setWork('3d91e2a1126643bd');
 > build open block
 <pre>
 Arguments:
-(hex_string) pairing block Id
-(int_string) receiving raw amount
-(acc_string) representative
+(string) pairing block Id
+(string) receiving raw amount
+(string) representative
 </pre>
 <pre>
 Return:
@@ -121,9 +121,9 @@ $bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59
 > build receive block
 <pre>
 Arguments:
-(hex_string) pairing block id
-(int_string) receiving raw amount
-(acc_string) representative , default setPrev() one
+(string) pairing block id
+(string) receiving raw amount
+(string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -141,9 +141,9 @@ $bananoblock->receive('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1
 > build send block
 <pre>
 Arguments:
-(acc_string) destination
-(int_string) sending raw amount
-(acc_string) representative , default setPrev() one
+(string) destination
+(string) sending raw amount
+(string) representative , default setPrev() one
 </pre>
 <pre>
 Return:
@@ -161,7 +161,7 @@ $bananoblock->send('ban_1u9gooj6g11oamjychqem4e76hi3dfnktaansq6unhr1drr7x5paf77c
 > build change block
 <pre>
 Arguments:
-(acc_string) representative
+(string) representative
 </pre>
 <pre>
 Return:
@@ -190,7 +190,7 @@ $bananoblock->block
 > last built block Id
 <pre>
 Return:
-(hex_string) block Id
+(string) block Id
 </pre>
 ```php
 $bananoblock->blockId
