@@ -119,10 +119,10 @@ BananoTool::HARDENED;
 ```
 
 ### den2raw()
-> convert denomination amount to raw amount
+> convert denominated amount to raw amount
 <pre>
 Arguments:
-(float/string) amount       , required
+(float/string) amount       , required , integer/float
       (string) denomination , required
 </pre>
 <pre>
@@ -135,15 +135,15 @@ BananoTool::den2raw('5000', 'BANANO');
 ```
 
 ### raw2den()
-> convert raw amount to denomination amount
+> convert raw amount to denominated amount
 <pre>
 Arguments:
-(string) amount       , required
+(string) amount       , required , integer
 (string) denomination , required
 </pre>
 <pre>
 Return:
-(string) denomination amount
+(string) denominated amount
 </pre>
 
 ```php
@@ -151,16 +151,16 @@ BananoTool::raw2den('5000000000000000000', 'banoshi');
 ```
 
 ### den2den()
-> convert denomination amount from source to target
+> convert denominated amount from source to target
 <pre>
 Arguments:
-(float/string) amount              , required
+(float/string) amount              , required , integer/float
       (string) denomination source , required
       (string) denomination target , required
 </pre>
 <pre>
 Return:
-(string) target denomination amount
+(string) target denominated amount
 </pre>
 
 ```php
@@ -198,7 +198,7 @@ BananoTool::account2public('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfin
 
 <pre>
 Arguments:
-(string) public key , required
+(string) public key , required , hexadecimal
 </pre>
 <pre>
 Return:
@@ -213,7 +213,7 @@ BananoTool::public2account('DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44
 > get public key from private key
 <pre>
 Arguments:
-(string) private key , required
+(string) private key , required , hexadecimal
 </pre>
 <pre>
 Return:
@@ -285,7 +285,7 @@ BananoTool::keys(true);
 
 <pre>
 Arguments:
-(string) seed        , required
+(string) seed        , required      , hexadecimal
    (int) index       , default 0
   (bool) get account , default false
 </pre>
@@ -315,7 +315,7 @@ BananoTool::seed2keys('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1
 
 <pre>
 Arguments:
-(array) mnemonic words , required
+(array) mnemonic words , required , array of string
 </pre>
 <pre>
 Return:
@@ -351,7 +351,7 @@ BananoTool::hex2mnem('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D
 
 <pre>
 Arguments:
- (array) mnemonic words , required
+ (array) mnemonic words , required   , array of strings
 (string) passphrase     , default ''
 </pre>
 <pre>
@@ -370,7 +370,7 @@ BananoTool::mnem2mseed(['fluid','monitor','tragic',...], 'helloworld');
 
 <pre>
 Arguments:
-(string) master seed , required
+(string) master seed , required      , hexadecimal
    (int) index       , default 0
   (bool) get account , default false
 </pre>
@@ -397,7 +397,7 @@ BananoTool::mseed2keys('8378D5EBE4EA73920CDDFE08FA6988533D2ED7380728F90DF1C38612
 > hash array of hexadecimal string using Blake2b
 <pre>
 Arguments:
-(array) array , required , hexadecimal strings
+(array) array , required , array of hexadecimal strings
 </pre>
 <pre>
 Return:
@@ -412,8 +412,8 @@ BananoTool::hashHexs(['A2F85C','9E5CCD','BC8C7A',...]);
 > sign message
 <pre>
 Arguments:
-(string) message     , required
-(string) private key , required
+(string) message     , required , hexadecimal
+(string) private key , required , hexadecimal
 </pre>
 <pre>
 Return:
@@ -428,9 +428,9 @@ BananoTool::sign('36E778DEDF4094AD9424C28F3198150328FD33B9A08BEA88C177A11B898E15
 > validate signature
 <pre>
 Arguments:
-(string) message
-(string) signature
-(string) account
+(string) message   , required , hexadecimal
+(string) signature , required , hexadecimal
+(string) account   , required
 </pre>
 <pre>
 Return:
@@ -446,8 +446,8 @@ BananoTool::validSign('36E778DEDF4094AD9424C28F3198150328FD33B9A08BEA88C177A11B8
 > get difficulty from multiplier
 <pre>
 Arguments:
-(string) difficulty
- (float) multiplier
+(string) difficulty , required , hexadecimal
+ (float) multiplier , required
 </pre>
 <pre>
 Return:
@@ -463,8 +463,8 @@ BananoTool::mult2diff('ffffffc000000000', 0.125);
 > get multiplier from difficulties
 <pre>
 Arguments:
-(string) base difficulty
-(string) difficulty
+(string) base difficulty , required , hexadecimal
+(string) difficulty      , required , hexadecimal
 </pre>
 <pre>
 Return:
@@ -486,8 +486,8 @@ BananoTool::diff2mult('ffffffc000000000', 'fffffe0000000000');
 
 <pre>
 Arguments:
-(string) hash
-(string) difficulty
+(string) hash       , required , hexadecimal
+(string) difficulty , required , hexadecimal
 </pre>
 <pre>
 Return:
@@ -504,7 +504,7 @@ BananoTool::work('A36B0B8CC84253E57C90E959755816EA51F00FA3497B8D2C665551FAECFBD0
 Arguments:
 (string) hash       , required , hexadecimal
 (string) difficulty , required , hexadecimal
-(string) work
+(string) work       , required , hexadecimal
 </pre>
 <pre>
 Return:
