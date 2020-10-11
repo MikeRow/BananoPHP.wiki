@@ -54,7 +54,7 @@ if ok    (array) response
 </pre>
 	
 ```php
-$bananocli->account_key(['account' => $account]);
+$bananocli->account_key(['account' => 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
