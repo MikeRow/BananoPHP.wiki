@@ -174,8 +174,8 @@ BananoTool::den2den('5', 'BANANO', 'banoshi');
 
 <pre>
 Arguments:
-(string) account        , required
-  (bool) get public key , default true
+(string) account         , required
+  (bool) get public key? , default true
 </pre>
 <pre>
 Return:
@@ -257,7 +257,7 @@ BananoTool::string2burn('he11o', '3', 'a');
 
 <pre>
 Arguments:
-(bool) get account , default false
+(bool) get account? , default false
 </pre>
 <pre>
 Return:
@@ -285,9 +285,9 @@ BananoTool::keys(true);
 
 <pre>
 Arguments:
-(string) seed        , required      , hexadecimal
-   (int) index       , default 0
-  (bool) get account , default false
+(string) seed         , required      , hexadecimal
+   (int) index        , default 0
+  (bool) get account? , default false
 </pre>
 <pre>
 Return:
@@ -370,9 +370,9 @@ BananoTool::mnem2mseed(['fluid','monitor','tragic',...], 'helloworld');
 
 <pre>
 Arguments:
-(string) master seed , required      , hexadecimal
-   (int) index       , default 0
-  (bool) get account , default false
+(string) master seed  , required      , hexadecimal
+   (int) index        , default 0
+  (bool) get account? , default false
 </pre>
 <pre>
 Return:
