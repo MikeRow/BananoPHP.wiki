@@ -71,8 +71,8 @@ Return:
     [
         (string) source account =>
         [
-            'block'  => (hex_string) source block Id
-            'amount' =>     (string) sent raw amount
+            'block'  => (string) source block Id
+            'amount' => (string) sent raw amount
         ]
         ...
     ]
@@ -118,8 +118,8 @@ $bananorpcext->wallet_send(['wallet' => $wallet, 'destination' => $destination, 
 <pre>
 Arguments:
 [
-    'wallet' => (string) wallet
-    'sort'   => (string) sort   , default 'list' , 'desc'/'asc'/'list'
+    'wallet' => (string) wallet Id
+    'sort'   => (string) sort      , default 'list' , 'desc'/'asc'/'list'
 ]
 </pre>
 <pre>
