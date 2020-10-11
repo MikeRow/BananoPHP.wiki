@@ -143,13 +143,13 @@ if ok    (array) response
 If set Banano encoding `3` `4`
 
 ```php
-$bananoipc->AccountWeight(['account' => $account]);
+$bananoipc->AccountWeight(['account' => 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 If set Banano encoding `1` `2`
 
 ```php
-$bananoipc->account_weight(['account' => $account]);
+$bananoipc->account_weight(['account' => 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw']);
 ```
 
 ---
