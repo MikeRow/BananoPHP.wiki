@@ -46,11 +46,11 @@ require 'path/to/vendor/autoload.php';
 
 <pre>
 Arguments:
-(hex_string) $owner_private_key
+(hex_string) owner private key
 </pre>
 
 ```php
-$bananoblock = new MikeRow\BananoPHP\BananoBlock($owner_private_key);
+$bananoblock = new MikeRow\BananoPHP\BananoBlock('84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A5DBC87B598A7');
 ```
 
 ---
@@ -64,12 +64,12 @@ $bananoblock = new MikeRow\BananoPHP\BananoBlock($owner_private_key);
 
 <pre>
 Arguments:
-(hex_string) $previous_block_id
-(array)      $previous_block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
+(hex_string) previous block Id
+(array)      previous block , format at https://docs.nano.org/integration-guides/the-basics/#block-format
 </pre>
 
 ```php
-$bananoblock->setPrev($previous_block_id, $previous_block);
+$bananoblock->setPrev('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', $previous_block);
 ```
 
 ### autoPrev()
@@ -79,11 +79,11 @@ $bananoblock->setPrev($previous_block_id, $previous_block);
 
 <pre>
 Arguments:
-(bool) $auto
+(bool) automatic previous block
 </pre>
 
 ```php
-$bananoblock->autoPrev($auto);
+$bananoblock->autoPrev(true);
 ```
 
 ### setWork()
@@ -93,20 +93,20 @@ $bananoblock->autoPrev($auto);
 
 <pre>
 Arguments:
-(hex_string) $work
+(hex_string) work
 </pre>
 
 ```php
-$bananoblock->setWork($work);
+$bananoblock->setWork('3d91e2a1126643bd');
 ```
 
 ### open()
 > build open block
 <pre>
 Arguments:
-(hex_string) $pairing_block_id
-(string)     $received_amount
-(string)     $representative
+(hex_string) pairing block Id
+(string)     received amount
+(string)     representative
 </pre>
 <pre>
 Return:
@@ -114,7 +114,7 @@ Return:
 </pre>
 
 ```php
-$bananoblock->open($pairing_block_id, $received_amount, $representative);
+$bananoblock->open('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', '1000000000000000000000', 'ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfinikh5ifp8mzsw');
 ```
 
 ### receive()
