@@ -122,8 +122,8 @@ BananoTool::HARDENED;
 > convert denomination amount to raw amount
 <pre>
 Arguments:
-(float/string) amount
-      (string) denomination
+(float/string) amount       , required
+      (string) denomination , required
 </pre>
 <pre>
 Return:
@@ -138,8 +138,8 @@ BananoTool::den2raw('5000', 'BANANO');
 > convert raw amount to denomination amount
 <pre>
 Arguments:
-(string) amount
-(string) denomination
+(string) amount       , required
+(string) denomination , required
 </pre>
 <pre>
 Return:
@@ -154,9 +154,9 @@ BananoTool::raw2den('5000000000000000000', 'banoshi');
 > convert denomination amount from source to target
 <pre>
 Arguments:
-(float/string) amount
-      (string) denomination source
-      (string) denomination target
+(float/string) amount              , required
+      (string) denomination source , required
+      (string) denomination target , required
 </pre>
 <pre>
 Return:
@@ -174,13 +174,13 @@ BananoTool::den2den('5', 'BANANO', 'banoshi');
 
 <pre>
 Arguments:
-(string) account
+(string) account        , required
   (bool) get public key , default true
 </pre>
 <pre>
 Return:
-if wrong            (bool) false
-if ok    (bool/hex_string) true or public key
+if wrong        (bool) false
+if ok    (bool/string) true or public key
 </pre>
 
 ```php
@@ -198,7 +198,7 @@ BananoTool::account2public('ban_1xzcqzkgd7nww4tqyyxeahbpgqfrp8ep7iiuadieudathfin
 
 <pre>
 Arguments:
-(string) public key
+(string) public key , required
 </pre>
 <pre>
 Return:
@@ -213,11 +213,11 @@ BananoTool::public2account('DE8442318443B0A3F6F5F5AA90F0223ACBC2766EC1382194DD44
 > get public key from private key
 <pre>
 Arguments:
-(string) private key
+(string) private key , required
 </pre>
 <pre>
 Return:
-(hex_string) public key
+(string) public key
 </pre>
 
 ```php
@@ -233,9 +233,9 @@ BananoTool::private2public('84F476FDD2A39EEBAD8EA472AF84606D28869B696CD4D099027A
 
 <pre>
 Arguments:
-(z-base-32_string) [1-51] $string
-(string)           [1]    $leading_character , default '1' , '1'/'3'
-(z-base-32_string) [1]    $filling_character , default '1'
+(string) [1-51] string            , required    , z-base-32
+(string) [1]    leading character , default '1' , '1'/'3'
+(string) [1]    filling character , default '1' , z-base-32
 </pre>
 <pre>
 Return:
@@ -243,11 +243,11 @@ Return:
 </pre>
 
 ```php
-BananoTool::string2burn($string);
+BananoTool::string2burn('he11o');
 ```
 Specifying leading character and filling character
 ```php
-BananoTool::string2burn($string, $leading_character, $filling_character);
+BananoTool::string2burn('he11o', '3', 'a');
 ```
 
 ### keys()
@@ -257,14 +257,14 @@ BananoTool::string2burn($string, $leading_character, $filling_character);
 
 <pre>
 Arguments:
-(bool) $get_account , default false
+(bool) get account , default false
 </pre>
 <pre>
 Return:
 [
-    (hex_string) private key
-    (hex_string) public key
-    (string)     account
+    (string) private key
+    (string) public key
+    (string) account
 ]
 </pre>
 
@@ -285,27 +285,27 @@ BananoTool::keys(true);
 
 <pre>
 Arguments:
-(hex_string) $seed
-(int)        $index       , default 0
-(bool)       $get_account , default false
+(string) seed        , required
+   (int) index       , default 0
+  (bool) get account , default false
 </pre>
 <pre>
 Return:
 [
-    (hex_string) private key
-    (hex_string) public key
-    (string)     account
+    (string) private key
+    (string) public key
+    (string) account
 ]
 </pre>
 
 ```php
-BananoTool::seed2keys($seed, $index);
+BananoTool::seed2keys('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', 0);
 ```
 
 Get account
 
 ```php
-BananoTool::seed2keys($seed, $index, true);
+BananoTool::seed2keys('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890', 0, true);
 ```
 
 ### mnem2hex()
@@ -315,15 +315,15 @@ BananoTool::seed2keys($seed, $index, true);
 
 <pre>
 Arguments:
-(array) $mnemonic
+(array) mnemonic words , required
 </pre>
 <pre>
 Return:
-(hex_string) hexadecimal
+(string) hexadecimal
 </pre>
 
 ```php
-BananoTool::mnem2hex($mnemonic);
+BananoTool::mnem2hex(['fluid','monitor','tragic',...]);
 ```
 
 ### hex2mnem()
@@ -333,7 +333,7 @@ BananoTool::mnem2hex($mnemonic);
 
 <pre>
 Arguments:
-(hex_string) $hexadecimal
+(string) hexadecimal , required
 </pre>
 <pre>
 Return:
@@ -341,7 +341,7 @@ Return:
 </pre>
 
 ```php
-BananoTool::hex2mnem($hexadecimal);
+BananoTool::hex2mnem('30A2A54EE549EDD616BF93E01FD19788CFA190AB191123E0B090C1CE1D59F890');
 ```
 
 ### mnem2mseed()
@@ -351,16 +351,16 @@ BananoTool::hex2mnem($hexadecimal);
 
 <pre>
 Arguments:
-(array)  $mnemonic
-(string) $passphrase , default ''
+ (array) mnemonic words , required
+(string) passphrase     , default ''
 </pre>
 <pre>
 Return:
-(hex_string) master seed
+(string) master seed
 </pre>
 
 ```php
-BananoTool::mnem2mseed($mnemonic, $passphrase);
+BananoTool::mnem2mseed(['fluid','monitor','tragic',...], 'helloworld');
 ```
 
 ### mseed2keys()
@@ -370,92 +370,92 @@ BananoTool::mnem2mseed($mnemonic, $passphrase);
 
 <pre>
 Arguments:
-(hex_string) $master_seed
-(int)        $index       , default 0
-(bool)       $get_account , default false
+(string) master seed , required
+   (int) index       , default 0
+  (bool) get account , default false
 </pre>
 <pre>
 Return:
 [
-    (hex_string) private key
-    (hex_string) public key
-    (string)     account
+    (string) private key
+    (string) public key
+    (string) account
 ]
 </pre>
 
 ```php
-BananoTool::mseed2keys($master_seed, $index);
+BananoTool::mseed2keys('8378D5EBE4EA73920CDDFE08FA6988533D2ED7380728F90DF1C386129B2E8CB5DA087B3A54CED9174C3B1555076AFFCD698E813711C0C41D12E4BA1BA92EE447', 0);
 ```
 
 Get account
 
 ```php
-BananoTool::mseed2keys($master_seed, $index, true);
+BananoTool::mseed2keys('8378D5EBE4EA73920CDDFE08FA6988533D2ED7380728F90DF1C386129B2E8CB5DA087B3A54CED9174C3B1555076AFFCD698E813711C0C41D12E4BA1BA92EE447', 0, true);
 ```
 
 ### hashHexs()
-> hash array of hexadecimals using Blake2b
+> hash array of hexadecimal string using Blake2b
 <pre>
 Arguments:
-(hex_array) $hex_array
+(array) array , required , hexadecimal strings
 </pre>
 <pre>
 Return:
-(hex_string) hash
+(string) hash
 </pre>
 
 ```php
-BananoTool::hashHexs($hex_array);
+BananoTool::hashHexs(['A2F85C','9E5CCD','BC8C7A',...]);
 ```
 
 ### sign()
 > sign message
 <pre>
 Arguments:
-(hex_string) $message
-(hex_string) $private_key
+(string) message     , required
+(string) private key , required
 </pre>
 <pre>
 Return:
-(hex_string) signature
+(string) signature
 </pre>
 
 ```php
-BananoTool::sign($message, $private_key);
+BananoTool::sign('36E778DEDF4094AD9424C28F3198150328FD33B9A08BEA88C177A11B898E156B', '0F83D2E2B768F59238783FCEA893B39105D6E0E944523B3E6B73757D7A29970C');
 ```
 
 ### validSign()
 > validate signature
 <pre>
 Arguments:
-(hex_string) $message
-(hex_string) $signature
-(string)     $account
+(string) message
+(string) signature
+(string) account
 </pre>
 <pre>
 Return:
 if wrong (bool)   false
-if ok    (string) $message
+if ok    (string) message
 </pre>
 
 ```php
-BananoTool::validSign($message, $signature, $account);
+BananoTool::validSign('36E778DEDF4094AD9424C28F3198150328FD33B9A08BEA88C177A11B898E156B', 'DBC3C967C01AC502FDC135EA42DDEB3072C94A0B7B0E0DA1DA5C6A73C8495F1802D643CBA5E8C97001E7FA5D3BEE267E2AC2C2754B262134F6135DDA229C3A00', 'ban_3pgkm4fcxt3ks1m5kapfuuzjjqi16a791y1dgbsbqhr5ojo4j5qokp1pczg1');
 ```
 
 ### mult2diff()
 > get difficulty from multiplier
 <pre>
 Arguments:
-(hex_string) $difficulty
-(float)      $multiplier
+(string) difficulty
+ (float) multiplier
 </pre>
 <pre>
 Return:
-(hex_string) multiplied difficulty
+(string) multiplied difficulty
 </pre>
 
 ```php
-BananoTool::mult2diff($difficulty, $multiplier);
+BananoTool::mult2diff('ffffffc000000000', 0.125);
 ```
 
 
@@ -463,8 +463,8 @@ BananoTool::mult2diff($difficulty, $multiplier);
 > get multiplier from difficulties
 <pre>
 Arguments:
-(hex_string) $base_difficulty
-(hex_string) $difficulty
+(string) base difficulty
+(string) difficulty
 </pre>
 <pre>
 Return:
@@ -472,7 +472,7 @@ Return:
 </pre>
 
 ```php
-BananoTool::diff2mult($base_difficulty, $difficulty);
+BananoTool::diff2mult('ffffffc000000000', 'fffffe0000000000');
 ```
 
 ### work()
@@ -486,25 +486,25 @@ BananoTool::diff2mult($base_difficulty, $difficulty);
 
 <pre>
 Arguments:
-(hex_string) $hash
-(hex_string) $difficulty
+(string) hash
+(string) difficulty
 </pre>
 <pre>
 Return:
-(hex_string) work
+(string) work
 </pre>
 
 ```php
-BananoTool::work($hash, $difficulty);
+BananoTool::work('A36B0B8CC84253E57C90E959755816EA51F00FA3497B8D2C665551FAECFBD0D0', 'ffffffc000000000');
 ```
 
 ### validWork()
 > validate work
 <pre>
 Arguments:
-(hex_string) $hash
-(hex_string) $difficulty
-(hex_string) $work
+(string) hash       , required , hexadecimal
+(string) difficulty , required , hexadecimal
+(string) work
 </pre>
 <pre>
 Return:
@@ -513,7 +513,7 @@ if ok    (bool) true
 </pre>
 
 ```php
-BananoTool::validWork($hash, $difficulty, $work);
+BananoTool::validWork('584AD2078048C96373547627197ADCE066FB9F32722037A85C5D118649B21BB7', 'ffffffc000000000', '0c388975d5ea4495');
 ```
 
 ---
