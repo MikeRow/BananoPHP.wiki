@@ -36,15 +36,15 @@ require 'path/to/vendor/autoload.php';
 > initialize BananoRPC object
 <pre>
 Arguments:
-(string) $protocol , default 'http' , 'http'/'https' 
-(string) $hostname , default 'localhost'
-(int)    $port     , default 7076
-(string) $url      , default null
-(array)  $options  , default null   , format at https://www.php.net/manual/en/function.curl-setopt.php
+(string) protocol , default 'http'      , 'http'/'https' 
+(string) hostname , default 'localhost'
+   (int) port     , default 7076
+(string) url      , default null
+ (array) options  , default null        , format at https://www.php.net/manual/en/function.curl-setopt.php
 </pre>
 
 ```php
-$bananorpc = new MikeRow\BananoPHP\BananoRPC($protocol, $hostname, $port, $url, $options);
+$bananorpc = new MikeRow\BananoPHP\BananoRPC('http', 'localhost', 7076);
 ```
 
 ### setBananoApi()
@@ -54,11 +54,11 @@ $bananorpc = new MikeRow\BananoPHP\BananoRPC($protocol, $hostname, $port, $url, 
 
 <pre>
 Arguments:
-(int) $banano_api_version , 1/2
+(int) Banano API version , 1/2
 </pre>
 
 ```php
-$bananorpc->setBananoApi($banano_api_version);
+$bananorpc->setBananoApi(2);
 ```
 
 ### setBananoApiKey()
@@ -68,11 +68,11 @@ $bananorpc->setBananoApi($banano_api_version);
 
 <pre>
 Arguments:
-(string) $banano_api_key
+(string) Banano API key
 </pre>
 
 ```php
-$bananorpc->setBananoApiKey($banano_api_key);
+$bananorpc->setBananoApiKey('sKD62gVbakBcDuf');
 ```
 		
 ---
@@ -84,7 +84,7 @@ $bananorpc->setBananoApiKey($banano_api_key);
 
 <pre>
 Arguments:
-(array) $arguments
+(array) arguments
 </pre>
 <pre>
 Return:
